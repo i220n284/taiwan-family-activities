@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-73@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026桃園仙草嘉年華－佩佩的紫花園探險
+LOCATION:楊梅休閒農業區花田，桃園市楊梅區楊湖路三段239
+ 號（上湖派出所對面花田）
+GEO:24.91276;121.09521
+DESCRIPTION:主辦：桃園市政府農業局\n適合：親子家庭\n時
+ 間：每日09:00-17:00（商周整理；農業局頁未載每日時間）
+ \n來源：桃園市政府農業局 https://agriculture.tycg.gov.tw/News_C
+ ontent.aspx?n=10607&s=2030151\n全台親子活動地圖 https://i220n284.g
+ ithub.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://agriculture.tycg.gov.tw/News_Content.aspx?n=10607&s=2030151
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

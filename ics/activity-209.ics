@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-209@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:苗栗耶誕城「苗栗在地好食光」市集
+LOCATION:苗北藝文中心、竹南運動公園
+GEO:24.69074;120.88595
+DESCRIPTION:主辦：苗栗縣政府\n時間：15:00–21:00\n費用：免
+ 費入場，消費自付，免費親子DIY\n來源：活動資訊 https://
+ www.ilccb.gov.tw/News_Content.aspx?n=10203&s=414013\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://www.ilccb.gov.tw/News_Content.aspx?n=10203&s=414013
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

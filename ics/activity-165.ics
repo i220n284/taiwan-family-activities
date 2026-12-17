@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-165@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:酷奇拉星光故事營（SKM Park高雄草衙）
+LOCATION:SKM Park Outlets高雄草衙／鈴鹿賽道樂園，高雄市前
+ 鎮區中安路1號
+GEO:22.58193;120.32884
+DESCRIPTION:主辦：SKM Park Outlets高雄草衙\n時間：每週六18:00
+ –18:30（剩12/19、12/26場次）\n費用：扣100 skm points；非會
+ 員可現場報名\n報名：線上報名\n來源：Yam News／波新聞 h
+ ttps://n.yam.com/Article/20261121465183\n全台親子活動地圖 https://
+ i220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://n.yam.com/Article/20261121465183
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

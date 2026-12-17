@@ -1,15 +1,28 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-18@i220n284.github.io
-DTSTAMP:20261217T080000Z
+DTSTAMP:20261217T090253Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
 SUMMARY:新北好茶冬茶市集（坪林茶業博物館旁）
-LOCATION:坪林茶業博物館旁廣場，新北市坪林區水德里水
- 聳淒坑19之1號
+LOCATION:坪林茶業博物館旁廣場，新北市坪林區水德里水聳
+ 淒坑19之1號
+GEO:24.93433;121.71276
 DESCRIPTION:主辦：新北市政府農業局\n適合：全齡親子\n時
- 間：市集時間依官網公告\n全台親子活動地圖
+ 間：市集時間依官網公告；9:00起坪林國中站領好茶券\n
+ 費用：免費逛市集，消費另計\n報名：免報名（手作體驗
+ 另行報名）\n來源：新北市政府市政新聞 https://www.ntpc.gov
+ .tw/ch/home.jsp?id=e8ca970cde5c00e1&dataserno=1e5ddcb27c2bab5cf75df3efc310
+ ec80\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://www.ntpc.gov.tw/ch/home.jsp?id=e8ca970cde5c00e1&dataserno=1e5dd
+ cb27c2bab5cf75df3efc310ec80
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

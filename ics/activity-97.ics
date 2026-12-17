@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-97@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:宜蘭市民之森廣場「冬日雪境」耶誕燈飾
+LOCATION:市民之森廣場（宜蘭市公所周邊），宜蘭縣宜蘭市
+ 市民之森廣場（市公所周邊，完整門牌未載明）
+DESCRIPTION:主辦：宜蘭市公所\n適合：親子家庭\n時間：每
+ 日17:00–23:00\n來源：聯合新聞網 UDN https://udn.com/news/story/
+ 7328/9937729\n全台親子活動地圖 https://i220n284.github.io/taiwan-f
+ amily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://udn.com/news/story/7328/9937729
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

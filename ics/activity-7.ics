@@ -1,15 +1,25 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-7@i220n284.github.io
-DTSTAMP:20261217T080000Z
+DTSTAMP:20261217T090253Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
 SUMMARY:2027閃耀新北1314跨河煙火
-LOCATION:淡水金色水岸廣場，新北市淡水區中正路金色水
- 岸
+LOCATION:淡水金色水岸廣場（淡水、八里兩岸皆可觀賞），
+ 新北市淡水區中正路金色水岸
+GEO:25.16894;121.44146
 DESCRIPTION:主辦：新北市政府文化局\n適合：全齡親子\n時
- 間：16:00市集開始；20:27煙火\n全台親子活動地圖
+ 間：16:00市集與演出開始；20:27煙火施放\n費用：免費\n報
+ 名：免報名\n來源：新北市文化局新聞稿（中央社訊息平
+ 台） https://www.cna.com.tw/postwrite/chi/453002\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://www.cna.com.tw/postwrite/chi/453002
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

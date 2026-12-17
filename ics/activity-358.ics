@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-358@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:2026 叮叮噹～歡樂迎聖誕耶誕市集
+LOCATION:澎湖福朋喜來登酒店 1 樓戶外木棧道
+DESCRIPTION:時間：每日 18:00–21:00\n來源：集時通 https://jstma
+ rket.tw/news/weekly-markets-20261214\n全台親子活動地圖 https://i22
+ 0n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://jstmarket.tw/news/weekly-markets-20261214
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

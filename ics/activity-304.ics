@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-304@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20270329
+TRANSP:TRANSPARENT
+SUMMARY:嘉義時光旅行案內所
+LOCATION:嘉義文學館：東門町1923，嘉義市東區公明路236號
+ ；衛星展區嘉義市世賢圖書館，嘉義市西區世賢路一段68
+ 5號
+GEO:23.48027;120.45547
+DESCRIPTION:主辦：嘉義市政府文化局\n來源：活動資訊 https:
+ //www.cna.com.tw/postwrite/chi/450496\n全台親子活動地圖 https://i2
+ 20n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.cna.com.tw/postwrite/chi/450496
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-123@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:米特動物樂園《Do Re Mi 喜咧兜？》臺中場
+LOCATION:臺中國家歌劇院中劇院，臺中市西屯區惠來路二段
+ 101號
+GEO:24.1626492;120.6403028
+DESCRIPTION:主辦：MIT米特薩克斯風重奏團\n適合：親子家庭\
+ n時間：12/17 19:30、12/18 15:00\n報名：即日起至各場次額滿
+ 為止\n來源：教育部本土語言資源網活動推播 https://mhi.mo
+ e.edu.tw/activity/bba94de3-9268-4001-a5ed-5392f35a1623/?lang=\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://mhi.moe.edu.tw/activity/bba94de3-9268-4001-a5ed-5392f35a1623/?l
+ ang=
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

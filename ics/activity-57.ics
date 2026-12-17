@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-57@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:時報出版基隆本鋪《環遊世界大冒險》繪本導讀
+LOCATION:時報出版基隆本鋪（基隆市公共圖書館總館內），
+ 基隆市中正區信一路181號2樓
+GEO:25.13128;121.74419
+DESCRIPTION:主辦：時報出版基隆本鋪\n適合：4–12歲兒童\n
+ 時間：活動約40分鐘，開始時間依主辦公告\n費用：免費\
+ n來源：中華日報（報導時報出版基隆本鋪活動） https://w
+ ww.cdns.com.tw/articles/1495507\n全台親子活動地圖 https://i220n284
+ .github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://www.cdns.com.tw/articles/1495507
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

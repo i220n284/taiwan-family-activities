@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-129@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:2026台南聖誕燈節（新營燈區）
+LOCATION:新營文化中心暨綠川廊帶，臺南市新營區中正路23
+ 號
+GEO:23.30859;120.3159
+DESCRIPTION:主辦：臺南市政府觀光旅遊局\n適合：親子及家
+ 庭\n時間：每日17:30–22:30點燈\n來源：臺南市政府全球資
+ 訊網 https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849184\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849184
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

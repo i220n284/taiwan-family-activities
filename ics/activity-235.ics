@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-235@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:卦山3號歲末感恩市集
+LOCATION:彰化縣立美術館前廣場，彰化縣彰化市卦山路3號
+GEO:24.07747;120.54582
+DESCRIPTION:主辦：彰化縣文化局\n時間：12:00–18:00\n來源：
+ 活動資訊 https://anncr.co/Article/202612174031615\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://anncr.co/Article/202612174031615
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

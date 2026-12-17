@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-174@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:六福村2027樂園跨年YA!派對
+LOCATION:六福村主題遊樂園，新竹縣關西鎮仁安里拱子溝60
+ 號
+GEO:24.81536;121.18172
+DESCRIPTION:主辦：六福村\n時間：19:00–00:05\n費用：免費星
+ 光票限量10\,000張官網預約、18:00後入園；午後票399元、
+ 當日全日票599元\n來源：活動資訊 https://www.wekengo.tw/event/
+ ntVgqf/liu-fu-cun-2027-kua-nian-ya-pai-dui\n全台親子活動地圖 https
+ ://i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://www.wekengo.tw/event/ntVgqf/liu-fu-cun-2027-kua-nian-ya-pai-dui
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-227@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:2026彰化閱讀節—半線拾光．縣圖新開章
+LOCATION:彰化縣立圖書館，彰化縣彰化市中山路二段500號
+GEO:24.07868;120.5453
+DESCRIPTION:主辦：彰化縣文化局\n來源：活動資訊 https://www.
+ chcg.gov.tw/ch2/newsdetail.aspx?bull_id=442850&utm_source=website&utm_medi
+ um=list&utm_campaign=news01\n全台親子活動地圖 https://i220n284.git
+ hub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://www.chcg.gov.tw/ch2/newsdetail.aspx?bull_id=442850&utm_source=w
+ ebsite&utm_medium=list&utm_campaign=news01
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

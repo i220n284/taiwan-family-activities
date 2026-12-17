@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-151@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:動物王國大探險－比薩大學自然史博物館（高雄站
+ ）
+LOCATION:國立科學工藝博物館，高雄市三民區九如一路720號
+GEO:22.63988;120.32213
+DESCRIPTION:主辦：國立科學工藝博物館、翡冷翠文創\n適合
+ ：親子\n時間：每日09:00–17:00（寒假1/21–2/10週六日09:00
+ –18:00，閉館前1小時停止售票/入場）\n報名：線上售票\n
+ 來源：工商時報 https://www.ctee.com.tw/news/20261211701530-431207\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.ctee.com.tw/news/20261211701530-431207
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-318@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:東港圖書館《紅屁股小偷事件》台語繪本＋粉筆墜
+ 仔DIY
+LOCATION:東港圖書館
+GEO:22.4667;120.45422
+DESCRIPTION:主辦：東港圖書館\n適合：12歲以下，限20組，小
+ 三以下家長陪同\n來源：活動資訊 https://dearshunshun.tw/pingt
+ ung-family-events/\n全台親子活動地圖 https://i220n284.github.io/ta
+ iwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://dearshunshun.tw/pingtung-family-events/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

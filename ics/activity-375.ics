@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-375@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:2027 金門馬拉松
+LOCATION:2027-01-16 健康休閒組 4KM 於金城田徑場；2027-01-17 競
+ 賽組於金馬聯合服務中心前廣場
+DESCRIPTION:適合：未載明（競賽組年齡規則待官方確認）\n
+ 時間：競賽日集合 06:20、06:50 起跑（英文彙整來源）\n費
+ 用：馬拉松 NT$1\,000、半程馬拉松 NT$900（彙整來源）\n報
+ 名：已於 2026-10-30 截止\n來源：PERNATON My Swiss Life https://ww
+ w.myswiss.life/blogs/pernaton-joint-health/2027-taiwan-marathon-calendar\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.myswiss.life/blogs/pernaton-joint-health/2027-taiwan-marath
+ on-calendar
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

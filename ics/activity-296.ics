@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-296@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Merry Christmas嘉＋酒市集
+LOCATION:嘉義文化創意產業園區，嘉義市西區中山路616號
+GEO:23.47563;120.43889
+DESCRIPTION:來源：活動資訊 https://n.yam.com/Article/20261202401563\
+ n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activit
+ ies/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://n.yam.com/Article/20261202401563
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

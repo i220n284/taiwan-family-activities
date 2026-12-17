@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-363@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:洪根深美術館常設展
+LOCATION:洪根深美術館，澎湖縣馬公市民族路 22 號
+GEO:23.56525;119.56393
+DESCRIPTION:時間：09:00–17:00\n費用：澎湖縣九大文化場館免
+ 費參觀至 2027-01-31\n來源：文化部全國藝文活動資訊系統 
+ https://event.moc.gov.tw/search-results-57-10.html\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-results-57-10.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

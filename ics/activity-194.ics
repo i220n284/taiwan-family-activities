@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-194@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:《靈魂的回聲：慈悲的符號》
+LOCATION:新竹市美術館
+GEO:24.80727;120.9685
+DESCRIPTION:主辦：新竹市美術館\n時間：開始日—\n費用：
+ 免費\n來源：活動資訊 https://leho.com.tw/archives/448313\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://leho.com.tw/archives/448313
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

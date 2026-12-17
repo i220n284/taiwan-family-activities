@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-313@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:FOCASA《屏東野馬戲》
+LOCATION:屏東縣民公園大草地區，屏東市台糖街
+GEO:22.66222;120.49161
+DESCRIPTION:主辦：屏東縣政府主辦、FOCASA馬戲團策劃演出\n
+ 費用：主秀場次依售票公告；加演2026-12-26、2027-01-02 19:30
+ \n來源：活動資訊 https://www.cna.com.tw/news/aloc/202612160225.aspx
+ \n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activi
+ ties/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.cna.com.tw/news/aloc/202612160225.aspx
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

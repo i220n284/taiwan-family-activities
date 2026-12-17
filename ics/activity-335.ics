@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-335@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:年末花流聖誕節
+LOCATION:花蓮文創園區第 19 棟，花蓮縣花蓮市中華路 144 號
+GEO:23.97573;121.60429
+DESCRIPTION:時間：週二至週日 10:00–17:00，12-25 下午另有聖
+ 誕 PARTY\n來源：LINE GO https://www.linego.me/news/6800\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6800
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

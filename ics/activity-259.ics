@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-259@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:劍湖山世界「名偵探柯南」跨年夜狂歡／摩天輪跨
+ 年煙火秀
+LOCATION:劍湖山世界，雲林縣古坑鄉大湖口67號
+GEO:23.60748;120.56869
+DESCRIPTION:主辦：劍湖山世界\n時間：晚會20:00起\n費用：12/
+ 31全日499元，配戴蝴蝶結／領結399元\n來源：活動資訊 htt
+ ps://www.cna.com.tw/news/aloc/202612020216.aspx\n全台親子活動地圖 
+ https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://www.cna.com.tw/news/aloc/202612020216.aspx
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

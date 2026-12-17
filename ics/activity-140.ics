@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-140@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:斷與續：鳥居龍藏與當代臺灣原住民族的對話
+LOCATION:國立臺灣史前文化博物館南科考古館2樓特展廳，
+ 臺南市新市區南科三路10號
+GEO:23.10009;120.28341
+DESCRIPTION:主辦：國立臺灣史前文化博物館南科考古館\n時
+ 間：週二至週日09:00–17:00（週一、除夕、農曆年初一休
+ 館）\n費用：全票80元、優待票50元（6歲以上未滿12歲兒
+ 童等）、未滿6歲免費\n來源：全國藝文活動資訊系統 http
+ s://event.moc.gov.tw/search-2875362.html\n全台親子活動地圖 https:/
+ /i220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2875362.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

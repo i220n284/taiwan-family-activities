@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-80@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:中原文創聖誕節活動《逃跑薑餅人》
+LOCATION:中原文創園區14倉，桃園市中壢區忠仁路33號
+GEO:24.954;121.21879
+DESCRIPTION:主辦：桃園市政府文化局、桃園市文化基金會（
+ 執行：中原文創園區）\n適合：親子家庭\n時間：12/19、12
+ /20、12/25-12/27每日10:00-17:00；闖關/DIY 11:00-17:00，電影10:00/
+ 15:30\n費用：免費\n報名：直接至現場，無須事先報名\n來
+ 源：中原文創園區CYCC (@cycc_park) https://www.instagram.com/p/Dg7Z
+ 0z4nO5t/\n全台親子活動地圖 https://i220n284.github.io/taiwan-famil
+ y-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.instagram.com/p/Dg7Z0z4nO5t/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

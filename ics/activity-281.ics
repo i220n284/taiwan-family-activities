@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-281@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:2026佐登妮絲城堡聖誕奇幻慶典
+LOCATION:佐登妮絲城堡生技園區，嘉義縣大林鎮大埔美園區
+ 三路15號
+GEO:23.58327;120.50715
+DESCRIPTION:主辦：佐登妮絲城堡\n費用：園區門票另計\n來
+ 源：活動資訊 https://www.gliserland.com/12-25%e3%80%8112-26%e3%80%81
+ 12-27-%e5%98%89%e7%be%a9%e9%80%b1%e6%9c%ab%e6%b4%bb%e5%8b%95%ef%bd%9c%e8%8
+ 1%96%e8%aa%95%e9%80%a3%e5%81%87%e3%80%81%e5%9c%8b%e9%9a%9b%e7%ae%a1%e6%a8%
+ 82%e7%af%80%e3%80%81/\n全台親子活動地圖 https://i220n284.github.io
+ /taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://www.gliserland.com/12-25%e3%80%8112-26%e3%80%8112-27-%e5%98%89%
+ e7%be%a9%e9%80%b1%e6%9c%ab%e6%b4%bb%e5%8b%95%ef%bd%9c%e8%81%96%e8%aa%95%e9
+ %80%a3%e5%81%87%e3%80%81%e5%9c%8b%e9%9a%9b%e7%ae%a1%e6%a8%82%e7%af%80%e3%8
+ 0%81/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

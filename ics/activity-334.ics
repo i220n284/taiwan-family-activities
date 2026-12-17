@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-334@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:花創角色集郵巴 POP-UP 可愛能量展
+LOCATION:花蓮文創園區第 7 棟，花蓮縣花蓮市中華路 144 號
+GEO:23.97573;121.60429
+DESCRIPTION:時間：週二至週日 10:00–18:00\n費用：免費\n來源
+ ：LINE GO https://www.linego.me/news/6800\n全台親子活動地圖 https
+ ://i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6800
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

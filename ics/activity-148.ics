@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-148@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:莓好朋友－年末感謝手作派對（歸仁）
+LOCATION:歸仁區看西里活動中心
+DESCRIPTION:適合：2歲至未滿7歲幼兒及照顧者\n時間：14:30–
+ 16:00\n報名：官方頁面線上報名，報名到12/18（連結見貼
+ 文）\n來源：Threads @with.gaga.gogo https://www.threads.com/@with.gag
+ a.gogo/post/Dg563vdkyb0\n全台親子活動地圖 https://i220n284.github.
+ io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.threads.com/@with.gaga.gogo/post/Dg563vdkyb0
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

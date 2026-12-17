@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-312@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026大鵬灣暖冬派對
+LOCATION:大鵬灣青洲灣
+GEO:22.4465;120.4622
+DESCRIPTION:費用：親子體驗免費\n來源：活動資訊 https://www.
+ linego.me/news/6796\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.linego.me/news/6796
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

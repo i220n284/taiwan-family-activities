@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-39@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:華山愛手創聖誕市集－冬日森之集
+LOCATION:華山1914文化創意產業園區華山劇場、金八廣場，
+ 臺北市中正區八德路一段1號
+GEO:25.04363;121.52901
+DESCRIPTION:主辦：愛手創ISHANDS\n適合：親子家庭\n時間：11:0
+ 0-19:00\n費用：免費入場\n來源：食尚玩家（引主辦資訊）
+  https://supertaste.tvbs.com.tw/travel/362970\n全台親子活動地圖 ht
+ tps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://supertaste.tvbs.com.tw/travel/362970
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

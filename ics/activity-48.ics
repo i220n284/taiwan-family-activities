@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-48@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:流動的港口，世界的基隆《瓶中船 Ship in a Bottle》
+LOCATION:基隆美術館1樓、M樓，基隆市中正區信一路181號
+GEO:25.13128;121.74419
+DESCRIPTION:主辦：基隆美術館\n適合：親子家庭\n時間：週
+ 二至週日 10:00–18:00\n費用：免費入場\n來源：基隆美術
+ 館 https://kmoa.klcg.gov.tw/News_Content.aspx?n=7503&s=18755\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://kmoa.klcg.gov.tw/News_Content.aspx?n=7503&s=18755
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

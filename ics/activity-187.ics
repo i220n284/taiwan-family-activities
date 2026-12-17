@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-187@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:2026新竹FUN聖誕
+LOCATION:新竹火車站、護城河、東門城、新竹州廳
+GEO:24.80161;120.97157
+DESCRIPTION:主辦：新竹市政府\n時間：燈飾每日17:00–22:00、
+ 光雕18:00起整點至21:50\n費用：免費\n來源：活動資訊 https
+ ://www.cna.com.tw/postwrite/chi/451594\n全台親子活動地圖 https://i
+ 220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://www.cna.com.tw/postwrite/chi/451594
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

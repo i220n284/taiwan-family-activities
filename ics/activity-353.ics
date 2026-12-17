@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-353@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:關山米國學校限定拔蘿蔔體驗
+LOCATION:關山米國學校，臺東縣關山鎮豐泉里昌林路 24 之 1
+  號
+GEO:23.05706;121.16319
+DESCRIPTION:時間：未載明\n費用：付費體驗，金額未載明\n
+ 來源：關山鎮公所 https://www.guanshan.gov.tw/news/detail/3620\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.guanshan.gov.tw/news/detail/3620
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

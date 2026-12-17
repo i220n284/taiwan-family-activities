@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-289@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:2026嘉義市國際管樂節管樂踩街嘉年華及大型晚會
+LOCATION:中央噴水池圓環出發至嘉義市立體育場，嘉義市體
+ 育路2號（體育場）
+GEO:23.47128;120.46116
+DESCRIPTION:主辦：嘉義市政府文化局\n費用：免費入場\n來
+ 源：活動資訊 https://www.linego.me/news/6795\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6795
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

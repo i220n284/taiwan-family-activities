@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-261@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026聖誕老饕潮市集
+LOCATION:斗六籽公園，雲林縣斗六市府前街149號
+GEO:23.70509;120.54238
+DESCRIPTION:主辦：雲林縣政府、文化觀光處\n時間：15:00–20
+ :00\n來源：活動資訊 https://www.linego.me/news/6798\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6798
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

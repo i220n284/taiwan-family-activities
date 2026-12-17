@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-315@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:《歌舞昇屏High歌之夜》跨年晚會
+LOCATION:屏東縣立體育館前草地，屏東市勝利路9號
+GEO:22.67848;120.47122
+DESCRIPTION:主辦：屏東縣政府\n來源：活動資訊 https://n.yam.c
+ om/Article/20261216781140\n全台親子活動地圖 https://i220n284.githu
+ b.io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://n.yam.com/Article/20261216781140
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

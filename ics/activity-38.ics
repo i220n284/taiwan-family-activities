@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-38@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:原創馬戲音樂劇《腳不落地的孩子》
+LOCATION:臺北表演藝術中心藍盒子劇場，臺北市士林區劍潭
+ 路1號
+GEO:25.08273;121.52049
+DESCRIPTION:主辦：天馬戲創作劇團（OPENTIX主辦欄未顯示文
+ 字，演出團隊為天馬戲）\n適合：建議6歲以上\n時間：12/
+ 24、12/25 19:30；12/26、12/27 10:30、15:00；約90分鐘\n費用：800
+ -2\,500元\n報名：OPENTIX購票\n來源：OPENTIX兩廳院文化生活 
+ https://www.opentix.life/event/2108877040990183425\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://www.opentix.life/event/2108877040990183425
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

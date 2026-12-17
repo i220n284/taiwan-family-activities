@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-163@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:MUNDO PIXAR皮克斯世界巡迴展（高雄站）
+LOCATION:高雄展覽館（輕軌高雄展覽館站C8），高雄市前鎮
+ 區成功二路39號
+GEO:22.60816;120.29929
+DESCRIPTION:適合：優待票2歲以上兒童及18歲以下學生；24個
+ 月以下免費（需取免費票）\n時間：週一、三、四10:00–2
+ 1:50，週五至週日及假日10:00–22:50，週二休館\n費用：平
+ 日全票現場950元、優待870元；假日全票現場990元、優待91
+ 0元（Klook另有售價）\n報名：需預約參觀日期與入場時段
+ ，Klook售票\n來源：巴哈姆特GNN https://gnn.gamer.com.tw/detail.p
+ hp?sn=316918\n全台親子活動地圖 https://i220n284.github.io/taiwan-f
+ amily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://gnn.gamer.com.tw/detail.php?sn=316918
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

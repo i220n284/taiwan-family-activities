@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-132@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026臺南南島文化節《南島食光‧用味道走進文化》
+LOCATION:安億路公有停車場（近Tabe札哈木樂原），臺南市
+ 安平區安億路115號
+GEO:22.98958;120.1567
+DESCRIPTION:主辦：臺南市政府原住民族事務委員會\n適合：
+ 全齡親子\n時間：12/19 15:00起；文化知識尋寶15:00–19:30、
+ 舞臺樂舞展演15:30–19:30\n費用：不售票\n來源：全國藝文
+ 活動資訊系統 https://event.moc.gov.tw/search-2891713.html\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2891713.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-68@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:台茂購物中心糖果繽紛聖誕
+LOCATION:台茂購物中心B2挑空中庭及戶外公園，桃園市蘆竹
+ 區南崁路一段112號
+GEO:25.05332;121.28809
+DESCRIPTION:主辦：台茂購物中心\n適合：親子家庭\n時間：
+ 聖誕魔法氣球屋12/20、12/25-12/27 14:00-17:00；音樂會12/19-12/2
+ 0、12/25-12/27 19:00-21:00；煙火12/25 19:45\n來源：台茂購物中
+ 心 https://www.taimall.com.tw/news.php?act=view&no=570&cid=1\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.taimall.com.tw/news.php?act=view&no=570&cid=1
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

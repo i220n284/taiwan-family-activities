@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-204@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:新竹大遠百〔聖誕禮讚〕耶誕尋寶記／聖誕歡樂頌
+LOCATION:新竹大遠百
+GEO:24.80198;120.96478
+DESCRIPTION:主辦：遠東百貨新竹大遠百\n適合：0-12歲（攻略
+ 站標示）\n時間：（歡樂頌至12-26）\n費用：費用洽主辦\n
+ 來源：活動資訊 http://kidsgofun.com/guide/christmas-kids-taiwan\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:http://kidsgofun.com/guide/christmas-kids-taiwan
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

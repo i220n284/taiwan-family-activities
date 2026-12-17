@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-152@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:壽山動物園「萌虎慶生派對」小虎慶生系列活動
+LOCATION:壽山動物園，高雄市鼓山區萬壽路350號
+GEO:22.63446;120.27681
+DESCRIPTION:主辦：壽山動物園\n時間：12/19上午慶生派對；12
+ /19、12/20、12/25、12/26、12/27著老虎裝扮免費入園；12/25下
+ 午繪本說故事與徽章DIY\n費用：上述五日穿戴老虎服裝/
+ 配件/彩繪者免費入園（一般票價來源未載）\n來源：聯
+ 合新聞網 https://udn.com/news/story/7327/9937103\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://udn.com/news/story/7327/9937103
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

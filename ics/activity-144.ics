@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-144@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:春園夢想聖誕派對
+LOCATION:春園親子農場，臺南市七股區樹林里看坪46-10號
+GEO:23.12039;120.15196
+DESCRIPTION:主辦：春園親子農場\n適合：未滿3歲免費入園\n
+ 時間：10:00–15:30（園區開放09:00–16:00）\n費用：入園220
+ 元/人（含10%服務費）；未滿3歲免費\n報名：入園不用報
+ 名；窯烤野餐組與兒童彩繪優惠需預約（2026-12-22 23:59截
+ 止）\n來源：天兵媽與小元寶（家長部落格） https://happym
+ ama.tw/archives/tainan-christmas-kids-2026-chunyuan/\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://happymama.tw/archives/tainan-christmas-kids-2026-chunyuan/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

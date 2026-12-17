@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-100@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:興創村市集｜聖誕小鎮
+LOCATION:中興文化創意園區光合屋、戲棚下／戶外步道，宜
+ 蘭縣五結鄉中正路二段6-8號
+GEO:24.69429;121.76975
+DESCRIPTION:主辦：興創村市集（中興文化創意園區）\n適合
+ ：親子家庭\n時間：12/19–12/20、12/25–12/27，10:00–18:00\n
+ 費用：園區免費入園，市集消費另計\n來源：GovServ鏡像
+ 之園區公告 https://www.govserv.org/TW/Ilanhsien/1582340585312207/%E5%
+ AE%9C%E8%98%AD%E4%B8%88%E8%88%88%E6%96%87%E5%8C%96%E5%89%B5%E6%84%8F%E5%9C
+ %92%E5%8D%80\n全台親子活動地圖 https://i220n284.github.io/taiwan-f
+ amily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://www.govserv.org/TW/Ilanhsien/1582340585312207/%E5%AE%9C%E8%98%A
+ D%E4%B8%88%E8%88%88%E6%96%87%E5%8C%96%E5%89%B5%E6%84%8F%E5%9C%92%E5%8D%80
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

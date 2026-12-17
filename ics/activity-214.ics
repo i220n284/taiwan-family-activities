@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-214@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270218
+TRANSP:TRANSPARENT
+SUMMARY:頭份上公園耶誕樹點燈
+LOCATION:頭份上公園
+GEO:24.68711;120.91083
+DESCRIPTION:主辦：頭份市公所\n時間：起至元旦假期，結束
+ 日—\n費用：免費\n來源：活動資訊 https://udn.com/news/amp/st
+ ory/7324/9935140\n全台親子活動地圖 https://i220n284.github.io/taiw
+ an-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://udn.com/news/amp/story/7324/9935140
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

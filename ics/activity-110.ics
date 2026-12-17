@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-110@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:2027中臺灣燈會
+LOCATION:中央公園，臺中市西屯區經貿路二段
+GEO:24.19375;120.65614
+DESCRIPTION:來源：臺中觀光旅遊網 https://travel.taichung.gov.tw/z
+ h-tw/event/activitydetail/10459\n全台親子活動地圖 https://i220n284
+ .github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10459
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

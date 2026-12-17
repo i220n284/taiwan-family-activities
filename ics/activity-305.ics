@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-305@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:嘉義市迎接2027跨年晚會「綻放」
+LOCATION:嘉義市立體育場，嘉義市體育路2號
+GEO:23.47128;120.46116
+DESCRIPTION:主辦：嘉義市政府\n來源：活動資訊 https://udn.com
+ /news/story/7326/9923272?from=udn-ch1_breaknews-1-0-news\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://udn.com/news/story/7326/9923272?from=udn-ch1_breaknews-1-0-news
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

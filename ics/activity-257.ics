@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-257@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Holy Rock聖誕狂歡演唱會
+LOCATION:斗六膨鼠森林公園，雲林縣斗六市大學路三段222-1
+ 號
+GEO:23.6956;120.52865
+DESCRIPTION:主辦：雲林縣政府\n時間：18:00–21:30\n費用：免
+ 費入場\n來源：活動資訊 https://www.yunlin.gov.tw/News_Content.as
+ px?n=1244&s=617180\n全台親子活動地圖 https://i220n284.github.io/ta
+ iwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=617180
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

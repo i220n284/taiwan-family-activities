@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-344@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:史前館「尋精靈：尊嘟假嘟？沿藏佇遮！」
+LOCATION:國立臺灣史前文化博物館康樂本館時間織軸旁，臺
+ 東縣臺東市博物館路 1 號
+GEO:22.75879;121.09181
+DESCRIPTION:主辦：國立臺灣史前文化博物館\n適合：親子家
+ 庭\n時間：每日 10:00、14:00\n費用：每份材料 NT$150，入館
+ 票另計\n報名：現場登記，每場 20 人\n來源：Gliserland http
+ s://www.gliserland.com/12-25%e3%80%8112-26%e3%80%8112-27-%e5%8f%b0%e6%9d%b
+ 1%e9%80%b1%e6%9c%ab%e6%97%a5%e6%b4%bb%e5%8b%95%e6%8e%a8%e8%96%a6%ef%bd%9c2
+ 026%e8%81%96%e8%aa%95%e9%80%a3%e5%81%8710%e5%a4%a7%e6%b4%bb%e5%8b%95%e3%80
+ %81/\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://www.gliserland.com/12-25%e3%80%8112-26%e3%80%8112-27-%e5%8f%b0%
+ e6%9d%b1%e9%80%b1%e6%9c%ab%e6%97%a5%e6%b4%bb%e5%8b%95%e6%8e%a8%e8%96%a6%ef
+ %bd%9c2026%e8%81%96%e8%aa%95%e9%80%a3%e5%81%8710%e5%a4%a7%e6%b4%bb%e5%8b%9
+ 5%e3%80%81/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-35@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:大同分館「小小館員過聖誕」林老師說故事活動
+LOCATION:臺北市立圖書館大同分館B1樂齡學習中心，臺北市
+ 大同區重慶北路三段318號
+GEO:25.07427;121.51356
+DESCRIPTION:主辦：臺北市立圖書館大同分館\n適合：幼稚園
+ 至小學\n時間：14:30-16:00\n報名：親子或祖孫2人一組共20
+ 組，抽籤；報名11/25-12/14\n來源：臺北市立圖書館 https://t
+ pml.gov.taipei/News_Content.aspx?n=49F42C0F3A955E81&sms=9D72E82EC16F3E64&s
+ =652C1A5E71CC5422\n全台親子活動地圖 https://i220n284.github.io/tai
+ wan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://tpml.gov.taipei/News_Content.aspx?n=49F42C0F3A955E81&sms=9D72E8
+ 2EC16F3E64&s=652C1A5E71CC5422
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

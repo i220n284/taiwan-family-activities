@@ -1,14 +1,29 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-5@i220n284.github.io
-DTSTAMP:20261217T080000Z
+DTSTAMP:20261217T090253Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
 SUMMARY:2026光映淡水×異國文化市集（紅毛城）
 LOCATION:淡水紅毛城，新北市淡水區中正路28巷1號
-DESCRIPTION:主辦：新北市立淡水古蹟博物館\n適合：全齡
- 親子\n時間：10:30–17:30\n全台親子活動地圖
+GEO:25.17465;121.43336
+DESCRIPTION:主辦：新北市立淡水古蹟博物館\n適合：全齡親
+ 子\n時間：10:30–17:30\n費用：市集自由逛，入館門票依館
+ 方公告\n報名：免報名\n來源：台灣最新文創市集（主辦
+ 招募資訊） https://www.twmarket.tw/2026-12-1912-20-%e6%96%b0%e5%8c%97
+ %e5%b8%82-%e6%b7%a1%e6%b0%b4%e7%b4%85%e6%af%9b%e5%9f%8e-2026%e5%85%89%e6%9
+ 8%a0%e6%b7%a1%e6%b0%b4x%e7%95%b0%e5%9c%8b%e6%96%87%e5%8c%96%e5%b8%82%e9%9b
+ %86/\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://www.twmarket.tw/2026-12-1912-20-%e6%96%b0%e5%8c%97%e5%b8%82-%e6
+ %b7%a1%e6%b0%b4%e7%b4%85%e6%af%9b%e5%9f%8e-2026%e5%85%89%e6%98%a0%e6%b7%a1
+ %e6%b0%b4x%e7%95%b0%e5%9c%8b%e6%96%87%e5%8c%96%e5%b8%82%e9%9b%86/
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

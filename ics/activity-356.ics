@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-356@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:2026 Like 澎湖・幸福慢旅九大場館免費參觀
+LOCATION:澎湖生活博物館、海洋資源館、洪根深美術館、澎
+ 湖開拓館、第一賓館、化石館、小門地質探索館、龍門
+ 軍事遺址、西嶼彈藥本庫等；完整街道地址：各館未一
+ 併載明
+GEO:23.56716;119.57956
+DESCRIPTION:主辦：澎湖縣政府\n時間：依各館開放時間\n費
+ 用：九大場館免費參觀，另澎湖好行 3 條路線與全縣公
+ 車免費\n來源：蕃新聞 https://n.yam.com/Article/20261210697931\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://n.yam.com/Article/20261210697931
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

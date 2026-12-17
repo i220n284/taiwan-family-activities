@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-61@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Give Me Five－基隆少年合唱團5周年團慶音樂會
+LOCATION:基隆表演藝術中心演藝廳，基隆市中正區信一路181
+ 號
+GEO:25.08273;121.52049
+DESCRIPTION:主辦：基隆少年合唱團等\n適合：親子家庭\n時
+ 間：14:30–16:30\n費用：NT$500／NT$800／NT$2\,000（藝文贊助
+ 票）\n報名：OPENTIX 售票\n來源：基隆市文化觀光局 https:/
+ /klctb.klcg.gov.tw/News_Content.aspx?n=7488&s=19276\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://klctb.klcg.gov.tw/News_Content.aspx?n=7488&s=19276
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

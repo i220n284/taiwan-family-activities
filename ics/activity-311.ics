@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-311@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:2026-2027屏東四重溪溫泉季
+LOCATION:四重溪溫泉公園及溫泉區
+GEO:22.09377;120.74686
+DESCRIPTION:主辦：屏東縣政府\n適合：接駁6-12歲半價、未滿
+ 6歲免費\n來源：活動資訊 https://www.linego.me/news/6796\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6796
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

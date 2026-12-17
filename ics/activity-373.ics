@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-373@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027 金門新歲・百福齊至跨年晚會
+LOCATION:莒光共融公園；煙火於金門石雕公園
+GEO:24.38899;118.32657
+DESCRIPTION:主辦：金門縣文化局\n時間：18:00 至翌日 00:20，1
+ 8:30 開場\n報名：未載明，市集 35 攤、摸彩\n來源：遠見
+ 雜誌 https://www.gvm.com.tw/article/135255\n全台親子活動地圖 htt
+ ps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://www.gvm.com.tw/article/135255
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

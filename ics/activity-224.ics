@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-224@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:2026愛在彰化 miffy主題聖誕樹
+LOCATION:彰化縣立美術館前廣場，彰化縣彰化市卦山路3號
+GEO:24.07747;120.54582
+DESCRIPTION:主辦：彰化縣政府、彰化縣音樂河社會福利協會
+ \n時間：每晚17:30–22:00\n費用：官方未列票價\n來源：活
+ 動資訊 https://www.chcg.gov.tw/ch2/newsdetail.aspx?bull_id=443001&utm_s
+ ource=website&utm_medium=index&utm_campaign=news01\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://www.chcg.gov.tw/ch2/newsdetail.aspx?bull_id=443001&utm_source=w
+ ebsite&utm_medium=index&utm_campaign=news01
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

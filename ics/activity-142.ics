@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-142@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026奇美博物館聖誕週末
+LOCATION:奇美博物館戶外園區與館內空間，臺南市仁德區文
+ 華路二段66號
+GEO:22.93801;120.22609
+DESCRIPTION:主辦：奇美博物館\n適合：12歲以下兒童持有效
+ 證件免費入場\n時間：14:00–22:00（戶外園區09:30–22:00、
+ 館內09:30–21:30）\n費用：預售票300元、現場票350元；12歲
+ 以下持證件免費\n報名：預售於奇美官網、7-11 ibon、Klook
+ 、KKday等通路；當日票於戶外售票口09:30–20:30\n來源：NOW
+ news今日新聞 https://www.nownews.com/news/6897456?utm_source=recommend
+ &utm_medium=RWD&utm_content=6900923\n全台親子活動地圖 https://i220
+ n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.nownews.com/news/6897456?utm_source=recommend&utm_medium=RW
+ D&utm_content=6900923
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

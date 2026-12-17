@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-137@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:「繡一片神明衣」親子體驗工作坊
+LOCATION:國立臺灣歷史博物館湖畔教室，臺南市安南區長和
+ 路一段250號
+GEO:23.05865;120.23313
+DESCRIPTION:主辦：國立臺灣歷史博物館\n適合：親子\n時間
+ ：14:00–16:00（名額50位）\n報名：詳情與報名方式見臺史
+ 博官網或臉書（原始來源）\n來源：琅琅悅讀（國立臺灣
+ 歷史博物館供稿） https://reading.udn.com/read/story/122858/9939781
+ \n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activi
+ ties/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://reading.udn.com/read/story/122858/9939781
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-176@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:山宛然劇團兒童布袋戲《鷂婆在哪裡？》
+LOCATION:新竹縣政府文化局實驗劇場，新竹縣竹北市縣政九
+ 路146號
+GEO:24.83041;121.01183
+DESCRIPTION:主辦：山宛然劇團\n適合：5歲以上\n時間：每日1
+ 0:00、14:00\n費用：250元，OPENTIX售票\n來源：活動資訊 https
+ ://www.linego.me/news/6794\n全台親子活動地圖 https://i220n284.gith
+ ub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://www.linego.me/news/6794
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-70@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:《燈塔的故事-白沙岬燈塔》施政廷原畫展
+LOCATION:桃園市立圖書館總館3F兒藝展示區，桃園市桃園區
+ 南平路303號
+GEO:25.01855;121.30003
+DESCRIPTION:主辦：桃園市立圖書館\n適合：親子家庭\n時間
+ ：時間依主辦公告\n來源：桃園市立圖書館 https://www.typl.
+ gov.tw/Kids/Activity/Content/10303\n全台親子活動地圖 https://i220n
+ 284.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://www.typl.gov.tw/Kids/Activity/Content/10303
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-350@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20270410
+TRANSP:TRANSPARENT
+SUMMARY:臺東美術館戶外地景《潮脊之嶼》
+LOCATION:臺東美術館戶外展區
+GEO:22.76383;121.14938
+DESCRIPTION:主辦：臺東縣政府文化處\n時間：戶外園區全天
+ 開放；室內展館休館至 2027-04-09\n來源：中央社 https://www.
+ cna.com.tw/postwrite/chi/451039\n全台親子活動地圖 https://i220n284
+ .github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://www.cna.com.tw/postwrite/chi/451039
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

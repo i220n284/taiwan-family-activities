@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-42@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:文山劇場2027年《親子玩藝》活動系列
+LOCATION:文山劇場，臺北市文山區景文街32號
+GEO:24.992;121.54122
+DESCRIPTION:主辦：臺北市藝文推廣處文山劇場\n適合：孩童4
+ 至8歲(含)\n時間：指定週六10:00–11:40；場次1/9、1/23、2/13
+ 、2/20、3/6、3/20\n費用：200元（一票兩人，1名家長+1名4-8
+ 歲小朋友）\n報名：OPENTIX購票\n來源：OPENTIX兩廳院文化
+ 生活 https://www.opentix.life/event/2120402465031839745\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.opentix.life/event/2120402465031839745
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-351@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027 臺東跨年晚會－東漂去旅行
+LOCATION:國際地標／海濱公園
+GEO:22.75469;121.1467
+DESCRIPTION:時間：2026-12-31 17:30 至 2027-01-01 01:00\n費用：免費
+ 自由入場\n來源：食尚玩家 https://supertaste.tvbs.com.tw/travel/
+ 362846\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-
+ activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://supertaste.tvbs.com.tw/travel/362846
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

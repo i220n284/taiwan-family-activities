@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-321@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026屏東無人機航空嘉年華
+LOCATION:屏東縣遙控無人機飛行場，竹田鄉水源路
+GEO:22.58102;120.54788
+DESCRIPTION:費用：無人機足球、FPV穿越機及定翼無人機體驗
+ 免費\n來源：活動資訊 https://dearshunshun.tw/pingtung-family-even
+ ts/\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-act
+ ivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://dearshunshun.tw/pingtung-family-events/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-147@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:lovelovecircle聖誕三場：杯子蛋糕／提拉米蘇／大鵬
+ 老師戲劇科學
+LOCATION:東區（場館見貼文私訊確認）
+DESCRIPTION:主辦：lovelovecircle\n適合：4–10歲\n時間：12/20做
+ 杯子蛋糕、12/25做提拉米蘇、12/27繪本戲劇與科學（時間
+ 見貼文）\n報名：Threads私訊報名\n來源：Threads @lovelovecirc
+ le https://www.threads.com/@lovelovecircle/post/Dg89jr6jLuT\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.threads.com/@lovelovecircle/post/Dg89jr6jLuT
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

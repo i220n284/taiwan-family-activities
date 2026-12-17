@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-146@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20270501
+TRANSP:TRANSPARENT
+SUMMARY:2026鹽埕千燈季
+LOCATION:市定古蹟鹽埕出張所旁公園與廣場，臺南市南區鹽
+ 埕路131巷57號
+GEO:22.96759;120.18802
+DESCRIPTION:時間：每日18:00–22:00亮燈\n費用：免費賞燈\n來
+ 源：快樂的過每一天（部落格） https://ihappyday.tw/blog/post/
+ 20261121yancheng\n全台親子活動地圖 https://i220n284.github.io/taiw
+ an-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://ihappyday.tw/blog/post/20261121yancheng
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

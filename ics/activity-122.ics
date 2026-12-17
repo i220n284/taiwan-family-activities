@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-122@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:武陵農場櫻花季（交通管制期間）
+LOCATION:武陵農場，臺中市和平區武陵路
+GEO:24.35326;121.31014
+DESCRIPTION:來源：臺灣登山申請一站式服務網（雪霸國家公
+ 園管理處發布） https://hike.taiwan.gov.tw/en/news_0_1.aspx?id=5036\
+ n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activit
+ ies/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://hike.taiwan.gov.tw/en/news_0_1.aspx?id=5036
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

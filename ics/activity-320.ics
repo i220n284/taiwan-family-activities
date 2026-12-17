@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-320@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:親子劇場《聖誕玩具奇遇記》
+LOCATION:TQ mart頂甲生鮮購物超市3樓，屏東市廣東路1410號
+GEO:22.68605;120.47811
+DESCRIPTION:主辦：麻咕麻酷創作劇團\n來源：活動資訊 https:
+ //dearshunshun.tw/pingtung-family-events/\n全台親子活動地圖 https:
+ //i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://dearshunshun.tw/pingtung-family-events/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

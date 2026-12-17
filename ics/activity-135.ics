@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-135@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:南瀛親子館故事+體能幾何拼貼樂
+LOCATION:南瀛親子館4樓課程區，臺南市新營區中正路32號
+GEO:23.31069;120.31666
+DESCRIPTION:適合：2歲至未滿5歲幼兒及其家長\n時間：10:00–
+ 11:00\n報名：線上報名，開放至2026-12-21 23:59\n來源：臺南
+ 市育兒資源網 https://childcare.tainan.gov.tw/ParentingActDt?a_id=938
+ 0\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activ
+ ities/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://childcare.tainan.gov.tw/ParentingActDt?a_id=9380
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

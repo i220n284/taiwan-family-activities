@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-207@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:苗栗CHILL & FUN親子同樂活動
+LOCATION:竹南運動公園
+GEO:24.68926;120.88816
+DESCRIPTION:主辦：苗栗縣政府\n時間：13:00–18:00\n來源：活
+ 動資訊 https://news.tvbs.com.tw/entertainment/music/4061968\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://news.tvbs.com.tw/entertainment/music/4061968
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

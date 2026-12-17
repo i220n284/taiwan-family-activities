@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-354@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:臺東有機友善農夫市集
+LOCATION:浙江路
+GEO:22.76318;121.14925
+DESCRIPTION:時間：15:00–18:00\n來源：集時通 https://jstmarket.tw
+ /news/weekly-markets-20261214\n全台親子活動地圖 https://i220n284.g
+ ithub.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://jstmarket.tw/news/weekly-markets-20261214
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

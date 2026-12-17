@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-218@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:115年度頭份市客語說故事活動（12月場）
+LOCATION:頭份親子館，頭份市合興街32號
+GEO:24.69728;120.8957
+DESCRIPTION:主辦：頭份市公所\n適合：3-6歲\n時間：週六10:00
+ –11:30，12/19《紅圓圓和黑圓圓》＋冬至湯圓黏土畫\n費
+ 用：免費，線上報名 https://www.beclass.com/rid=30527d36a85b4bd7b7
+ 53\n報名：免費，線上報名 https://www.beclass.com/rid=30527d36a85
+ b4bd7b753\n來源：全國藝文活動資訊系統 https://event.moc.gov.t
+ w/search-2878149.html\n全台親子活動地圖 https://i220n284.github.io
+ /taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2878149.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

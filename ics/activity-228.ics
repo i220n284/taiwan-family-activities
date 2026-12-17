@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-228@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:箏韻流芳｜新象樂團
+LOCATION:員林演藝廳小劇場，彰化縣員林市員林大道二段99
+ 號
+GEO:23.94898;120.57927
+DESCRIPTION:主辦：新象樂團等在地團隊\n適合：主辦建議6歲
+ 以上親子共賞\n時間：14:30開演（14:00入場）\n費用：免票
+ 自由入場\n來源：活動資訊 https://www.linego.me/news/6802\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6802
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

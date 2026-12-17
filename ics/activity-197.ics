@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-197@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:241藝術空間雙聯展「形．偈－未境之域」「世紀閃
+ 耀」
+LOCATION:新竹市241藝術空間，新竹市東區中央路241號6樓
+GEO:24.80967;120.97623
+DESCRIPTION:主辦：新竹市文化局\n時間：週二至週日10:00–18
+ :00\n來源：活動資訊 https://www.cna.com.tw/postwrite/chi/452841\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.cna.com.tw/postwrite/chi/452841
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

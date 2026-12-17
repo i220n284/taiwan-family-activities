@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-134@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:安南區親子悠遊館假日預約入館（上午場自由探索
+ ）
+LOCATION:臺南市安南區親子悠遊館
+DESCRIPTION:適合：0歲至未滿7歲幼兒及其家長\n時間：09:00–
+ 10:20（09:10前完成報到）\n報名：線上報名，開放至2026-12-
+ 18 23:59\n來源：臺南市育兒資源網 https://childcare.tainan.gov.t
+ w/ParentingActDt?a_id=9700\n全台親子活動地圖 https://i220n284.gith
+ ub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://childcare.tainan.gov.tw/ParentingActDt?a_id=9700
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

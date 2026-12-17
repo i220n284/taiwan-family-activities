@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-377@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:馬祖跨年 Chill!! 2026–2027 馬祖跨年晚會
+LOCATION:白馬王公園（介壽澳口公園）
+GEO:26.15436;119.95177
+DESCRIPTION:主辦：連江縣交通旅遊局\n適合：未載明，含親
+ 子互動與酪梨姐姐、南瓜哥哥演出\n時間：19:00 開放入場
+ 、20:00–23:59 演出\n費用：不售票\n報名：未載明，另有
+ 美食市集、拍貼機、摸彩\n來源：文化部全國藝文活動資
+ 訊系統 https://event.moc.gov.tw/search-2896984.html\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2896984.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

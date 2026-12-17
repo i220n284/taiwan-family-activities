@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-75@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:IKEA桃園店聖誕夢想村手作
+LOCATION:IKEA桃園店4F斯莫蘭魔法森林前廣場，桃園市中壢區
+ 高鐵站前東路一段1號
+GEO:25.0138;121.21729
+DESCRIPTION:主辦：IKEA桃園店\n適合：宜家卡卡友之4-8歲兒童
+ \n時間：12/6、12/13、12/20、12/27，14:00-15:00/15:30-16:30\n費用
+ ：100元/人\n報名：活動當日12:30起索取號碼牌，每場15名\
+ n來源：IKEA桃園店 (@IKEATYS) https://www.facebook.com/IKEATYS/posts/
+ pfbid02qQMjzEK3ahh5cqvr6bss8kjH8xJT86zHvoajEWFj5zGNy9nWddWqhrnECGkbFnBLl\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/IKEATYS/posts/pfbid02qQMjzEK3ahh5cqvr6bss8kjH8
+ xJT86zHvoajEWFj5zGNy9nWddWqhrnECGkbFnBLl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-81@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:吉祥刻印－肖形印與單字印創作體驗（橫山書法藝
+ 術館）
+LOCATION:橫山書法藝術館B棟1樓，桃園市大園區大仁路100號
+GEO:25.02121;121.21874
+DESCRIPTION:主辦：桃園市立美術館｜橫山書法藝術館\n適合
+ ：建議10歲以上\n時間：14:00-16:00（13:30-14:00報到）\n費用
+ ：500元/人（含當日展覽門票）\n報名：線上報名購票，
+ 上限20人\n來源：桃園市立美術館售票頁 https://tmofa.fontick
+ et.com/ticket/5JjAgakzyQZ07YP3\n全台親子活動地圖 https://i220n284.
+ github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://tmofa.fonticket.com/ticket/5JjAgakzyQZ07YP3
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

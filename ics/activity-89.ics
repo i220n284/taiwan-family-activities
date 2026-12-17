@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-89@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:動念如一：營氣動、致虛無—吳炫三、吳奇娜父女
+ 雙個展
+LOCATION:宜蘭美術館101、201、202展覽室，宜蘭縣宜蘭市中山
+ 路三段1號
+GEO:24.75711;121.75267
+DESCRIPTION:主辦：宜蘭縣政府文化局／宜蘭美術館\n適合：
+ 親子家庭\n時間：週二至週日09:00–17:00（週一休，國定
+ 假日開放）\n費用：全票50元、優待票30元，宜蘭縣民免
+ 費\n來源：宜蘭縣政府文化局 https://www.ilccb.gov.tw/News_Conte
+ nt.aspx?n=10203&s=410556\n全台親子活動地圖 https://i220n284.github
+ .io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.ilccb.gov.tw/News_Content.aspx?n=10203&s=410556
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

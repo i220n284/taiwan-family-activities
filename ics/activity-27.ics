@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-27@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2026臺北耶誕愛無限
+LOCATION:大安森林公園、捷運大安森林公園站陽光大廳，臺
+ 北市大安區新生南路二段1號(大安森林公園)
+GEO:25.03102;121.53553
+DESCRIPTION:主辦：觀光傳播局（臺北市政府觀光傳播局）\n
+ 適合：親子家庭\n時間：每日17:00-22:00亮燈\n來源：臺北
+ 旅遊網 https://travel.taipei/zh-tw/event-calendar/details/66401\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://travel.taipei/zh-tw/event-calendar/details/66401
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

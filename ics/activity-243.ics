@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-243@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:2026信義鄉《和平．盼望》聖誕系列活動：聖誕音樂
+ 市集
+LOCATION:羅娜景觀園區（信義鄉羅娜村）
+GEO:23.69681;120.85442
+DESCRIPTION:主辦：南投縣信義鄉公所\n時間：市集13:00–19:00
+ 、舞台15:00–20:00\n費用：不售票\n來源：全國藝文活動資
+ 訊系統 https://event.moc.gov.tw/search-2894232.html\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2894232.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

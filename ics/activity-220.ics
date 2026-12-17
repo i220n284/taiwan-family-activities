@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-220@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:2027苗北新春藝廊《羊羊得意：繪本與玩偶的奇想世
+ 界》
+LOCATION:苗北藝文中心B1藝廊，苗栗縣竹南鎮公園路206號
+GEO:24.69096;120.88612
+DESCRIPTION:主辦：苗栗縣苗北藝文中心\n來源：活動資訊 htt
+ ps://www.miaobeiac.org/mod/course/index.php?REQUEST_ID=SAJTHC1UVXxKWXA2XS9
+ BWQ1TAE0\n全台親子活動地圖 https://i220n284.github.io/taiwan-famil
+ y-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.miaobeiac.org/mod/course/index.php?REQUEST_ID=SAJTHC1UVXxKW
+ XA2XS9BWQ1TAE0
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

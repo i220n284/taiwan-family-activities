@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-117@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:12/24皮斯童樂繪
+LOCATION:臺中市立圖書館東區分館2樓嬰幼兒區，臺中市東
+ 區建德街144號
+GEO:24.12941;120.68961
+DESCRIPTION:主辦：太平親子館（主講）\n適合：0–4歲親子
+ 組\n時間：10:00–10:40\n來源：臺中市政府文化局藝文活動
+ 查詢 https://activity.culture.taichung.gov.tw/activites/index-1.asp?id=1
+ 60605\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-a
+ ctivities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://activity.culture.taichung.gov.tw/activites/index-1.asp?id=16060
+ 5
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

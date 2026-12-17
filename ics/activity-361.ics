@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-361@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:墨行其間－當代國際版印性藝術展
+LOCATION:洪根深美術館，澎湖縣馬公市民族路 22 號
+GEO:23.56525;119.56393
+DESCRIPTION:時間：09:00–17:00\n來源：文化部全國藝文活動資
+ 訊系統 https://event.moc.gov.tw/search-results-10-100.html\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-results-10-100.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

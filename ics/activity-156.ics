@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-156@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:115年12月繪本幸福•親子一起GO
+LOCATION:高雄市社會局婦女及青少年活動中心（萬象屋／兒
+ 童科學遊戲室），高雄市鳳山區光復路二段120號
+GEO:22.62977;120.34696
+DESCRIPTION:主辦：高雄市政府社會局婦女及青少年活動中心
+ \n適合：親子家庭\n時間：12/17 10:30–11:00（萬象屋）、12/
+ 19 10:30–11:30（兒童科學遊戲室）\n費用：免費\n報名：電
+ 話預約（07-7466900#245或262）或至服務台現場報名\n來源：
+ 高雄市社會局婦女及青少年活動中心官網 https://play.kcg.go
+ v.tw/News_Content.aspx?n=8F9366625915CFE1&sms=1D5185A50CD8B5B6&s=E8E74B76B
+ 110FD8A\n全台親子活動地圖 https://i220n284.github.io/taiwan-family
+ -activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://play.kcg.gov.tw/News_Content.aspx?n=8F9366625915CFE1&sms=1D5185
+ A50CD8B5B6&s=E8E74B76B110FD8A
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

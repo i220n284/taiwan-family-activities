@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-154@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:故事達人說故事（梓官分館）
+LOCATION:高雄市立圖書館梓官分館3F多功能教室，高雄市梓
+ 官區梓官路263號
+GEO:22.76043;120.26682
+DESCRIPTION:主辦：高雄市立圖書館梓官分館\n適合：親子（
+ 以親子為單位報名）\n時間：10:00開始，含手作不超過1小
+ 時\n費用：免費\n報名：線上報名，親子為單位限15組，
+ 先報先得（報名期間2026-12-15 17:00至12-17 12:00）\n來源：高
+ 雄市立圖書館官網 https://www.ksml.edu.tw/ReaderRegist/Details.aspx
+ ?Parser=99%2C8%2C1337%2C%2C%2C%2C%2C6772\n全台親子活動地圖 https:/
+ /i220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://www.ksml.edu.tw/ReaderRegist/Details.aspx?Parser=99%2C8%2C1337%
+ 2C%2C%2C%2C%2C6772
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

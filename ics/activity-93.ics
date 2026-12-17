@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-93@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:宜蘭傳藝園區12月主題演出《媽祖虎爺降魔錄》
+LOCATION:宜蘭傳藝園區廟埕廣場，宜蘭縣五結鄉五濱路二段
+ 201號
+GEO:24.68592;121.82321
+DESCRIPTION:主辦：全聯善美的文化藝術基金會／宜蘭傳藝園
+ 區（演出：五洲勝義閣掌中劇團）\n適合：親子家庭\n時
+ 間：週一至週四13:00；週五至週日13:00、15:30\n費用：憑園
+ 區門票入場（普通票150元起）\n來源：宜蘭傳藝園區 https
+ ://www.px-sunmake.org.tw/news/107\n全台親子活動地圖 https://i220n2
+ 84.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://www.px-sunmake.org.tw/news/107
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

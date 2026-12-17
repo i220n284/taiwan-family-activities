@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-185@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:把四季做成甜點：日式和菓子手作體驗
+LOCATION:新竹縣立總圖書館B2城市灶下
+DESCRIPTION:主辦：璟 wagashi\n適合：7歲以上親子組\n時間：14
+ :00–17:00\n來源：活動資訊 https://baba-mama.pages.dev/tw/hsinchu-
+ county\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-
+ activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://baba-mama.pages.dev/tw/hsinchu-county
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

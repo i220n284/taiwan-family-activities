@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-149@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:2027高雄冬日遊樂園｜小小兵
+LOCATION:愛河灣及高雄港16-18號碼頭，高雄市鹽埕區愛河灣
+ 及高雄港16-18號碼頭
+GEO:22.61836;120.28517
+DESCRIPTION:主辦：高雄市政府\n來源：高雄旅遊網（高雄市
+ 政府觀光局） https://khh.travel/zh-tw/event/calendardetail/8187/\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://khh.travel/zh-tw/event/calendardetail/8187/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

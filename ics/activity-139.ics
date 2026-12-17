@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-139@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:太陽國度的故事大冒險──西班牙主題書展
+LOCATION:國立臺灣文學館B1文學樂園，臺南市中西區中正路1
+ 號
+GEO:22.992064;120.203953
+DESCRIPTION:主辦：國立臺灣文學館\n時間：09:00–18:00\n費用
+ ：不售票\n來源：全國藝文活動資訊系統 https://event.moc.go
+ v.tw/search-2895326.html\n全台親子活動地圖 https://i220n284.github
+ .io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2895326.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

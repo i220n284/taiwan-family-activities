@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-72@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026富岡鐵道藝術生活節「即將抵達—富岡」
+LOCATION:臺鐵富岡火車站前廣場及周邊街區，桃園市楊梅區
+ 富岡里成功路37號（富岡火車站）
+GEO:24.93436;121.08309
+DESCRIPTION:主辦：桃園市政府文化局\n適合：親子家庭\n時
+ 間：區間月台市集週末11:00-18:00；各節目依公告\n報名：
+ 部分行程需購票/報名\n來源：桃園市政府客家事務局轉
+ 知 http://www.hakka.tycg.gov.tw/News_Content.aspx?n=11373&s=1999363\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:http://www.hakka.tycg.gov.tw/News_Content.aspx?n=11373&s=1999363
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

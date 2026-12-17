@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-267@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:雲林故事館19周年館慶
+LOCATION:雲林故事館，雲林縣虎尾鎮林森路一段528號
+GEO:23.70908;120.43283
+DESCRIPTION:主辦：雲林故事館\n適合：6歲以下免費入館\n時
+ 間：12/20兒童劇11:00–12:00、竹工藝14:00–15:00\n費用：入
+ 館清潔費50元，設籍雲林、6歲以下及身障者免費，材料
+ 費另計\n來源：活動資訊 https://www.linego.me/news/6798\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6798
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

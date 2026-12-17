@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-150@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:2026高雄聖誕生活節
+LOCATION:中央公園，高雄市前金區中華三路
+GEO:22.62336;120.29784
+DESCRIPTION:主辦：高雄市政府經濟發展局、高雄市政府文化
+ 局\n時間：聖誕樹/主題燈飾每日17:30–24:00，飄雪秀17:30
+ 起每30分鐘一場；聖誕黃金週12/19–12/27\n來源：Threads @guo
+ _shao_hao https://www.threads.com/@guo_shao_hao/post/DfkRYqCo1Rs\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.threads.com/@guo_shao_hao/post/DfkRYqCo1Rs
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

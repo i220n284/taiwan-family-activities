@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-200@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:馨生公益市集
+LOCATION:遠東巨城購物中心6F特賣場
+DESCRIPTION:主辦：遠東巨城購物中心\n費用：免費入場，消
+ 費自付\n來源：活動資訊 https://udn.com/news/story/7241/9940321\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://udn.com/news/story/7241/9940321
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-205@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:2026苗栗耶誕城－苗栗來尞CHILL耶誕
+LOCATION:苗北藝文中心、竹南運動公園，苗北藝文中心苗栗
+ 縣竹南鎮公園路206號
+GEO:24.69074;120.88595
+DESCRIPTION:主辦：苗栗縣政府、苗北藝文中心\n時間：每日1
+ 7:00–23:00亮燈\n費用：拉拉熊與角落小夥伴21處主題燈景
+ ，元旦起換新春造型。主燈秀場次來源有5場與9場兩說，
+ 請以官方公告為準。\n來源：活動資訊 https://news.tvbs.com.t
+ w/entertainment/music/4061968\n全台親子活動地圖 https://i220n284.g
+ ithub.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://news.tvbs.com.tw/entertainment/music/4061968
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

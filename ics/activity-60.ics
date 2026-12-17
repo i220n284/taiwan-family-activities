@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-60@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:2026聖誕愛無限・光照基隆港音樂園遊會
+LOCATION:基隆城際轉運站大頂棚下，基隆市仁愛區港西街5
+ 號
+GEO:25.13239;121.73959
+DESCRIPTION:主辦：基隆市政府民政處及在地協會／教會等\n
+ 適合：親子家庭\n時間：15:00–20:00\n來源：Facebook「基隆
+ 愛無限」 https://www.facebook.com/permalink.php?story_fbid=pfbid02j9nq
+ X1whYVyhEBDGa3t2Q88Vy326r5SJjymdcD5SL8Y5m6vSmnNjFq3nh5njTB2il&id=100089574
+ 921277\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-
+ activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid02j9nqX1whYVyhEB
+ DGa3t2Q88Vy326r5SJjymdcD5SL8Y5m6vSmnNjFq3nh5njTB2il&id=100089574921277
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

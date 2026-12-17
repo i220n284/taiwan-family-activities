@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-319@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:潮州聖誕金勾盃×叮叮噹市集
+LOCATION:潮好玩幸福村，屏東縣潮州鎮光春路292號
+GEO:22.53488;120.54049
+DESCRIPTION:費用：聖誕杯子蛋糕DIY每份100元（做2顆）\n來源
+ ：活動資訊 https://dearshunshun.tw/pingtung-family-events/\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://dearshunshun.tw/pingtung-family-events/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

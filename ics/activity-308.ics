@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-308@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:阿猴城媽祖燈區（慈鳳宮周邊）
+LOCATION:慈鳳宮周邊永福路一帶，屏東市中山路39號（慈鳳
+ 宮）
+GEO:22.67094;120.48625
+DESCRIPTION:主辦：屏東縣政府\n來源：活動資訊 https://www.lin
+ ego.me/news/6796\n全台親子活動地圖 https://i220n284.github.io/taiw
+ an-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://www.linego.me/news/6796
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

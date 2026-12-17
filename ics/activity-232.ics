@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-232@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:千載絃管．喧天亂彈－彰化南北管與九甲戲曲文物
+ 常設展
+LOCATION:南北管音樂戲曲館，彰化縣彰化市平和七街66號
+GEO:24.06832;120.53065
+DESCRIPTION:主辦：彰化縣文化局\n時間：09:00–17:00；學習單
+ 小禮至\n費用：官方未列票價\n來源：活動資訊 https://www.
+ linego.me/news/6802\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.linego.me/news/6802
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

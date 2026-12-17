@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-182@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:聖誕童話－一場專屬於冬日的古典沙龍
+LOCATION:新竹縣立總圖書館兒童室不外借區
+GEO:24.83973;121.00417
+DESCRIPTION:主辦：芯樂音樂\n適合：3-8歲親子\n時間：16:30–
+ 17:30\n來源：活動資訊 https://baba-mama.pages.dev/tw/hsinchu-county
+ \n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activi
+ ties/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://baba-mama.pages.dev/tw/hsinchu-county
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

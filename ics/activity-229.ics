@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-229@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026卦山天空音樂會：彰化青年管樂團《冬日聖誕經
+ 典》
+LOCATION:國立彰化生活美學館游藝堂，彰化縣彰化市卦山路
+ 18號
+GEO:24.07579;120.55715
+DESCRIPTION:主辦：國立彰化生活美學館、彰化青年管樂團\n
+ 時間：16:00–17:00\n費用：免費\n來源：活動資訊 https://www
+ .linego.me/news/6802\n全台親子活動地圖 https://i220n284.github.io/
+ taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://www.linego.me/news/6802
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

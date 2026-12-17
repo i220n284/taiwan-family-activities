@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-355@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:南寮社區「雞母狗捏捏樂」冬季農村小旅行
+LOCATION:南寮社區；完整集合地址：未載明
+GEO:23.58418;119.67141
+DESCRIPTION:主辦：澎湖縣政府「2026 Like 澎湖・幸福慢旅」\n
+ 來源：蕃新聞 https://n.yam.com/Article/20261210697931\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://n.yam.com/Article/20261210697931
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

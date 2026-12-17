@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-66@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:桃園市土地公文化館常設展-201兒童互動空間
+LOCATION:桃園市土地公文化館201兒童互動空間，桃園市桃園
+ 區三民路一段100號
+GEO:24.99821;121.3212
+DESCRIPTION:主辦：桃園市政府文化局/桃園市土地公文化館\n
+ 適合：親子家庭\n時間：09:00-17:00，週一及國定假日休館\
+ n費用：不售票\n來源：全國藝文活動資訊系統 https://event
+ .moc.gov.tw/search-2839431.html\n全台親子活動地圖 https://i220n284
+ .github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2839431.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

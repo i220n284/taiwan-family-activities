@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-268@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270121
+TRANSP:TRANSPARENT
+SUMMARY:二崙故事屋《草木之間－民俗植物誌：節慶與飲食
+ 篇》
+LOCATION:二崙故事屋，雲林縣二崙鄉中山路102號
+GEO:23.77078;120.41303
+DESCRIPTION:主辦：二崙故事屋\n時間：週末14:00–14:30「來說
+ 故事」\n費用：官方未列票價\n來源：活動資訊 https://www.
+ linego.me/news/6798\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.linego.me/news/6798
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

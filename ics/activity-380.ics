@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-380@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:「飛行魔法學院」無人機足球高年級培訓營
+LOCATION:塘岐國小
+GEO:26.22549;119.99696
+DESCRIPTION:主辦：連江縣自造教育及科技中心\n適合：國小
+ 五、六年級，限 20 名，家長無須陪同\n時間：09:00–16:00\
+ n來源：馬祖日報 https://www.matsu-news.gov.tw/news/article/246783\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.matsu-news.gov.tw/news/article/246783
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

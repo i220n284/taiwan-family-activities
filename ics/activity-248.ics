@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-248@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:中興分館「聖誕閱讀派對」、「冬日動物萬花筒」
+ 主題童書展
+LOCATION:國立公共資訊圖書館中興分館1樓兒童室，南投縣
+ 南投市中興新村光華路123號
+GEO:23.94992;120.6939
+DESCRIPTION:主辦：國立公共資訊圖書館中興分館\n費用：官
+ 方未列票價\n來源：活動資訊 https://www.linego.me/news/6797\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6797
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

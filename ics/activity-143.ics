@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-143@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:2026森之市聖誕市集台南場（森誕小村）
+LOCATION:水交社文化園區戶外園區，臺南市南區大成路
+GEO:22.97544;120.19378
+DESCRIPTION:主辦：森之市\n時間：14:00–20:00\n費用：免費入
+ 場\n來源：WalkerLand窩客島 https://www.walkerland.com.tw/subject/vi
+ ew/425879\n全台親子活動地圖 https://i220n284.github.io/taiwan-fami
+ ly-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.walkerland.com.tw/subject/view/425879
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

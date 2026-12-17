@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-101@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:宜蘭縣壯圍親子館「聖誕樹DIY」
+LOCATION:宜蘭縣壯圍親子館，宜蘭縣壯圍鄉古亭路81號（古
+ 亭國小內）
+GEO:24.77156;121.79819
+DESCRIPTION:主辦：宜蘭縣壯圍親子館\n適合：親子家庭\n時
+ 間：10:00–11:00（提前10分鐘報到）\n費用：免費\n報名：
+ 已額滿（貼文載明，當日親子遊戲區因活動額滿關閉）\n
+ 來源：宜蘭縣壯圍親子館（2026-12-15發文） https://www.facebo
+ ok.com/permalink.php?story_fbid=pfbid0rVPFDGggfxisUB5omsNBD3HRKi4zbo3SwcBf
+ 4cKzUkLbQeiWH8AaJQ1n4ivsGCoDl&id=100057097343925\n全台親子活動地圖
+  https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid0rVPFDGggfxisUB5
+ omsNBD3HRKi4zbo3SwcBf4cKzUkLbQeiWH8AaJQ1n4ivsGCoDl&id=100057097343925
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

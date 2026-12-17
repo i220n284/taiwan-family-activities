@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-153@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:衛武營芭蕾舞劇《遇見胡桃鉗》
+LOCATION:衛武營國家藝術文化中心戲劇院，高雄市鳳山區三
+ 多一路1號
+GEO:22.6230179238508;120.342434118507
+DESCRIPTION:時間：12/18 19:30–21:30、12/19 14:30–16:30、12/20 14:3
+ 0–16:30\n費用：600–1500元\n報名：OPENTIX售票\n來源：OPENTI
+ X兩廳院文化生活 https://www.opentix.life/event/2085331757159772161\
+ n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activit
+ ies/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.opentix.life/event/2085331757159772161
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

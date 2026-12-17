@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-301@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:手捧圓月半導體：lololol、eteam雙個展
+LOCATION:嘉義市立美術館側棟二樓特展廳，嘉義市西區廣寧
+ 街101號
+GEO:23.47712;120.44077
+DESCRIPTION:主辦：嘉義市立美術館\n費用：全票50元、團體
+ 票35元、優待票25元，嘉義市民免費\n來源：活動資訊 http
+ s://www.linego.me/news/6795\n全台親子活動地圖 https://i220n284.git
+ hub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://www.linego.me/news/6795
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

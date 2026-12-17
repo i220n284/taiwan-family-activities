@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-276@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:學習好日集
+LOCATION:嘉藝點水道頭文創聚落，嘉義縣朴子市山通路14號
+GEO:23.46662;120.25404
+DESCRIPTION:主辦：嘉義縣文化觀光局\n來源：活動資訊 https:
+ //www.linego.me/news/6795\n全台親子活動地圖 https://i220n284.githu
+ b.io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.linego.me/news/6795
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

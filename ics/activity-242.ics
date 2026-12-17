@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-242@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:2027竹山竹藝燈會-竹光漫步．羊溢幸福
+LOCATION:竹山菸葉館、竹山市區
+GEO:23.79881;120.70073
+DESCRIPTION:主辦：南投縣竹山鎮公所\n時間：17:00–22:00（系
+ 統另列起，兩者不一致）\n費用：不售票\n來源：全國藝
+ 文活動資訊系統 https://event.moc.gov.tw/search-2897321.html\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2897321.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

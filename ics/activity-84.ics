@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-84@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:聖誕植感・香冠柏苔球（壢小故事森林）
+LOCATION:壢小故事森林，桃園市中壢區博愛路52號
+GEO:24.95379;121.22028
+DESCRIPTION:主辦：喬喬的自然手作教室\n適合：親子家庭\n
+ 時間：15:00-16:30（BeClass加開場；另有12/13場次已過/額滿
+ ）\n費用：699元/人\n報名：BeClass報名至12/10（已截止，名
+ 額請洽主辦）\n來源：壢小故事森林 (@lixiaostory52) https://w
+ ww.threads.com/@lixiaostory52/post/Df7MVTaAXuO\n全台親子活動地圖 h
+ ttps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://www.threads.com/@lixiaostory52/post/Df7MVTaAXuO
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

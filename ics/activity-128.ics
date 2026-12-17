@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-128@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:2026台中好聖誕
+LOCATION:臺中市民廣場，臺中市西區公益路
+GEO:24.15129;120.66387
+DESCRIPTION:主辦：臺中市政府民政局\n來源：臺中市政府民
+ 政局 Facebook https://www.facebook.com/civilQ/posts/pfbid0F6TG7zTSrngvtH
+ oYALmkpsepDG48TKVi8CUuEb71zygQ2Xu7KgYf7otMPzEBP9hQl\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/civilQ/posts/pfbid0F6TG7zTSrngvtHoYALmkpsepDG4
+ 8TKVi8CUuEb71zygQ2Xu7KgYf7otMPzEBP9hQl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

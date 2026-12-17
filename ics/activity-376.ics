@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-376@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+TRANSP:TRANSPARENT
+SUMMARY:2027 歡樂冬令「金門披風探險隊－騎尋風獅爺」
+LOCATION:騎行尋訪風獅爺、翟山坑道、獅山砲陣地、金門大
+ 橋；集合地點完整地址：未載明
+GEO:24.5236;118.4106
+DESCRIPTION:主辦：救國團\n適合：國小五年級至社會青年\n
+ 時間：三天兩夜\n費用：NT$15\,000，含交通、膳食、住宿
+ 、體驗，早鳥優惠另列\n報名：URL 未載明\n來源：蕃新聞
+  https://n.yam.com/Article/20261119587032\n全台親子活動地圖 https:
+ //i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://n.yam.com/Article/20261119587032
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

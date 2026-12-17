@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-130@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:2027龍崎光節：空山祭《山息共鳴》
+LOCATION:虎形山公園（從龍崎國小校門入場），臺南市龍崎
+ 區崎頂里新市子49號
+GEO:22.964720477089752;120.35983632656705
+DESCRIPTION:主辦：臺南市政府文化局\n時間：每週四至週日1
+ 8:00–22:00開放看展\n費用：門票已開賣（單日票及限量「
+ 無限卡」），票價見原始來源\n來源：青年日報（引用臺
+ 南市文化局資訊） https://www.ydn.com.tw/tw/News/ugC_News_Detail.as
+ px?ID=652522\n全台親子活動地圖 https://i220n284.github.io/taiwan-f
+ amily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=652522
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

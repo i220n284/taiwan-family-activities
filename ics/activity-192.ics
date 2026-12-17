@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-192@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026新竹市城市願景展「風城編碼・新竹」
+LOCATION:新竹市文創館，新竹市東區公道五路三段8號
+GEO:24.80671;120.99189
+DESCRIPTION:主辦：新竹市政府\n時間：每日10:00–18:00\n費用
+ ：免費\n來源：活動資訊 https://www.cna.com.tw/postwrite/chi/4530
+ 93\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-acti
+ vities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://www.cna.com.tw/postwrite/chi/453093
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

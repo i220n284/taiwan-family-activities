@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-87@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:2027年春季巧虎大型舞台劇《尋找蒙娜麗莎的微笑》
+ 桃園場
+LOCATION:桃園展演中心展演廳，桃園市桃園區中正路1188號
+GEO:25.01747;121.2986
+DESCRIPTION:主辦：巧連智（Benesse）\n適合：親子家庭\n時間
+ ：每日10:30、14:30，約85分鐘含中場15分鐘\n費用：500/700/90
+ 0/1200/1500/1700/2000元\n報名：年代售票購票\n來源：巧連智 
+ https://www.benesse.com.tw/magazine/show/27spring/index.html\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.benesse.com.tw/magazine/show/27spring/index.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

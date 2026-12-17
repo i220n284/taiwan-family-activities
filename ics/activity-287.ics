@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-287@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:布袋戲音樂劇《重生》
+LOCATION:嘉義縣表演藝術中心實驗劇場，嘉義縣民雄鄉建國
+ 路二段265號
+GEO:23.54339;120.43285
+DESCRIPTION:主辦：三昧堂與迴響樂集\n來源：活動資訊 https:
+ //n.yam.com/Article/20261203655010\n全台親子活動地圖 https://i220n
+ 284.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://n.yam.com/Article/20261203655010
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

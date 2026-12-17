@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-69@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:華泰名品城 Christmas Wonderland 聖誕村
+LOCATION:GLORIA OUTLETS華泰名品城一至三期廣場，桃園市中壢
+ 區春德路189號
+GEO:25.01431;121.21277
+DESCRIPTION:主辦：華泰名品城\n適合：親子家庭\n時間：營
+ 業11:00-21:00（五六日至22:00）；飄雪燈音秀每日16:30-20:00
+ 整點/半點；馬戲遊行12/19、12/25 19:00-20:00\n來源：華泰名
+ 品城官網活動列表（內容以鏡週刊引主辦資料補充） http
+ s://www.gloriaoutlets.com/chi/news_content/1555/\n全台親子活動地圖
+  https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://www.gloriaoutlets.com/chi/news_content/1555/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

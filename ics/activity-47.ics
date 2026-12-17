@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-47@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20300101
+TRANSP:TRANSPARENT
+SUMMARY:以海為度 Nautical World 常設展
+LOCATION:陽明海洋文化藝術館，基隆市仁愛區港西街4號
+GEO:25.13264;121.74011
+DESCRIPTION:主辦：財團法人陽明海運文化基金會\n適合：親
+ 子家庭\n時間：週二至週日09:00–17:00，售票至16:00；週一
+ 、除夕與大年初一休館\n費用：全票NT$150、優待票NT$100；
+ 65歲以上、6歲以下兒童、身心障礙者及陪同者等免費\n來
+ 源：陽明海運文化基金會／陽明海洋文化藝術館 https://ym
+ culture.org.tw/tw/Exhibition/ExhibitionDetail/OCAM/113\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://ymculture.org.tw/tw/Exhibition/ExhibitionDetail/OCAM/113
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-365@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:大嶼常民生活文物常設展
+LOCATION:老人文康活動中心常民生活文物館
+DESCRIPTION:主辦：七美鄉公所\n時間：08:00–11:30、14:00–17:0
+ 0，週六、日休館\n來源：文化部全國藝文活動資訊系統 h
+ ttps://event.moc.gov.tw/search-2835681.html\n全台親子活動地圖 http
+ s://i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2835681.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

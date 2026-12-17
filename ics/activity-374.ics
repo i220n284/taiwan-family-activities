@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-374@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:金湖鎮 116 年元旦升旗典禮暨健走活動
+LOCATION:健走起點金湖國小自強路側門
+GEO:24.44119;118.41585
+DESCRIPTION:主辦：金湖鎮公所\n時間：清晨升旗後健走，確
+ 切時間未載明\n報名：未載明，沿途蓋章可兌換限量禮品
+ \n來源：金門日報 https://www.kmdn.gov.tw/1117/1271/1272/592166/\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.kmdn.gov.tw/1117/1271/1272/592166/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

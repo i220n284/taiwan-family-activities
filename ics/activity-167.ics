@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-167@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:親子拓印春聯
+LOCATION:阿爾堤斯美學教室，高雄市前鎮區一心二路157號6F
+ 之2
+GEO:22.61229;120.30776
+DESCRIPTION:主辦：阿爾堤斯美學教室\n時間：10:30–12:00\n報
+ 名：ACCUPASS活動頁報名\n來源：ACCUPASS https://www.accupass.com/
+ event/2611290748051656525127\n全台親子活動地圖 https://i220n284.gi
+ thub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://www.accupass.com/event/2611290748051656525127
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

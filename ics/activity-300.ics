@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-300@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:觀物視野—從物產至風景的生成
+LOCATION:嘉義市立美術館本館棟1-3樓，嘉義市西區廣寧街101
+ 號
+GEO:23.47712;120.44077
+DESCRIPTION:主辦：文化部、嘉義市政府、嘉義市政府文化局
+ \n費用：全票50元、團體票35元、優待票25元，嘉義市民免
+ 費\n來源：活動資訊 https://www.cna.com.tw/postwrite/chi/450781\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.cna.com.tw/postwrite/chi/450781
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

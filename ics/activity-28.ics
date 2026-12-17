@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-28@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:黑腳企鵝保母講古Keeper's Talk＆企鵝走路趣
+LOCATION:臺北市立動物園溫帶動物區企鵝館，臺北市文山區
+ 新光路二段30號
+GEO:24.99909;121.58119
+DESCRIPTION:主辦：臺北市立動物園\n適合：親子家庭\n時間
+ ：12/3、12/17、12/29，每日09:30-09:45、09:45-10:00兩場，每場80
+ 人\n費用：購票入園\n報名：不開放事先預約；入園後至
+ 企鵝館入口排隊領入場貼紙\n來源：中央社（引動物園新
+ 聞稿） https://www.cna.com.tw/news/aloc/202611280063.aspx\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.cna.com.tw/news/aloc/202611280063.aspx
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

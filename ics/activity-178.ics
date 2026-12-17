@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-178@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:2026新竹縣新響藝術季親子劇《成長的「風」狂冒險
+ 》
+LOCATION:新竹縣政府文化局演藝廳，竹北市縣政九路146號
+GEO:24.83041;121.01183
+DESCRIPTION:主辦：新竹縣政府文化局\n適合：6歲以上，6歲
+ 以下建議成人陪同\n時間：19:30\n費用：免費索票、自由
+ 入座\n來源：活動資訊 https://n.yam.com/Article/20261127719525\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://n.yam.com/Article/20261127719525
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

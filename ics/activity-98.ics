@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-98@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:2026嬉遊．戲曲：假面的魅力
+LOCATION:宜蘭美術館台灣戲劇館暫駐場所（九芎通），宜蘭
+ 縣宜蘭市中山路三段1號
+GEO:24.75711;121.75267
+DESCRIPTION:主辦：宜蘭縣政府文化局（講師：張彩霞）\n適
+ 合：親子家庭\n時間：10:00、14:30兩場（系統時段10:00–15:
+ 30）\n費用：不售票，材料免費\n報名：服務台現場登記
+ ，每場限20名額滿為止\n來源：文化部活動資訊系統 https:
+ //event.moc.gov.tw/search-2886829.html\n全台親子活動地圖 https://i
+ 220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2886829.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

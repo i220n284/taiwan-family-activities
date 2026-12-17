@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-106@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:卡通大冒險2.0－紅白藍大作戰
+LOCATION:宜蘭演藝廳，宜蘭縣宜蘭市中山路二段482號
+GEO:24.7537;121.75266
+DESCRIPTION:主辦：金喇叭銅管樂團\n適合：普遍級\n時間：14
+ :30–16:30（約120分鐘含中場休息）\n費用：300–1200元\n報
+ 名：OPENTIX售票\n來源：OPENTIX兩廳院文化生活 https://www.ope
+ ntix.life/event/2125435012744892417\n全台親子活動地圖 https://i220
+ n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.opentix.life/event/2125435012744892417
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

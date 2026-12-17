@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-166@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:義大遊樂世界「雪花恐龍星光月」
+LOCATION:義大遊樂世界（戶外秀於木馬廣場），高雄市大樹
+ 區學城路一段10號
+GEO:22.73061;120.40735
+DESCRIPTION:主辦：義大遊樂世界\n時間：戶外秀《冰河神殿
+ －時間兔的神祕任務》每日15:30，週二停演\n費用：12/24
+ –12/27及1/1–1/3一般票699元含100元抵用券；聖誕期間穿紅
+ 或白服飾588元\n來源：NOWnews今日新聞 https://www.nownews.com/n
+ ews/6901294\n全台親子活動地圖 https://i220n284.github.io/taiwan-fa
+ mily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://www.nownews.com/news/6901294
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

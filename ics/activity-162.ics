@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-162@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:侏羅紀恐龍奇遇記高雄站
+LOCATION:高雄駁二藝術特區P2倉庫，高雄市鹽埕區大勇路1號
+GEO:22.62011;120.28129
+DESCRIPTION:適合：13公尺暴龍區禁止4歲以下兒童進入；3歲
+ 以下或90公分以下免費\n時間：10:00–17:00，閉館前30分鐘
+ 停止售票/入場（休展日見原始來源）\n費用：全票480元
+ 、優待/學生兒童票450元、愛心票240元（早鳥單人400元至1
+ 2/27）\n報名：寬宏售票系統\n來源：TVBS食尚玩家 https://su
+ pertaste.tvbs.com.tw/kids/362694\n全台親子活動地圖 https://i220n28
+ 4.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://supertaste.tvbs.com.tw/kids/362694
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

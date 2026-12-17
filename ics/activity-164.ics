@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-164@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:小小騎士中世紀冒險（夢時代愛．Sharing）
+LOCATION:統一夢時代購物中心1F時代廣場，高雄市前鎮區中
+ 華五路789號
+GEO:22.59611;120.30683
+DESCRIPTION:主辦：統一夢時代購物中心\n時間：14:00–16:00\n
+ 費用：夢時代兒童卡扣50 OPENPOINT、一般卡扣120 OPENPOINT\n
+ 報名：需報名（扣點方式見原始來源）\n來源：痞客邦活
+ 動部落格 https://eventblog.pixnet.net/blog/posts/965457383950047009\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://eventblog.pixnet.net/blog/posts/965457383950047009
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

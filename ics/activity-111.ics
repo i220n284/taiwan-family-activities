@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-111@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026臺中市立圖書館故事志工劇團全新製作演出
+LOCATION:綠美圖1F遮蔭廣場，臺中市西屯區中科路2201號
+GEO:24.1928;120.65477
+DESCRIPTION:主辦：臺中市立圖書館\n時間：12/19 11:00–11:40、
+ 15:00–15:40；12/20 15:00–15:40\n來源：綠美圖12月份活動 http
+ s://tgm.taichung.gov.tw/zh/news/2026december\n全台親子活動地圖 htt
+ ps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://tgm.taichung.gov.tw/zh/news/2026december
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

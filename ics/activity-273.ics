@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-273@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:歐樂沃築夢城堡「粉紅耶誕」
+LOCATION:歐樂沃築夢城堡，嘉義縣大林鎮大埔美園區九路18
+ 號
+GEO:23.59093;120.52604
+DESCRIPTION:主辦：歐樂沃築夢城堡\n適合：12歲（含）以下
+ 兒童穿粉紅／紅色服裝優惠（至2026-12-31）\n費用：粉紅
+ 寶貝派對票100元（原優待票200元）；耶誕樹巧克力棒棒
+ 糖DIY每份200元；其他票價\n來源：活動資訊 https://n.yam.com
+ /Article/20261202401563\n全台親子活動地圖 https://i220n284.github.
+ io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://n.yam.com/Article/20261202401563
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

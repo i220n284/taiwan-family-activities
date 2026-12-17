@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-263@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:說故事聖誕PARTY+薑餅屋DIY
+LOCATION:雲林縣政府文化觀光處1樓兒童圖書室
+GEO:23.69526;120.52455
+DESCRIPTION:主辦：雲林縣政府文化觀光處圖書館\n適合：12
+ 歲以下，至少一位家長陪同\n時間：09:40–11:40\n費用：費
+ 用未公告，閱讀點數8點兌1組\n報名：12/10起圖書館服務
+ 台現場報名，限20組\n來源：活動資訊 https://yunlin-events.pu
+ ffermeme.com.tw/?type=events&id=1117\n全台親子活動地圖 https://i22
+ 0n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://yunlin-events.puffermeme.com.tw/?type=events&id=1117
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

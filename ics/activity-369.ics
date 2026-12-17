@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-369@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:金城國中假日職業試探與體驗營隊
+LOCATION:各梯集合與體驗場地完整地址未載明
+DESCRIPTION:主辦：金城國中\n適合：金門縣國小四至六年級\
+ n時間：未載明\n費用：免費\n報名：依學區／學校分配，
+ 透過就讀國小報名\n來源：金門日報 https://www.kmdn.gov.tw/11
+ 17/1271/1272/592441/?cprint=pt\n全台親子活動地圖 https://i220n284.
+ github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://www.kmdn.gov.tw/1117/1271/1272/592441/?cprint=pt
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

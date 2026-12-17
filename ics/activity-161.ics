@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-161@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:2027科工冬令營
+LOCATION:國立科學工藝博物館，高雄市三民區九如一路720號
+GEO:22.63988;120.32213
+DESCRIPTION:主辦：國立科學工藝博物館\n適合：幼兒園大班
+ 至國中三年級，分齡設計\n報名：線上報名，2026-12-03 09:0
+ 0起\n來源：視傳媒（館方資訊） https://nvns.net/news_view.php?
+ new_sn=152130\n全台親子活動地圖 https://i220n284.github.io/taiwan-
+ family-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://nvns.net/news_view.php?new_sn=152130
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

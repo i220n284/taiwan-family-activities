@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-78@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026德國聖誕市集桃園場
+LOCATION:桃園藝文廣場，桃園市桃園區中正路1188號
+GEO:25.01747;121.2986
+DESCRIPTION:主辦：德國經濟辦事處服務執行單位博智顧問有
+ 限公司\n適合：親子家庭\n時間：12/18、12/19 11:00-20:00；12/
+ 20 11:00-19:00\n費用：免費入場，餐飲商品另計\n來源：桃
+ 園市政府經濟發展局 (@EDB.TYCG) https://www.facebook.com/EDB.TYCG/
+ posts/pfbid02AMTeSkDUGyuobJSFQzj4r2Ps5nbwMF7UsW87GDXh8bXZBkFVFvvwM5gochVfQ
+ kBSl\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://www.facebook.com/EDB.TYCG/posts/pfbid02AMTeSkDUGyuobJSFQzj4r2Ps
+ 5nbwMF7UsW87GDXh8bXZBkFVFvvwM5gochVfQkBSl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

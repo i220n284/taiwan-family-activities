@@ -1,14 +1,26 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-9@i220n284.github.io
-DTSTAMP:20261217T080000Z
+DTSTAMP:20261217T090253Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
 SUMMARY:2026新北耶誕平安晚會—萌幻奇遇・佳音來臨
 LOCATION:新北市市民廣場，新北市板橋區中山路一段161號
+GEO:25.01238;121.46543
 DESCRIPTION:主辦：新北市政府民政局\n適合：全齡親子\n時
- 間：14:00–22:00\n全台親子活動地圖
+ 間：14:00–19:00愛心園遊會；19:00–22:00平安夜晚會\n費用
+ ：免費，園遊會消費另計\n報名：免報名\n來源：新北市
+ 政府活動訊息 https://www.ntpc.gov.tw/ch/home.jsp?dataserno=671cc3f5f
+ 056cd3df36ba8b48e0d5ec2&id=31\n全台親子活動地圖 https://i220n284.g
+ ithub.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://www.ntpc.gov.tw/ch/home.jsp?dataserno=671cc3f5f056cd3df36ba8b48
+ e0d5ec2&id=31
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

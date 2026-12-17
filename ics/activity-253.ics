@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-253@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270620
+TRANSP:TRANSPARENT
+SUMMARY:名間鄉立圖書館兒童繪畫研習班
+LOCATION:名間鄉立圖書館，南投縣名間鄉彰南路42-2號三樓
+GEO:23.83841;120.7027
+DESCRIPTION:主辦：南投縣名間鄉立圖書館\n時間：每週六09:3
+ 0–11:30，共20週\n費用：報名費1500／3000元（來源如此列
+ ）\n報名：報名費1500／3000元（來源如此列）\n來源：全
+ 國藝文活動資訊系統 https://event.moc.gov.tw/search-2897292.html\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2897292.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

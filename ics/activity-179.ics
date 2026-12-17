@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-179@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:新竹縣立總圖書館正式開館＋開館之夜＋閱讀嘉年
+ 華
+LOCATION:新竹縣立總圖書館，竹北市自強三路155號
+GEO:24.81633;121.01735
+DESCRIPTION:主辦：新竹縣政府文化局\n時間：12/18 14:00開放
+ 、晚間開館之夜，12/19–20閱讀嘉年華\n來源：活動資訊 h
+ ttps://www.chinatimes.com/realtimenews/20261215002204-260405\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.chinatimes.com/realtimenews/20261215002204-260405
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

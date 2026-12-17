@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-271@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:三小市集・週日農學市集
+LOCATION:雲中街生活聚落，雲林縣斗六市雲林路一段75巷7號
+GEO:23.7086;120.54016
+DESCRIPTION:主辦：三小市集\n時間：08:00–12:00（每週日）\n
+ 來源：活動資訊 https://www.linego.me/news/6798\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6798
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

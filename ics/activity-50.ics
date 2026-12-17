@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-50@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:LOOK! KEELUNG｜奇幻基隆・精彩不打「羊」！
+LOCATION:海洋廣場、富狗橋至銀蛇橋沿線田寮河兩岸，基隆
+ 市仁愛區忠一路3-2號（海洋廣場地址；路線延伸至田寮
+ 河兩岸）
+GEO:25.13058;121.7411
+DESCRIPTION:主辦：基隆市文化觀光局\n適合：親子家庭\n時
+ 間：每日 17:30–23:00\n來源：基隆市文化觀光局 https://klct
+ b.klcg.gov.tw/News_Content.aspx?n=7488&s=19216\n全台親子活動地圖 h
+ ttps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://klctb.klcg.gov.tw/News_Content.aspx?n=7488&s=19216
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

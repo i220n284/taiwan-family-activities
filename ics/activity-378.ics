@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-378@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027 迎晨曦（北竿壁山元旦迎曙光暨升旗）
+LOCATION:壁山觀景平台；接駁於北竿鄉公所對面
+GEO:26.22549;119.99696
+DESCRIPTION:主辦：交通部觀光署馬祖國家風景區管理處、北
+ 竿鄉公所、北竿鄉民代表會、北高守備大隊\n時間：06:00 
+ 接駁、06:30 迎晨曦、07:25 健行下山、08:00 塘岐運動場元
+ 旦升旗\n報名：「大聲公迎晨曦」限額 30 名，2026-12-16 起
+ 線上報名，資訊見「馬祖愛趴GO」Facebook\n來源：馬祖日
+ 報 https://www.matsu-news.gov.tw/news/article/246906\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.matsu-news.gov.tw/news/article/246906
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

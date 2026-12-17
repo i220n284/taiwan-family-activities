@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-105@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:2027蘇澳港邊－益童挖寶趣親子後車廂聯合市集
+LOCATION:蘇澳港新旅客中心旁廣場，宜蘭縣蘇澳鎮蘇澳港新
+ 旅客中心旁廣場（完整門牌未載明）
+GEO:24.59615;121.85556
+DESCRIPTION:主辦：晨心活動整合（協辦：臺灣港務股份有限
+ 公司宜蘭蘇澳港營運處）\n適合：親子家庭\n時間：11:00
+ –16:00\n來源：創造好市活動企劃（2026-12-10發文） https://
+ www.facebook.com/permalink.php?story_fbid=pfbid02MAyjRs5seeEQepg5BYr2AxA63
+ iSKPJTyasVQrxBGAxQd17DZv9QqurjHkq9RpSyfl&id=61571232031646\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid02MAyjRs5seeEQep
+ g5BYr2AxA63iSKPJTyasVQrxBGAxQd17DZv9QqurjHkq9RpSyfl&id=61571232031646
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

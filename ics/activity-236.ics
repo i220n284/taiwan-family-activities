@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-236@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:飛爾市集｜中興莊聖誕島嶼地啤祭
+LOCATION:彰化中興莊眷村文化園區，彰化縣彰化市中山路二
+ 段790巷
+GEO:24.08235;120.5482
+DESCRIPTION:主辦：飛爾市集\n時間：12/24、12/31為17:00–21:00
+ ，其餘假日14:00–21:00\n費用：免費入場，攤位消費另計\n
+ 來源：活動資訊 https://zhong-zhang-tou-miao-events.deed.page/\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://zhong-zhang-tou-miao-events.deed.page/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

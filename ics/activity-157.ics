@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-157@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:長短腳電影院—蘿拉的魔法鋼琴
+LOCATION:高雄市電影館3F放映廳，高雄市鹽埕區河西路10號
+GEO:22.62243;120.28877
+DESCRIPTION:主辦：高雄市電影館\n適合：普遍級\n時間：14:00
+ –14:33，映後活動40分鐘\n費用：活動票200元、親子套票
+ （一大一小）300元；節目票120元、愛心票60元\n報名：線
+ 上售票\n來源：全國藝文活動資訊系統 https://event.moc.gov.t
+ w/search-2893552.html\n全台親子活動地圖 https://i220n284.github.io
+ /taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2893552.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

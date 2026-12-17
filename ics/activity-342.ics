@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-342@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:微光集・鐵道市
+LOCATION:鐵花路 371 號一帶／舊站特區
+GEO:22.75219;121.14716
+DESCRIPTION:時間：每日 17:00–22:00\n費用：自由參觀，商品
+ 另計\n來源：集時通 https://jstmarket.tw/news/weekly-markets-202612
+ 14\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-acti
+ vities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://jstmarket.tw/news/weekly-markets-20261214
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

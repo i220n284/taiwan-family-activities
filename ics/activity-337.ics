@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-337@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:花蓮太平洋觀光節跨年演唱會
+LOCATION:東大門廣場
+GEO:23.98217;121.60685
+DESCRIPTION:時間：20:00 起，午夜高空煙火\n費用：免費\n來
+ 源：更生新聞網 https://www.hsnews.com.tw/tourism-and-cuisine/hua-li
+ an-sui-mo-liang-qi-lai-guang-sheng-dan-shi-ji-kan-kua-nian-yan-huo-ying-xi
+ n-nian.html\n全台親子活動地圖 https://i220n284.github.io/taiwan-fa
+ mily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://www.hsnews.com.tw/tourism-and-cuisine/hua-lian-sui-mo-liang-qi-
+ lai-guang-sheng-dan-shi-ji-kan-kua-nian-yan-huo-ying-xin-nian.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

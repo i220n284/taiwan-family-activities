@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-245@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:奧萬大森林楓聖誕—森療聖誕樹手作
+LOCATION:奧萬大國家森林遊樂區，南投縣仁愛鄉親愛村大安
+ 路153號
+GEO:23.95421;121.16935
+DESCRIPTION:主辦：林業及自然保育署南投分署、奧萬大自然
+ 教育中心\n適合：每組1位成人，或1位成人帶1位6歲以下
+ 兒童\n時間：場次時間以現場公告；園區08:00–17:00\n費用
+ ：手作免費，入園另購票（全票目前依半票100元）\n來源
+ ：活動資訊 https://n.yam.com/Article/20261211956137\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://n.yam.com/Article/20261211956137
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

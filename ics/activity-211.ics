@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-211@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:尚順購物中心「甜圈耶誕慶典」
+LOCATION:尚順育樂世界／尚順購物中心
+GEO:24.68925;120.9042
+DESCRIPTION:主辦：尚順育樂世界\n費用：入館—；育樂天地
+ 遊園券至12/31特價599元\n來源：活動資訊 https://n.yam.com/Art
+ icle/20261123836560\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://n.yam.com/Article/20261123836560
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

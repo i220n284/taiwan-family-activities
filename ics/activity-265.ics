@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-265@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:土庫鎮立圖書館-親子共讀故事時光（12月）
+LOCATION:土庫鎮立圖書館，雲林縣土庫鎮中正路69之1號
+GEO:23.67612;120.38897
+DESCRIPTION:主辦：雲林縣土庫鎮立圖書館\n時間：09:00–11:00
+ （12/27場）\n來源：全國藝文活動資訊系統 https://event.moc.
+ gov.tw/search-2881819.html\n全台親子活動地圖 https://i220n284.gith
+ ub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2881819.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

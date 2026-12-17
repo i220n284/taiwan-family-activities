@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-114@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:12/26台語繪本說故事《貧惰鬼欲洗身軀》
+LOCATION:臺中市立圖書館中區分館兒童室，臺中市中區成功
+ 路300號
+GEO:24.14394;120.67953
+DESCRIPTION:主辦：臺中市立圖書館（中區分館）\n適合：兒
+ 童\n時間：10:30–11:30\n報名：臨櫃或電洽04-22252462#21\n來
+ 源：臺中市立圖書館官網 https://www.library.taichung.gov.tw/acti
+ ve/details?Parser=99\,3\,39\,27\,\,\,27003\n全台親子活動地圖 https
+ ://i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://www.library.taichung.gov.tw/active/details?Parser=99,3,39,27,,,
+ 27003
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-119@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20270830
+TRANSP:TRANSPARENT
+SUMMARY:「文字跑進作品裡了!」藝術教育展
+LOCATION:國立臺灣美術館臺灣兒童藝術基地（B1教育展示空
+ 間），臺中市西區五權西路一段2號
+GEO:24.1403;120.66286
+DESCRIPTION:主辦：國立臺灣美術館\n適合：4–12歲\n來源：
+ 國立臺灣美術館兒童專區 https://www.ntmofa.gov.tw/child/cp.aspx?
+ n=2787\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-
+ activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.ntmofa.gov.tw/child/cp.aspx?n=2787
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

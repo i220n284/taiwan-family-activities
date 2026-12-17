@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-188@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:新竹FUN聖誕假日聖誕市集
+LOCATION:美食、手作選物與街頭藝文演出的聖誕市集。
+GEO:24.80513;120.97352
+DESCRIPTION:主辦：新竹市政府\n時間：12/19、20、25、26、27 15
+ :00–20:00\n費用：免費入場，消費自付\n來源：活動資訊 h
+ ttps://life.tw/christmas\n全台親子活動地圖 https://i220n284.github
+ .io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://life.tw/christmas
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-212@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:聖誕老人戰鬥陀螺挑戰賽
+LOCATION:尚順育樂天地1F旋轉木馬前
+DESCRIPTION:主辦：尚順育樂世界\n時間：12月每週六14:00\n來
+ 源：活動資訊 https://www.ctee.com.tw/news/20261128700244-439902\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.ctee.com.tw/news/20261128700244-439902
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

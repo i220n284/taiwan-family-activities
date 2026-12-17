@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-277@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:陳澄波教育展
+LOCATION:嘉藝點水道頭文創聚落文創輔導中心（校長宿舍）
+ ，嘉義縣朴子市山通路14號
+GEO:23.46662;120.25404
+DESCRIPTION:來源：活動資訊 https://www.linego.me/news/6795\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6795
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

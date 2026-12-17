@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-31@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:親子科學DIY（北投親子館）
+LOCATION:北投親子館2樓多功能教室，臺北市北投區光明路22
+ 號1、2樓
+GEO:25.13249;121.4992
+DESCRIPTION:主辦：北投親子館（臺北育兒網）\n適合：滿四
+ 歲~學齡前\n時間：16:00-16:40\n報名：線上報名11/25-12/16\n來
+ 源：臺北育兒網/臺北市政府社會局福利網 https://welfare.go
+ v.taipei/Kids/ParentChild/ParentChildActivityDetail/47283?pfid=1008&cate=0
+ \n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activi
+ ties/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://welfare.gov.taipei/Kids/ParentChild/ParentChildActivityDetail/4
+ 7283?pfid=1008&cate=0
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-102@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:醜小鴨故事劇團假日故事劇場
+LOCATION:宜蘭文學館，宜蘭縣宜蘭市舊城南路縣府二巷19號
+GEO:24.75505;121.74935
+DESCRIPTION:主辦：醜小鴨故事劇團\n適合：親子家庭\n時間
+ ：10:00–11:00\n來源：醜小鴨故事劇團 (@123storytelling)，2026
+ -12-15發文 https://www.facebook.com/123storytelling/posts/pfbid0mBdV2vCg
+ gqSEn5wtFdmFVEu38GeEqhzhEvx7dj4cfaozCY9FBbYAThZ63e1Je5Vdl\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/123storytelling/posts/pfbid0mBdV2vCggqSEn5wtFd
+ mFVEu38GeEqhzhEvx7dj4cfaozCY9FBbYAThZ63e1Je5Vdl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

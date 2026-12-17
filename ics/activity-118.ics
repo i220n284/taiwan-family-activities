@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-118@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20271129
+TRANSP:TRANSPARENT
+SUMMARY:《流働的埊—臺灣濕地》特展
+LOCATION:國立自然科學博物館第四特展室與陽光走道，臺中
+ 市北區館前路1號
+GEO:24.15748;120.66602
+DESCRIPTION:主辦：國立自然科學博物館\n來源：國立自然科
+ 學博物館官網 https://www.nmns.edu.tw/ch/information/news/News-002801
+ /\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activ
+ ities/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.nmns.edu.tw/ch/information/news/News-002801/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-63@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:暖暖親子館：爸爸日～北鼻泡澡球DIY
+LOCATION:基隆暖暖親子館，基隆市暖暖區暖暖街350號1樓
+GEO:25.09387;121.73522
+DESCRIPTION:主辦：基隆暖暖親子館\n適合：2–6歲幼兒及其
+ 男性照顧者\n時間：10:30開始\n報名：BeClass 線上報名，202
+ 6-12-22 10:00 開放\n來源：BeClass 暖暖親子館報名頁 https://ww
+ w.beclass.com/rid=315295f6b20a4581f5cc\n全台親子活動地圖 https://i
+ 220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://www.beclass.com/rid=315295f6b20a4581f5cc
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

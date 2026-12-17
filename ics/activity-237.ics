@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-237@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:繪本說故事暨DIY活動（線西）
+LOCATION:線西鄉立圖書館1F兒童閱覽室
+GEO:24.13045;120.47095
+DESCRIPTION:主辦：線西鄉公所／鄉立圖書館\n時間：09:30–11
+ :00\n來源：活動資訊 https://www.chcg.gov.tw/TSO/xianxi/04bulletin/b
+ ulletin02_con.aspx?bull_id=442340\n全台親子活動地圖 https://i220n2
+ 84.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://www.chcg.gov.tw/TSO/xianxi/04bulletin/bulletin02_con.aspx?bull_
+ id=442340
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-223@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:2027彰化月影燈季：Miffy的雲朵旅行
+LOCATION:八卦山大佛風景區，彰化縣彰化市溫泉路31號
+GEO:24.078;120.54795
+DESCRIPTION:主辦：彰化縣政府\n時間：每晚17:30–22:00，Miffy
+ 燈光秀18:00–21:30每半小時\n費用：免費參觀（食尚玩家
+ 載）／官方未列票價（LINE GO載）\n來源：活動資訊 https:/
+ /supertaste.tvbs.com.tw/travel/362543\n全台親子活動地圖 https://i2
+ 20n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://supertaste.tvbs.com.tw/travel/362543
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

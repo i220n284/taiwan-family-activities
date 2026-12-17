@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-121@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:海灣故事繪本館「故事種子接接力/週末故事派」（
+ 12月份）
+LOCATION:清水眷村文化園區／海灣繪本館，臺中市清水區中
+ 社路54號
+GEO:24.26818;120.55771
+DESCRIPTION:主辦：海灣繪本館\n時間：12/19、12/20、12/26、12/2
+ 7 10:30、14:00\n費用：下午手作場200元/人（上午場來源未
+ 載）\n來源：臺中市政府活動行事曆 https://www.taichung.gov.t
+ w/8868/8872/12026/3423876\n全台親子活動地圖 https://i220n284.githu
+ b.io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.taichung.gov.tw/8868/8872/12026/3423876
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-79@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Open!轉來做客－桃園市客家文化館重新開館系列
+LOCATION:桃園市客家文化館，桃園市龍潭區中正路三林段500
+ 號
+GEO:24.84599;121.23407
+DESCRIPTION:主辦：桃園市政府客家事務局\n適合：親子家庭\
+ n時間：開館音樂會12/19-12/20；週六主題市集12/26、1/2、1/9
+ 、1/16、1/23、1/30（市民卡頁）\n來源：桃園市政府客家事
+ 務局 https://www.hakka.tycg.gov.tw/News_Content.aspx?n=11374&s=2028548\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.hakka.tycg.gov.tw/News_Content.aspx?n=11374&s=2028548
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

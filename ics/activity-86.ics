@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-86@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:[兒童玩具圖書館]爬蟲動物的生命故事－草原巨蜥
+LOCATION:兒童玩具圖書館木偶人的玩具創作室，桃園市八德
+ 區重慶街36號
+GEO:24.95674;121.30143
+DESCRIPTION:主辦：桃園市立圖書館兒童玩具圖書館\n適合：6
+ 歲以上\n時間：10:30開始（10:15報到）\n報名：僅限網路報
+ 名，12組親子（一大一小）\n來源：桃園市立圖書館 https:
+ //www.typl.gov.tw/zh-tw/Activity/Content/10421\n全台親子活動地圖 h
+ ttps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://www.typl.gov.tw/zh-tw/Activity/Content/10421
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

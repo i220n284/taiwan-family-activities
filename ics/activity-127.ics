@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-127@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:村裡有你｜冬日驚喜開箱計畫（審計新村）
+LOCATION:審計新村／審計368新創聚落，臺中市西區民生路368
+ 巷
+GEO:24.14468;120.66269
+DESCRIPTION:主辦：審計368新創聚落\n來源：審計368新創聚落 
+ Facebook https://www.facebook.com/shenji368/posts/pfbid02dCMraSzknpXb9zJSt
+ tyWbShsCUYFU1UNeoJPfeKDxq1EKabcmJeR9T8cDuMmFAM1l\n全台親子活動地圖
+  https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/shenji368/posts/pfbid02dCMraSzknpXb9zJSttyWbSh
+ sCUYFU1UNeoJPfeKDxq1EKabcmJeR9T8cDuMmFAM1l
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

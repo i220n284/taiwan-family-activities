@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-262@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026溪圳糖香風車節
+LOCATION:馬光有機集團栽培區
+GEO:23.7281;120.382
+DESCRIPTION:主辦：虎尾溪社區大學、雲林精緻農業生產合作
+ 社、農業研究及推廣中心\n時間：12/19主活動10:00–16:00\n
+ 費用：園區免費入場，體驗依規定\n來源：活動資訊 https
+ ://n.yam.com/Article/20261210447541\n全台親子活動地圖 https://i220
+ n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://n.yam.com/Article/20261210447541
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

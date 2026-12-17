@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-30@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:TOMICA & PLARAIL 交通慶典
+LOCATION:中正紀念堂(一展廳)，臺北市中正區中山南路21號
+GEO:25.03681;121.51733
+DESCRIPTION:主辦：麗嬰國際\n適合：親子家庭\n時間：每日10
+ :00-18:00（17:00停止售票及入場）\n費用：單人票300元\n報
+ 名：Klook購票\n來源：Klook售票頁 https://www.klook.com/zh-TW/act
+ ivity/157475-tomica-taipei/\n全台親子活動地圖 https://i220n284.git
+ hub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://www.klook.com/zh-TW/activity/157475-tomica-taipei/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-340@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:2026 蘋平安安、幸福滿城聖誕燈飾
+LOCATION:臺東縣政府廣場及周邊，臺東縣臺東市中山路 276 
+ 號
+GEO:22.75533;121.15055
+DESCRIPTION:時間：每日 17:30–22:00\n費用：免費\n來源：Gliser
+ land https://www.gliserland.com/12-25%e3%80%8112-26%e3%80%8112-27-%e5%8f%b
+ 0%e6%9d%b1%e9%80%b1%e6%9c%ab%e6%97%a5%e6%b4%bb%e5%8b%95%e6%8e%a8%e8%96%a6%
+ ef%bd%9c2026%e8%81%96%e8%aa%95%e9%80%a3%e5%81%8710%e5%a4%a7%e6%b4%bb%e5%8b
+ %95%e3%80%81/\n全台親子活動地圖 https://i220n284.github.io/taiwan-
+ family-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://www.gliserland.com/12-25%e3%80%8112-26%e3%80%8112-27-%e5%8f%b0%
+ e6%9d%b1%e9%80%b1%e6%9c%ab%e6%97%a5%e6%b4%bb%e5%8b%95%e6%8e%a8%e8%96%a6%ef
+ %bd%9c2026%e8%81%96%e8%aa%95%e9%80%a3%e5%81%8710%e5%a4%a7%e6%b4%bb%e5%8b%9
+ 5%e3%80%81/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

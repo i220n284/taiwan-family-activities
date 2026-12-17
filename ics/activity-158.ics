@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-158@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:生活藏寶圖（高雄兒童美術館）
+LOCATION:高雄兒童美術館101展示區／201展示區，高雄市鼓山
+ 區馬卡道路330號
+GEO:22.66305;120.28573
+DESCRIPTION:主辦：高雄市立美術館\n時間：09:30–17:30\n費用
+ ：不售票\n來源：全國藝文活動資訊系統 https://event.moc.go
+ v.tw/search-2818267.html\n全台親子活動地圖 https://i220n284.github
+ .io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2818267.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

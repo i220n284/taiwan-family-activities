@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-133@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:新市區圖書館12月媽媽說故事
+LOCATION:新市圖書館，臺南市新市區民族路192號
+GEO:23.07973;120.29596
+DESCRIPTION:主辦：臺南市新市區圖書館\n時間：10:30–11:00（
+ 剩12/20、12/27場次）\n費用：不售票\n來源：全國藝文活動
+ 資訊系統 https://event.moc.gov.tw/search-2890342.html\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2890342.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

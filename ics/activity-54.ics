@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-54@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:2026大海裡的小巨人～有孔蟲繪本特展教育推廣活動
+LOCATION:國立海洋科技博物館典藏館1樓，基隆市中正區北
+ 寧路367號
+GEO:25.14025;121.79774
+DESCRIPTION:主辦：國立海洋科技博物館、中山大學海科院\n
+ 適合：每場 10 組親子（限 1 大 1 小）及 10 位一般民眾；
+ 確切年齡未載明\n時間：上午場 10:30–12:00；下午場 14:00
+ –15:30\n費用：免費\n報名：線上報名，額滿為止；每場
+ 上限 30 人\n來源：海科館售票頁 https://nmmst.fonticket.com/tic
+ ket/rAgMxR5wzJa09E6l\n全台親子活動地圖 https://i220n284.github.io/
+ taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://nmmst.fonticket.com/ticket/rAgMxR5wzJa09E6l
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-33@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Merry Taipeimas 兒童新樂園×貓空纜車耶誕限定套票（
+ 社群分享）
+LOCATION:臺北市立兒童新樂園（另於貓空纜車動物園站販售
+ 套票），臺北市士林區承德路5段55號
+GEO:25.09754;121.51484
+DESCRIPTION:主辦：主辦未載明（兒童新樂園、貓空纜車耶誕
+ 套票）\n適合：親子家庭\n時間：時間依主辦公告\n來源
+ ：Threads @milktsai_0324（Milk｜然森一家生活日記） https://www
+ .threads.com/@milktsai_0324/post/DgY1FUxkshy\n全台親子活動地圖 htt
+ ps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://www.threads.com/@milktsai_0324/post/DgY1FUxkshy
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

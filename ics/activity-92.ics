@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-92@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:虛實交映—日本當代女性藝術家的雙向感知
+LOCATION:羅東文化工場2F天空藝廊，宜蘭縣羅東鎮純精路一
+ 段96號
+GEO:24.66993;121.7653
+DESCRIPTION:主辦：宜蘭縣政府文化局\n適合：親子家庭\n時
+ 間：週二至週日09:00–12:00、13:00–17:00（週一及每月最後
+ 一日休館，國定假日照常開放）\n費用：免費\n來源：Vick
+ y Fan (@vickyfan1700)，2026-12-15發文 https://www.instagram.com/reel/Dg
+ -cF2Oy7dN/\n全台親子活動地圖 https://i220n284.github.io/taiwan-fam
+ ily-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.instagram.com/reel/Dg-cF2Oy7dN/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

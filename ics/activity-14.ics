@@ -1,15 +1,26 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-14@i220n284.github.io
-DTSTAMP:20261217T080000Z
+DTSTAMP:20261217T090253Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
 SUMMARY:MITSUI OUTLET PARK林口「聖誕魔法・奇幻茶會」
-LOCATION:MITSUI OUTLET PARK林口 I館中央廣場，新北市林口區
- 文化三路一段356號
+LOCATION:MITSUI OUTLET PARK林口 I館中央廣場，新北市林口區文
+ 化三路一段356號
+GEO:25.0709;121.36353
 DESCRIPTION:主辦：MITSUI OUTLET PARK林口\n適合：全齡親子\n時
- 間：營業時間內\n全台親子活動地圖
+ 間：營業時間內（依商場公告）\n費用：免費參觀\n報名
+ ：免報名\n來源：MITSUI OUTLET PARK新聞稿 https://news.pchome.com
+ .tw/living/newstaiwandigi/20261117/index-79488869572291279009.html\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://news.pchome.com.tw/living/newstaiwandigi/20261117/index-7948886
+ 9572291279009.html
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

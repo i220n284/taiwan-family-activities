@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-368@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:金寧鄉圖書館「冬至玩創意・幸福來團圓」
+LOCATION:金寧鄉圖書館二樓研習教室
+GEO:24.45097;118.33483
+DESCRIPTION:主辦：金寧鄉公所主辦、金寧鄉圖書館承辦\n適
+ 合：親子家庭，每場 30 組\n時間：14:30–16:30\n報名：線
+ 上表單報名，錄取後須借 10 本書\n來源：金門日報 https:/
+ /www.kmdn.gov.tw/1117/1271/1272/592352/\n全台親子活動地圖 https://
+ i220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://www.kmdn.gov.tw/1117/1271/1272/592352/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

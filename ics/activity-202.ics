@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-202@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026語言復振影展《太陽的孩子》放映暨座談
+LOCATION:新竹市影像博物館
+GEO:24.80727;120.9685
+DESCRIPTION:主辦：客家委員會\n時間：10:00–12:00\n費用：免
+ 費索票\n來源：活動資訊 https://mhi.moe.edu.tw/activity/280e57e6-
+ 9287-43ec-b3f0-e15c8016099f/\n全台親子活動地圖 https://i220n284.gi
+ thub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://mhi.moe.edu.tw/activity/280e57e6-9287-43ec-b3f0-e15c8016099f/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

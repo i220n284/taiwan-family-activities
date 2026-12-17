@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-203@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:【間隙中的狂歡】臺日藝術家三人聯展
+LOCATION:愛上藝廊，新竹市忠孝路80號1樓
+GEO:24.80305;120.99155
+DESCRIPTION:主辦：愛上藝廊\n來源：全國藝文活動資訊系統 
+ https://event.moc.gov.tw/search-2893219.html\n全台親子活動地圖 htt
+ ps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2893219.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

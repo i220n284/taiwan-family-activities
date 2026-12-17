@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-155@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:FUN心聽故事（小港分館十二月）
+LOCATION:高雄市立圖書館小港分館1樓親子區，高雄市小港
+ 區博學路365號
+GEO:22.56043;120.37052
+DESCRIPTION:主辦：高雄市立圖書館總館（承辦：小港分館）
+ \n時間：10:00–11:00（場次含12/18、12/19、12/20、12/26、12/27
+ ）\n費用：不售票\n來源：全國藝文活動資訊系統 https://e
+ vent.moc.gov.tw/search-2889429.html\n全台親子活動地圖 https://i220
+ n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2889429.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

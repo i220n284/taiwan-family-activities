@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-329@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:2026 洄瀾藝術節「夢回心聲・唱響洄瀾」
+LOCATION:花蓮縣立中正體育館，花蓮縣花蓮市花蓮市公園路
+  53 號
+GEO:23.97679;121.61047
+DESCRIPTION:主辦：花蓮縣文化局、國立東華大學\n時間：14:0
+ 0–15:30\n費用：索票入場\n來源：LINE GO https://www.linego.me/n
+ ews/6800\n全台親子活動地圖 https://i220n284.github.io/taiwan-famil
+ y-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.linego.me/news/6800
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

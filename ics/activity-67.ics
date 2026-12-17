@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-67@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Xpark Zoom-in!生物微百科探索系列（企鵝奇緣）
+LOCATION:Xpark，桃園市中壢區春德路105號
+GEO:25.01741;121.21311
+DESCRIPTION:主辦：Xpark\n適合：親子家庭\n時間：時間依主辦
+ 公告\n費用：需門票（套票成人688元起等，依票種）\n報
+ 名：官網購票\n來源：卡優新聞網（引Xpark提供資料） htt
+ ps://www.cardu.com.tw/epoint/detail.php?65800=\n全台親子活動地圖 h
+ ttps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://www.cardu.com.tw/epoint/detail.php?65800=
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

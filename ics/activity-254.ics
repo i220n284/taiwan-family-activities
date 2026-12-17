@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-254@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:中寮鄉立圖書館116年度春季書法研習班（北中寮）
+LOCATION:楚園，南投縣中寮鄉龍南路155之2號
+GEO:23.93616;120.76116
+DESCRIPTION:主辦：中寮鄉立圖書館\n時間：週四19:00–21:00\n
+ 費用：報名費200元\n報名：報名費200元\n來源：全國藝文
+ 活動資訊系統 https://event.moc.gov.tw/search-2894814.html\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2894814.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

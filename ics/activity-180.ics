@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-180@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:瓶子先生魔術劇團《小寶夢三國》
+LOCATION:新竹縣立總圖書館B2城市講堂，新竹縣竹北市自強
+ 三路155號
+GEO:24.81633;121.01735
+DESCRIPTION:主辦：新竹縣藝文活動資訊網／總圖書館\n適合
+ ：4歲以上，12歲以下家長陪同\n時間：13:30–14:30\n費用：
+ 免費，線上報名，名額70人\n報名：免費，線上報名，名
+ 額70人\n來源：活動資訊 https://www.wekengo.tw/event/QnoKA4/kai-gu
+ an-ju-chang-xi-lie-gu-shi-ju-chang-ping-zi-xian-sheng\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.wekengo.tw/event/QnoKA4/kai-guan-ju-chang-xi-lie-gu-shi-ju-
+ chang-ping-zi-xian-sheng
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

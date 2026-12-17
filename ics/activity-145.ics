@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-145@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:2027十鼓魔法藝術節｜歸墟
+LOCATION:十鼓文創園區，臺南市仁德區文華路二段326號
+GEO:22.9404568;120.2306078
+DESCRIPTION:主辦：十鼓文創園區\n適合：兒童票6–12歲、幼
+ 兒票3–5歲\n時間：園區09:30–18:50、市集13:00–18:50（不
+ 連續八天：2/13–2/14、2/19–2/21、2/27–3/1）\n費用：早鳥5
+ 10元、全票579元、兒童票510元、幼兒票320元、臺南市民票
+ 470元\n報名：官方購票入口須先登入會員，開賣與使用規
+ 則待公告\n來源：十鼓文創園區官網 https://tendrum.com.tw/TpN
+ ewsInfo/zt/485\n全台親子活動地圖 https://i220n284.github.io/taiwan
+ -family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://tendrum.com.tw/TpNewsInfo/zt/485
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

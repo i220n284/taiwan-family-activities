@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-116@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:12/19好大的紅蘋果 豆豆吃水果（梧棲親子館）
+LOCATION:梧棲親子館1樓故事屋
+DESCRIPTION:時間：10:00–11:00\n來源：臺中市政府文化局藝文
+ 活動查詢 https://activity.culture.taichung.gov.tw/activites/index-1.as
+ p?id=145534\n全台親子活動地圖 https://i220n284.github.io/taiwan-fa
+ mily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://activity.culture.taichung.gov.tw/activites/index-1.asp?id=14553
+ 4
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-359@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:白沙鄉立圖書館「魚香討海樂・海洋尋寶大挑戰」
+LOCATION:白沙鄉立圖書館
+GEO:23.66642;119.59858
+DESCRIPTION:主辦：白沙鄉立圖書館\n適合：親子、兒童及閱
+ 讀民眾\n時間：圖書館開館時間內\n報名：未載明，完成 
+ 3 關並借 3 本海洋主題書可兌換宣導品\n來源：澎湖縣圖
+ 書館 https://www.phlib.nat.gov.tw/wSite/ct?ctNode=5239&mp=1&xItem=11401\
+ n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activit
+ ies/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.phlib.nat.gov.tw/wSite/ct?ctNode=5239&mp=1&xItem=11401
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

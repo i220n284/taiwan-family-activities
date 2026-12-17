@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-55@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:不務正業市集・聖誕星光夜（叁肆行）
+LOCATION:基隆港東3東4旅客服務中心・叁肆行2F、3F，基隆市
+ 中正區中正路3號
+DESCRIPTION:主辦：不務正業／叁肆行\n適合：親子家庭\n時
+ 間：2026-12-19 12:00–18:00；2026-12-20 12:00–17:00\n來源：JST Ma
+ rket市集資訊頁 https://jstmarket.tw/markets/keelung-bwzy-christmas-st
+ arlight-sansihang-20261219\n全台親子活動地圖 https://i220n284.gith
+ ub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://jstmarket.tw/markets/keelung-bwzy-christmas-starlight-sansihang
+ -20261219
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-183@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:爹地媽咪說故事（新豐鄉立圖書館）
+LOCATION:新豐鄉立圖書館
+GEO:24.89227;120.98882
+DESCRIPTION:主辦：新豐鄉立圖書館\n時間：12/19、20、26、27 1
+ 0:00–11:00\n費用：免費、免報名\n報名：免費、免報名\n
+ 來源：活動資訊 https://baba-mama.pages.dev/tw/hsinchu-county\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://baba-mama.pages.dev/tw/hsinchu-county
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

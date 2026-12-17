@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-199@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Big City星際寶貝探索爬行賽＆搬運賽
+LOCATION:遠東巨城購物中心
+DESCRIPTION:主辦：遠東巨城購物中心\n來源：活動資訊 https:
+ //udn.com/news/story/7241/9940321\n全台親子活動地圖 https://i220n2
+ 84.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://udn.com/news/story/7241/9940321
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

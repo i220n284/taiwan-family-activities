@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-104@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:羅東林業文化園區「林場Kids扣屋」2027年1月預約
+LOCATION:羅東林業文化園區林場Kids扣屋，宜蘭縣羅東鎮中
+ 正北路118號
+GEO:24.68378;121.77139
+DESCRIPTION:主辦：羅東林業文化園區（林業及自然保育署宜
+ 蘭分署）\n適合：3–12歲兒童及其照顧者\n時間：週三至
+ 週日四場次09:20–10:00、10:50–11:30、14:20–15:00、15:50–16:
+ 30\n費用：免費\n報名：線上預約（2026-12-01 20:00至12-31 20:0
+ 0申請1月場次）加現場排隊，每場8組親子（線上4組、現
+ 場4組）\n來源：羅東林業文化園區展館（Pixnet官方部落
+ 格） https://lfcgexhibition.pixnet.net/blog/posts/959364574018709661\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://lfcgexhibition.pixnet.net/blog/posts/959364574018709661
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

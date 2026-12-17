@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-36@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:誠品親子音樂劇《阿卡的兒歌大冒險》三部曲—時
+ 光旅行篇
+LOCATION:誠品表演廳，臺北市信義區菸廠路88號B1
+GEO:25.04474;121.56111
+DESCRIPTION:主辦：誠品表演廳（與A劇團）\n適合：建議3歲
+ 以上\n時間：12/19 14:30、18:30；12/20 10:30、14:30；約90分鐘
+ 含中場\n費用：600-1\,200元\n報名：OPENTIX購票\n來源：OPENTI
+ X兩廳院文化生活 https://www.opentix.life/event/2064993947364380673\
+ n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activit
+ ies/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.opentix.life/event/2064993947364380673
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-233@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:色彩漫行－林姿平西畫個展
+LOCATION:員林演藝廳展覽室，彰化縣員林市員林大道二段99
+ 號
+GEO:23.94898;120.57927
+DESCRIPTION:主辦：員林演藝廳\n時間：週二至週日09:00–17:00
+ \n費用：官方未列票價\n來源：活動資訊 https://www.linego.me
+ /news/6802\n全台親子活動地圖 https://i220n284.github.io/taiwan-fam
+ ily-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.linego.me/news/6802
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

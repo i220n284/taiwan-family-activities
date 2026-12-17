@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-96@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026冬戀蘭陽溫泉季
+LOCATION:礁溪五峰旗重劃區，宜蘭縣礁溪鄉五峰旗重劃區（
+ 完整門牌未載明）
+GEO:24.83247;121.74986
+DESCRIPTION:主辦：宜蘭縣政府（工商旅遊處）\n適合：親子
+ 家庭\n時間：12/19、12/20 蘭陽食旅特展與溫泉美食市集18:0
+ 0–21:00、多元文化音樂會19:00–21:00；相關燈飾「蘭陽四
+ 季．四季映湯」2026-12-02至2027-02-21每日17:00–23:00（礁溪
+ 湯圍溝溫泉公園）\n來源：宜蘭縣政府 https://www.e-land.gov.
+ tw/News_Content.aspx?n=2720&s=412637\n全台親子活動地圖 https://i22
+ 0n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=412637
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-366@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:澎湖親子冬令營
+LOCATION:活動含魚市場、南寮、馬公走讀等；完整集合地址
+ ：未載明
+DESCRIPTION:主辦：人人創學／巧奇小學堂\n時間：未載明\n
+ 來源：https://www.mamababymandarin.com/taiwan-camp-new-and-unique-famil
+ y-experiences-in-penghu/\n全台親子活動地圖 https://i220n284.github
+ .io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.mamababymandarin.com/taiwan-camp-new-and-unique-family-expe
+ riences-in-penghu/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

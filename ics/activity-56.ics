@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-56@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:安樂親子館「好好玩沙」親子互動體驗
+LOCATION:基隆安樂親子館，基隆市安樂區麥金路482號3樓
+GEO:25.12596;121.71956
+DESCRIPTION:主辦：基隆安樂親子館\n適合：4–6歲\n時間：時
+ 間依主辦公告\n報名：親子館 12 月活動可電話、現場或
+ 掃描 BeClass QR Code 報名；每週至多報名 2 場\n來源：Faceboo
+ k「基隆安樂親子館」(@anle1314) https://www.facebook.com/anle1314/
+ posts/pfbid02aZTEARYA3kv2Ly4cCUatpXL4x8VwQAaHRkTUZhruWP3wCaUeQmLPewKfGUcMc
+ 4nYl\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://www.facebook.com/anle1314/posts/pfbid02aZTEARYA3kv2Ly4cCUatpXL4
+ x8VwQAaHRkTUZhruWP3wCaUeQmLPewKfGUcMc4nYl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

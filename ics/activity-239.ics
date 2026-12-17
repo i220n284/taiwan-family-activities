@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-239@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:116年1月彰化縣行動圖書車展覽（溪州鄉潮洋國小）
+LOCATION:溪州鄉潮洋國小，彰化縣溪州鄉陸軍路一段146號
+GEO:23.81425;120.51948
+DESCRIPTION:主辦：彰化縣文化局\n時間：09:00–16:00\n費用：
+ 不售票\n來源：全國藝文活動資訊系統 https://event.moc.gov.t
+ w/search-2892582.html\n全台親子活動地圖 https://i220n284.github.io
+ /taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2892582.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

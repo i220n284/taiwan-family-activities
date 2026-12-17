@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-260@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:劍湖山世界聖誕花火秀
+LOCATION:劍湖山世界KU Coffee美學館廣場，雲林縣古坑鄉大湖
+ 口67號
+GEO:23.60748;120.56869
+DESCRIPTION:主辦：劍湖山世界\n費用：入園票另計（全票1\,1
+ 99元等，依園方）\n來源：活動資訊 https://supertaste.tvbs.com
+ .tw/travel/362767\n全台親子活動地圖 https://i220n284.github.io/tai
+ wan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://supertaste.tvbs.com.tw/travel/362767
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

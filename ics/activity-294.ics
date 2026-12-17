@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-294@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Merry Christmas耶誕驚喜——9公尺寶可夢耶誕樹
+LOCATION:新光三越嘉義垂楊店1樓戶外廣場，嘉義市西區垂
+ 楊路726號
+GEO:23.47327;120.44117
+DESCRIPTION:主辦：新光三越嘉義垂楊店\n費用：免費觀賞\n
+ 來源：活動資訊 https://n.yam.com/Article/20261202401563\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://n.yam.com/Article/20261202401563
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

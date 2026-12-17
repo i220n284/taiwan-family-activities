@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-339@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:釀市集
+LOCATION:花蓮文創園區第 7 棟簷廊，花蓮縣花蓮市中華路 14
+ 4 號
+GEO:23.97573;121.60429
+DESCRIPTION:時間：每日 11:00–17:00\n來源：集時通 https://jstma
+ rket.tw/news/weekly-markets-20261214\n全台親子活動地圖 https://i22
+ 0n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://jstmarket.tw/news/weekly-markets-20261214
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

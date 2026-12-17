@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-306@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:弗金森手作選物市集（檜意森活村）
+LOCATION:檜意森活村，嘉義市東區林森東路1號
+GEO:23.48658;120.45397
+DESCRIPTION:主辦：弗金森\n來源：活動資訊 https://jstmarket.tw/
+ news/new-markets-20261202\n全台親子活動地圖 https://i220n284.githu
+ b.io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://jstmarket.tw/news/new-markets-20261202
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-266@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:雲林布袋戲館12月週末劇場
+LOCATION:雲林布袋戲館劇院，雲林縣虎尾鎮林森路一段498號
+GEO:23.70936;120.43353
+DESCRIPTION:主辦：雲林布袋戲館／雲林縣政府文化觀光處\n
+ 時間：12/19–20《愛情的騙子》14:30–15:00，12/25《豬八戒
+ 的夢中情人》14:00–15:00，12/26–27《真武收妖錄》14:30–1
+ 5:00\n費用：官方未列票價\n來源：活動資訊 https://www.yunli
+ n.gov.tw/News_Content.aspx?n=1245&s=615365\n全台親子活動地圖 https
+ ://i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://www.yunlin.gov.tw/News_Content.aspx?n=1245&s=615365
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

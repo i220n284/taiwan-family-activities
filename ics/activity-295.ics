@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-295@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:寶可夢見面會
+LOCATION:新光三越嘉義垂楊店，嘉義市西區垂楊路726號
+GEO:23.47327;120.44117
+DESCRIPTION:主辦：新光三越嘉義垂楊店\n來源：活動資訊 htt
+ ps://n.yam.com/Article/20261202401563\n全台親子活動地圖 https://i2
+ 20n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://n.yam.com/Article/20261202401563
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

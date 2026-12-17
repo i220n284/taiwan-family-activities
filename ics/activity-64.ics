@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-64@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:海科館里海學堂～大手牽小手：神奇的水下滑翔機
+LOCATION:國立海洋科技博物館（含漁村／漁港走讀），基隆
+ 市中正區北寧路367號
+GEO:25.14025;121.79774
+DESCRIPTION:主辦：國立海洋科技博物館\n適合：限國小二年
+ 級以上報名\n時間：2027-01-23 與 2027-02-13 兩場次，每場 09:
+ 30–15:30\n費用：早鳥 NT$400／人、原價 NT$450／人（含保險
+ ）\n報名：線上報名；1月場早鳥至 2027-01-11，2月場早鳥
+ 至 2027-02-01\n來源：海科館售票頁 https://nmmst.fonticket.com/ti
+ cket/lqJNda6Bz0a4ex1v?lang=zh_TW\n全台親子活動地圖 https://i220n28
+ 4.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://nmmst.fonticket.com/ticket/lqJNda6Bz0a4ex1v?lang=zh_TW
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

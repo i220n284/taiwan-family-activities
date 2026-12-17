@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-256@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:2026雲林Holy High聖誕月光環境
+LOCATION:斗六人文親水公園主展區，雲林縣斗六市公明路41
+ 號
+GEO:23.69831;120.53229
+DESCRIPTION:主辦：雲林縣政府\n時間：亮燈時間官方未列\n
+ 費用：官方未列收費／免費入場（轉知公告）\n來源：活
+ 動資訊 https://www.citygo168.com/articles/yunlin-holy-high-christmas-20
+ 26\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-acti
+ vities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://www.citygo168.com/articles/yunlin-holy-high-christmas-2026
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

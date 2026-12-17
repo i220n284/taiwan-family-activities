@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-328@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:2026 森之音・美崙山森林季
+LOCATION:美崙山大草坪／美崙山公園
+GEO:23.99278;121.61417
+DESCRIPTION:主辦：花蓮縣政府\n時間：12-19 11:00–19:00、12-20 
+ 11:00–18:00\n費用：免費\n來源：聯合新聞網 https://udn.com/n
+ ews/story/7328/9938530\n全台親子活動地圖 https://i220n284.github.i
+ o/taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://udn.com/news/story/7328/9938530
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

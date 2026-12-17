@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-314@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:《七龍珠 英雄崛起》特展
+LOCATION:屏菸1936文化基地10號倉庫，屏東市菸廠路1號
+GEO:22.66222;120.49161
+DESCRIPTION:主辦：屏東縣政府文化處\n費用：預售單人350元
+ 、雙人650元、三人900元\n來源：活動資訊 https://travel.ettod
+ ay.net/article/3272972.htm\n全台親子活動地圖 https://i220n284.gith
+ ub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://travel.ettoday.net/article/3272972.htm
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

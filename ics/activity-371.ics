@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-371@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:「豪爽揮灑・筆竟情真」金門縣書法學會年度會員
+ 創作暨兩岸三地交流展
+LOCATION:金門縣文化局三個展場，金門縣金城鎮西門里環島
+ 北路一段 66 號（地址線索待活動頁確認）
+GEO:24.44391;118.32572
+DESCRIPTION:主辦：金門縣文化局主辦、金門縣書法學會承辦
+ \n時間：開放時間未載明\n來源：金門日報 https://www.kmdn.g
+ ov.tw/1117/1271/1272/592303/\n全台親子活動地圖 https://i220n284.gi
+ thub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://www.kmdn.gov.tw/1117/1271/1272/592303/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

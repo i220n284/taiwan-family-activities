@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-206@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:苗栗耶誕城「文創親子市集」
+LOCATION:苗北藝文中心、竹南運動公園
+GEO:24.69074;120.88595
+DESCRIPTION:主辦：苗栗縣政府\n時間：15:00–21:00\n費用：免
+ 費入場，消費自付；親子DIY每日17:00–20:30限額50名\n來源
+ ：活動資訊 https://news.tvbs.com.tw/entertainment/music/4061968\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://news.tvbs.com.tw/entertainment/music/4061968
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

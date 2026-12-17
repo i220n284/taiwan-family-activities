@@ -1,16 +1,27 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-6@i220n284.github.io
-DTSTAMP:20261217T080000Z
+DTSTAMP:20261217T090253Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270104
-SUMMARY:歡慶耶誕節、116元旦！金磚耶誕樹打卡換好禮（
- 黃金博物館）
+TRANSP:TRANSPARENT
+SUMMARY:歡慶耶誕節、116元旦！金磚耶誕樹打卡換好禮（黃
+ 金博物館）
 LOCATION:新北市立黃金博物館，新北市瑞芳區金光路8號
+GEO:25.10631;121.85934
 DESCRIPTION:主辦：新北市立黃金博物館\n適合：全齡親子\n
- 時間：12/25–12/27、1/1–1/3\n來源：https://www.gep.ntpc.gov.tw
- /\n全台親子活動地圖
+ 時間：12/25–12/27、1/1–1/3舉辦（開館時間依官網）\n費
+ 用：活動免費，入園依館方規定\n報名：免報名，贈品限
+ 量兌完為止\n來源：新北市立黃金博物館活動公告 https://
+ www.gep.ntpc.gov.tw/xceventsnews?disp=2&xsmsid=0G266496700270752519\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.gep.ntpc.gov.tw/xceventsnews?disp=2&xsmsid=0G26649670027075
+ 2519
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

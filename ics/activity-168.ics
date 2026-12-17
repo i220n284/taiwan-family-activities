@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-168@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:高雄市電影館親子教育展-光影魔幻樂園
+LOCATION:高雄市電影館1F，高雄市鹽埕區河西路10號
+GEO:22.622671;120.289122
+DESCRIPTION:主辦：高雄市電影館\n適合：親子\n時間：依館
+ 方開放時間\n費用：不售票\n來源：全國藝文活動資訊系
+ 統 https://event.moc.gov.tw/search-2844925.html\n全台親子活動地圖
+  https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2844925.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

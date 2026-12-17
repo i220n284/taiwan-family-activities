@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-131@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:fun風趣~冬日好時光・玉井芒好玩
+LOCATION:玉井區運動公園，臺南市玉井區大成路
+GEO:23.12191;120.46934
+DESCRIPTION:時間：草地親子同樂會14:00–17:00；12/19芒果集章
+ 14:00–17:00、美食市集15:00–19:30\n費用：免費戶外大型遊
+ 具體驗\n來源：臺南市政府全球資訊網 https://www.tainan.gov.
+ tw/News_Content.aspx?n=13372&s=8851468&sms=9752\n全台親子活動地圖 
+ https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://www.tainan.gov.tw/News_Content.aspx?n=13372&s=8851468&sms=9752
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

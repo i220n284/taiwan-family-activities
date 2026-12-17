@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-45@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:《SEA YOU》海洋的見證與再造特展
+LOCATION:國立海洋科技博物館8K海洋劇場1F大廳，基隆市中
+ 正區北寧路367號
+GEO:25.14025;121.79774
+DESCRIPTION:主辦：海洋委員會海洋保育署策劃推廣、國立海
+ 洋科技博物館展出\n適合：親子家庭\n時間：09:00–17:00\n
+ 來源：國立海洋科技博物館 https://www.nmmst.gov.tw/chhtml/newsd
+ etail/221/10795\n全台親子活動地圖 https://i220n284.github.io/taiwa
+ n-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://www.nmmst.gov.tw/chhtml/newsdetail/221/10795
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-59@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:潮聲回港－2026基隆年終演唱會
+LOCATION:基隆國門廣場，基隆市仁愛區港西街6-2號
+GEO:25.13195;121.74044
+DESCRIPTION:主辦：基隆市文化觀光局\n適合：親子家庭\n時
+ 間：18:00開始\n來源：基隆市安樂區公所 https://www.klal.klcg
+ .gov.tw/tw/klal/1012-325166.html\n全台親子活動地圖 https://i220n28
+ 4.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://www.klal.klcg.gov.tw/tw/klal/1012-325166.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

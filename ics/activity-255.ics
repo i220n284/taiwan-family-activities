@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-255@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:2026草屯聖誕煙火嘉年華
+LOCATION:草屯鎮演藝中心天幕（12/24）；草屯酷比親子運動
+ 公園（12/25–26）
+GEO:23.97387;120.68057
+DESCRIPTION:時間：12/24 19:00–21:00，12/25–26 15:00–21:00\n費用
+ ：平安夜點燈祈福，後兩晚有台語之夜與歲末狂歡、市
+ 集與發票摸彩。適合親子聖誕夜出遊。\n來源：活動資訊
+  https://zhong-zhang-tou-miao-events.deed.page/\n全台親子活動地圖 
+ https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://zhong-zhang-tou-miao-events.deed.page/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

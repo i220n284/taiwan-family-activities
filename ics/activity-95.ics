@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-95@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20270309
+TRANSP:TRANSPARENT
+SUMMARY:2026映像節《追光 LIGHT CHASING》
+LOCATION:中興文化創意園區，宜蘭縣五結鄉中正路二段6-8號
+GEO:24.69429;121.76975
+DESCRIPTION:主辦：宜蘭縣政府文化局（指導：宜蘭縣政府；
+ 執行：隼鹿文化股份有限公司）\n適合：親子家庭\n時間
+ ：聖誕樹區2026-12-03至2027-01-03每日17:00–22:00；有料倉庫20
+ 26-12-10至2027-01-17 10:00–18:00（週三休）；南榕廣場2026-12-1
+ 0至2027-03-08全天、亮燈17:00–22:00\n來源：宜蘭縣政府文化
+ 局 https://www.ilccb.gov.tw/News_Content.aspx?n=10537&s=413832\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.ilccb.gov.tw/News_Content.aspx?n=10537&s=413832
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-94@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:2026蘭陽歡樂迎耶誕燈區
+LOCATION:宜蘭縣議會紅磚道暨縣議會門口／縣府紅磚廣場燈
+ 區，宜蘭縣宜蘭市縣議會周邊紅磚道（完整門牌未載明
+ ）
+GEO:24.72968;121.76424
+DESCRIPTION:主辦：宜蘭縣政府、社團法人宜蘭縣全福關懷協
+ 會、社團法人宜蘭縣基督教發展策略聯盟協會\n適合：親
+ 子家庭\n時間：每日17:00–22:00；音樂光影秀17:00/18:00/19:00
+ /20:00/21:00\n來源：宜蘭縣政府 https://www.e-land.gov.tw/News_Cont
+ ent.aspx?n=2720&s=413171\n全台親子活動地圖 https://i220n284.github
+ .io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=413171
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

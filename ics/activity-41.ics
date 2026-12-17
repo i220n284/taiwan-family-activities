@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-41@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:【台北第一發，世界零時差！】兒童新樂園跨年雙
+ 場煙火秀
+LOCATION:臺北市立兒童新樂園，臺北市士林區承德路5段55號
+GEO:25.09754;121.51484
+DESCRIPTION:主辦：臺北市立兒童新樂園\n適合：親子家庭\n
+ 時間：精彩活動18:30起；煙火19:00、20:27\n費用：跨年限定
+ 套票A方案666元、B方案846元（另含一日樂FUN券等）\n報名
+ ：套票12/18 20:27開搶限量300組\n來源：兒童新樂園官網 htt
+ ps://www.tcap.taipei/News_Content.aspx?n=B7109A388D0790CD&s=25F09B2DCDFB1B
+ AC&sms=0FCB29F20C9342DE\n全台親子活動地圖 https://i220n284.github.
+ io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.tcap.taipei/News_Content.aspx?n=B7109A388D0790CD&s=25F09B2D
+ CDFB1BAC&sms=0FCB29F20C9342DE
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

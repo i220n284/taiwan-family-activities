@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-217@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:「聽故事，迎聖誕」苗栗縣立圖書館志工說故事
+LOCATION:苗栗縣立圖書館1樓兒童閱覽區
+GEO:24.566;120.8204
+DESCRIPTION:主辦：苗栗縣立圖書館\n適合：0-5歲、幼兒園及
+ 國小低中年級與家長\n時間：週三15:00–16:00、週六日10:00
+ –11:00\n費用：免費、自由入場、免報名\n報名：免費、
+ 自由入場、免報名\n來源：活動資訊 https://www.chinatimes.com
+ /realtimenews/20261118002849-260421\n全台親子活動地圖 https://i220
+ n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.chinatimes.com/realtimenews/20261118002849-260421
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

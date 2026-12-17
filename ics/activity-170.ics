@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-170@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:東興圳光藝節「光童樂」親子週末＋風味食集
+LOCATION:東興圳公園，新竹縣竹北市文興路
+GEO:24.81561;121.01872
+DESCRIPTION:主辦：新竹縣政府文化局\n時間：市集12/18 16:00
+ –20:00、12/19–20 14:00–20:00，12/19 16:00波力救援小英雄\n
+ 費用：免費，市集消費自付\n來源：活動資訊 https://baba-m
+ ama.pages.dev/tw/hsinchu-county\n全台親子活動地圖 https://i220n284
+ .github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://baba-mama.pages.dev/tw/hsinchu-county
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

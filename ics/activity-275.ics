@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-275@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:《魔幻樂章－銅管村嘉年華》親子互動音樂會
+LOCATION:嘉義縣表演藝術中心演藝廳，嘉義縣民雄鄉建國路
+ 二段265號
+GEO:23.54339;120.43285
+DESCRIPTION:主辦：金喇叭銅管樂團\n費用：建議1歲以上，一
+ 人一票\n來源：活動資訊 https://www.linego.me/news/6795\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6795
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

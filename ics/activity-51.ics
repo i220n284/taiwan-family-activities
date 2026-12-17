@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-51@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:海羊尋友任務
+LOCATION:LOOK! KEELUNG 路線（尋找角色）；兌換點：基隆微風
+ 東岸1F，基隆市仁愛區仁二路236號（微風東岸兌換點）
+GEO:25.13037;121.74374
+DESCRIPTION:主辦：基隆市文化觀光局\n適合：親子家庭\n時
+ 間：週六、週日 14:00–20:00\n報名：沿線找到任 3 個藝術
+ 角色並完成 1 則公開社群貼文，至微風東岸1F 兌換 1 次
+ 限定 IP 徽章扭蛋機會（共 12 款）\n來源：基隆市文化觀
+ 光局 https://klctb.klcg.gov.tw/News_Content.aspx?n=7488&s=19216\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://klctb.klcg.gov.tw/News_Content.aspx?n=7488&s=19216
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

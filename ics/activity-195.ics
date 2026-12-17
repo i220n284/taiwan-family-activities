@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-195@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:《永不停滯，否則終將消逝！捷克當代玻璃的新銳
+ 之聲》
+LOCATION:新竹市玻璃工藝博物館
+DESCRIPTION:主辦：新竹市文化局、捷克中心台北\n時間：週
+ 二至週日09:00–17:00\n費用：全票50元、優惠票30元，6歲以
+ 下免費\n來源：活動資訊 https://culture.hccg.gov.tw/ch/home.jsp?i
+ d=159&parentpath=0\,3&mcustomize=municipalnews_view.jsp&toolsflag=Y&datase
+ rno=202611150001&t=MunicipalNews&mserno=201808270007\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://culture.hccg.gov.tw/ch/home.jsp?id=159&parentpath=0,3&mcustomiz
+ e=municipalnews_view.jsp&toolsflag=Y&dataserno=202611150001&t=MunicipalNew
+ s&mserno=201808270007
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

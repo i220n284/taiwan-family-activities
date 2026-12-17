@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-83@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:草莓學校冬日雙醬研究所｜五天快閃限定
+LOCATION:草莓學校，桃園市中壢區福祥路168號
+GEO:24.97573;121.17592
+DESCRIPTION:主辦：草莓學校\n適合：親子家庭\n時間：12/19、
+ 12/20、12/25、12/26、12/27，上午09:30/下午13:30\n費用：1596元/
+ 套組（最多4人，原價2200元）\n報名：需報名，每場限20
+ 套組\n來源：草莓學校 https://strawberry-school.com.tw/strawberrys
+ choolflashevent/\n全台親子活動地圖 https://i220n284.github.io/taiw
+ an-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://strawberry-school.com.tw/strawberryschoolflashevent/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

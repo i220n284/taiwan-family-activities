@@ -1,15 +1,24 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-17@i220n284.github.io
-DTSTAMP:20261217T080000Z
+DTSTAMP:20261217T090253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
 SUMMARY:音樂的繪本動物樂團
-LOCATION:新北市藝文中心演藝廳，新北市板橋區莊敬路62
- 號
-DESCRIPTION:主辦：音樂的繪本動物樂團\n適合：親子共賞\n
- 時間：11:00、14:30共兩場\n全台親子活動地圖
+LOCATION:新北市藝文中心演藝廳，新北市板橋區莊敬路62號
+GEO:25.02554;121.4719
+DESCRIPTION:主辦：音樂的繪本動物樂團（主辦依售票頁）\n
+ 適合：親子共賞\n時間：11:00、14:30共兩場\n費用：NT$650–
+ 1\,850\n報名：OPENTIX購票\n來源：OPENTIX兩廳院文化生活 http
+ s://www.opentix.life/event/2094994026796392449\n全台親子活動地圖 h
+ ttps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://www.opentix.life/event/2094994026796392449
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

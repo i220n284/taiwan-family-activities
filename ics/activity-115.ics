@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-115@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:12/19故事百寶箱~豆豆水果派對之聖誕節快樂
+LOCATION:臺中市立圖書館北區分館2樓兒童室，臺中市北區
+ 健行路359號
+GEO:24.15894;120.68318
+DESCRIPTION:主辦：臺中市立圖書館北區分館（與信誼基金會
+ 合作）\n時間：10:30起（來源時間欄位不一致，出發前請
+ 確認）\n報名：限臨櫃報名，借閱10本圖書後至櫃台填寫
+ 報名資料（名額15位小朋友）\n來源：臺中市政府文化局
+ 藝文活動查詢 https://activity.culture.taichung.gov.tw/activites/inde
+ x-1.asp?id=146085\n全台親子活動地圖 https://i220n284.github.io/tai
+ wan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://activity.culture.taichung.gov.tw/activites/index-1.asp?id=14608
+ 5
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

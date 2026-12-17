@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-244@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:夜森林・微光聖誕村（薰衣草森林九九峰園區）
+LOCATION:薰衣草森林南投九九峰園區，南投縣草屯鎮藝術路
+ 258號
+GEO:23.98781;120.77053
+DESCRIPTION:主辦：薰衣草森林\n時間：飄雪平日18:00、19:00，
+ 假日17:30、18:30、19:30\n費用：全票199元、優惠票100元（8
+ –12歲、65歲以上）；週一至週四16:00後免費，週五至週
+ 日16:00後星光票99元\n來源：活動資訊 https://supertaste.tvbs.c
+ om.tw/travel/362901\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://supertaste.tvbs.com.tw/travel/362901
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

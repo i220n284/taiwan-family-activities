@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-348@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:花東鐵路通車百年－鐵定有客特展
+LOCATION:國立臺東生活美學館，臺東縣臺東市大同路 254 號
+GEO:22.75536;121.15074
+DESCRIPTION:主辦：客家委員會客家文化發展中心\n時間：未
+ 載明\n來源：Gliserland https://www.gliserland.com/12-25%e3%80%8112-26
+ %e3%80%8112-27-%e5%8f%b0%e6%9d%b1%e9%80%b1%e6%9c%ab%e6%97%a5%e6%b4%bb%e5%8
+ b%95%e6%8e%a8%e8%96%a6%ef%bd%9c2026%e8%81%96%e8%aa%95%e9%80%a3%e5%81%8710%
+ e5%a4%a7%e6%b4%bb%e5%8b%95%e3%80%81/\n全台親子活動地圖 https://i22
+ 0n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.gliserland.com/12-25%e3%80%8112-26%e3%80%8112-27-%e5%8f%b0%
+ e6%9d%b1%e9%80%b1%e6%9c%ab%e6%97%a5%e6%b4%bb%e5%8b%95%e6%8e%a8%e8%96%a6%ef
+ %bd%9c2026%e8%81%96%e8%aa%95%e9%80%a3%e5%81%8710%e5%a4%a7%e6%b4%bb%e5%8b%9
+ 5%e3%80%81/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

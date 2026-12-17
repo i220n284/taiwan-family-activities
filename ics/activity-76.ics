@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-76@i220n284.github.io
+DTSTAMP:20261217T090253Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:台塑楊梅有機生態農場松果聖誕樹DIY
+LOCATION:台塑楊梅有機生態農場，桃園市楊梅區楊湖路一段
+ 654巷81弄62號
+GEO:24.91585;121.12615
+DESCRIPTION:主辦：台塑楊梅有機生態農場\n適合：親子家庭\
+ n時間：上午10:00、下午14:00，約1.5小時\n費用：450元/組\n
+ 報名：預約報名（Google表單/官方Line）\n來源：台塑楊梅
+ 農場 https://www.formosa-premium.com.tw/pages/handmade-activities\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.formosa-premium.com.tw/pages/handmade-activities
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
