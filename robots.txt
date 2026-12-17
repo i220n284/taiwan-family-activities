@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# 本站資料與設計未經授權不得大量擷取、複製或商業使用
+Disallow: /ics/
