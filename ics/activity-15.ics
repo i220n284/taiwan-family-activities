@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+BEGIN:VEVENT
+UID:activity-15@i220n284.github.io
+DTSTAMP:20261217T080000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒
+ 勇》
+LOCATION:樹林藝文中心演藝廳，新北市樹林區樹新路40-8號
+DESCRIPTION:主辦：義興閣掌中劇團\n適合：普遍級親子共
+ 賞\n時間：10:30、14:30共兩場\n全台親子活動地圖
+END:VEVENT
+END:VCALENDAR

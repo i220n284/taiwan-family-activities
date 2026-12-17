@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+BEGIN:VEVENT
+UID:activity-11@i220n284.github.io
+DTSTAMP:20261217T080000Z
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20270118
+SUMMARY:朱銘美術館兒童藝術中心《我喜歡在這裡》
+LOCATION:朱銘美術館兒童藝術中心，新北市金山區西勢湖2
+ 號
+DESCRIPTION:主辦：朱銘美術館\n適合：兒童與親子家庭\n時
+ 間：10:00–17:00，週一休館\n全台親子活動地圖
+END:VEVENT
+END:VCALENDAR

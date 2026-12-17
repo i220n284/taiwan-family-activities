@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+BEGIN:VEVENT
+UID:activity-21@i220n284.github.io
+DTSTAMP:20261217T080000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:『牛爺爺的心願』兒童劇（新北場）
+LOCATION:新莊文化藝術中心演藝廳，新北市新莊區中平路1
+ 33號
+DESCRIPTION:主辦：財團法人器官捐贈移植登錄及病人自主
+ 推廣中心\n適合：親子共賞\n時間：14:30–16:30\n全台親
+ 子活動地圖
+END:VEVENT
+END:VCALENDAR

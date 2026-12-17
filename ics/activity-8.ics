@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+BEGIN:VEVENT
+UID:activity-8@i220n284.github.io
+DTSTAMP:20261217T080000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:信誼Bookstart「豆豆水果派對」閱讀起步走
+LOCATION:新北市立圖書館總館3樓快樂天地，新北市板橋區
+ 貴興路139號
+DESCRIPTION:主辦：新北市立圖書館\n適合：1–3歲親子\n時
+ 間：10:30、11:30共兩場\n全台親子活動地圖
+END:VEVENT
+END:VCALENDAR

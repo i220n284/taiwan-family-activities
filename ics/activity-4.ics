@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+BEGIN:VEVENT
+UID:activity-4@i220n284.github.io
+DTSTAMP:20261217T080000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270101
+SUMMARY:府中15十五週年館慶「1哥5弟現形記」尋寶
+LOCATION:府中15新北市動畫故事館，新北市板橋區府中路15
+ 號
+DESCRIPTION:主辦：新北市政府文化局（府中15）\n適合：親
+ 子共遊\n時間：開館期間\n來源：https://www.fuzhong15.ntpc.go
+ v.tw/\n全台親子活動地圖
+END:VEVENT
+END:VCALENDAR

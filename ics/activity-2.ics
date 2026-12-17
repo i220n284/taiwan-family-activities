@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+BEGIN:VEVENT
+UID:activity-2@i220n284.github.io
+DTSTAMP:20261217T080000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:新北童樂趣｜九天民俗技藝團《搶救壽桃大作戰
+ 》
+LOCATION:新北市政府三重安芯中心前廣場，新北市三重區
+ 安芯路1號
+DESCRIPTION:主辦：新北市政府文化局\n適合：親子共賞\n時
+ 間：16:00–18:00\n來源：https://newtaipeiband.tw/index.html\n全
+ 台親子活動地圖
+END:VEVENT
+END:VCALENDAR

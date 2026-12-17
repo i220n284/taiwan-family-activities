@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+BEGIN:VEVENT
+UID:activity-13@i220n284.github.io
+DTSTAMP:20261217T080000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:IKEA新莊店快樂動手做｜聖誕樹黏土音樂盒DIY
+LOCATION:IKEA新莊店，新北市新莊區中正路1號
+DESCRIPTION:主辦：IKEA新莊店\n適合：親子\n時間：場次依
+ 報名頁\n來源：https://www.ikea.com.tw/zh/store/hsin-chuang/kids_ac
+ tivity\n全台親子活動地圖
+END:VEVENT
+END:VCALENDAR

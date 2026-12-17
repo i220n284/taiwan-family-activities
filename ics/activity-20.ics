@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+BEGIN:VEVENT
+UID:activity-20@i220n284.github.io
+DTSTAMP:20261217T080000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:躍演《地球人遇見小王子》
+LOCATION:劉戀藝文空間，新北市新莊區中正路61巷1-1號
+DESCRIPTION:主辦：躍演\n適合：建議10歲以上\n時間：每日1
+ 4:00、19:00\n來源：https://www.threads.com/@minniehsieh1030/post/DgU
+ zzcHkn8t\n全台親子活動地圖
+END:VEVENT
+END:VCALENDAR

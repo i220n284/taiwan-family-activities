@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+BEGIN:VEVENT
+UID:activity-19@i220n284.github.io
+DTSTAMP:20261217T080000Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261228
+SUMMARY:2026五股夏綠地耶誕嘉年華（寵物友善燈區）
+LOCATION:五股環保藝術公園，新北市五股區中興路三段58
+ 巷15號
+DESCRIPTION:主辦：新北市五股區公所\n適合：全齡親子\n時
+ 間：每晚17:30起亮燈\n全台親子活動地圖
+END:VEVENT
+END:VCALENDAR

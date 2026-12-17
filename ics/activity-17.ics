@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+BEGIN:VEVENT
+UID:activity-17@i220n284.github.io
+DTSTAMP:20261217T080000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:音樂的繪本動物樂團
+LOCATION:新北市藝文中心演藝廳，新北市板橋區莊敬路62
+ 號
+DESCRIPTION:主辦：音樂的繪本動物樂團\n適合：親子共賞\n
+ 時間：11:00、14:30共兩場\n全台親子活動地圖
+END:VEVENT
+END:VCALENDAR

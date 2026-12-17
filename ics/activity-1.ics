@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+BEGIN:VEVENT
+UID:activity-1@i220n284.github.io
+DTSTAMP:20261217T080000Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261228
+SUMMARY:2026新北歡樂耶誕城｜卡娜赫拉的小動物
+LOCATION:新北市市民廣場等四大燈區，新北市板橋區中山
+ 路一段161號
+DESCRIPTION:主辦：新北市政府觀光旅遊局\n適合：全齡親
+ 子\n時間：每日17:30–23:00亮燈\n來源：https://christmasland.
+ ntpc.gov.tw\n全台親子活動地圖
+END:VEVENT
+END:VCALENDAR

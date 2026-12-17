@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+BEGIN:VEVENT
+UID:activity-22@i220n284.github.io
+DTSTAMP:20261217T080000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270201
+SUMMARY:新北市親子館入館與親子課程（全市60多間）
+LOCATION:新北市各區親子館，依所選親子館
+DESCRIPTION:主辦：新北市政府社會局\n適合：0–6歲親子\n
+ 時間：各館場次依報名系統\n來源：https://lovebaby.sw.ntpc.
+ gov.tw/\n全台親子活動地圖
+END:VEVENT
+END:VCALENDAR
