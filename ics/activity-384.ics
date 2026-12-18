@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH
+BEGIN:VEVENT
+UID:activity-384@i220n284.github.io
+DTSTAMP:20261218T003000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:Funny拾光 元旦連假三大沉浸式Messy Play主題
+URL:https://i220n284.github.io/taiwan-family-activities/
+END:VEVENT
+END:VCALENDAR

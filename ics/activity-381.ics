@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH
+BEGIN:VEVENT
+UID:activity-381@i220n284.github.io
+DTSTAMP:20261218T003000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:2026田裡有腳印－里山生活節（神農市集年末壓軸場
+ ）
+URL:https://i220n284.github.io/taiwan-family-activities/
+END:VEVENT
+END:VCALENDAR
