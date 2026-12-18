@@ -115,6 +115,161 @@
   @media (prefers-reduced-motion: reduce) {
     .fb-chev { transition: none; }
   }
+
+  /* ✉️ 聯絡站主（同步封測版：表單＋mailto，2026-12-18）
+     入口：頁尾 legal-footer 內的按鈕＋右下角「提供活動」旁的浮動按鈕；
+     表單為底部 sheet（桌機置中），送出開啟訪客信箱 App 預填
+     收件人／主旨 [全台親子活動地圖-類型]／內容，另附複製 email 備援。 */
+  .contact-fab {
+    display: flex; align-items: center; gap: 0.375rem;
+    min-height: 48px; padding: 0.75rem 1rem;
+    border: 0; border-radius: 999px; cursor: pointer;
+    background: var(--surface, #fffdf9); color: var(--accent-deep, #e85a38);
+    font: inherit; font-size: 0.875rem; font-weight: 900;
+    box-shadow: 0 10px 15px -3px rgba(122, 63, 32, 0.25), 0 4px 6px -4px rgba(122, 63, 32, 0.25);
+    outline: 2px solid var(--border, #f3ddc4); outline-offset: -2px;
+    transition: transform 0.3s ease, opacity 0.3s ease, filter 0.15s ease;
+    /* 不用 app 的 .pop-in：其 animation-fill both 會蓋掉 is-hidden 的
+       transform/opacity，收起失效。自帶無 fill 的進場動畫。 */
+    animation: contact-pop 0.28s ease-out;
+  }
+  @keyframes contact-pop {
+    from { opacity: 0; transform: translateY(14px) scale(0.98); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  .contact-fab:hover { filter: brightness(1.05); }
+  .contact-fab:focus-visible { outline: 3px solid var(--sunny, #ffc53d); outline-offset: 2px; }
+  @media (max-width: 639px) {
+    /* 與「提供活動」同步收起（同封測版 max-sm:hidden）：hero／篩選區
+       與往下滑時不擋內容，捲過後／往上滑時一起出現。 */
+    .contact-fab.is-hidden { display: none; }
+  }
+  .legal-footer .contact-row {
+    display: flex; flex-wrap: wrap; align-items: center;
+    column-gap: 0.75rem; row-gap: 0.5rem;
+    margin-bottom: 0.75rem; font-size: 0.8125rem;
+  }
+  .legal-footer .contact-row .contact-email {
+    font-weight: 900; color: var(--text, #4a2c1a); overflow-wrap: anywhere;
+  }
+  .legal-footer button.contact-open {
+    display: inline-flex; align-items: center; gap: 0.375rem;
+    min-height: 40px; padding: 0.5rem 1rem;
+    border: 0; border-radius: 999px; cursor: pointer;
+    background: var(--surface, #fffdf9); color: var(--accent-deep, #e85a38);
+    font-size: 0.875rem; font-weight: 900; text-decoration: none;
+    box-shadow: 0 1px 3px rgba(122, 63, 32, 0.18);
+    outline: 1px solid var(--border, #f3ddc4); outline-offset: -1px;
+  }
+  .legal-footer button.contact-open:hover { filter: brightness(1.05); }
+  .legal-footer button.contact-open:focus-visible {
+    outline: 3px solid var(--sunny, #ffc53d); outline-offset: 2px;
+  }
+
+  .contact-overlay {
+    position: fixed; inset: 0; z-index: 70;
+    display: flex; align-items: flex-end; justify-content: center;
+    background: rgba(0, 0, 0, 0.45);
+  }
+  @media (min-width: 640px) {
+    .contact-overlay { align-items: center; padding: 1.5rem; }
+  }
+  .contact-sheet {
+    width: 100%; max-width: 32rem; max-height: 92dvh; overflow-y: auto;
+    background: var(--surface, #fffdf9); color: var(--text, #4a2c1a);
+    border-radius: 28px 28px 0 0; padding: 1rem;
+    padding-bottom: calc(1rem + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+    box-shadow: 0 25px 50px -12px rgba(58, 28, 13, 0.45);
+  }
+  @media (min-width: 640px) {
+    .contact-sheet { border-radius: 28px; padding: 1.25rem; }
+  }
+  .contact-head {
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem;
+  }
+  .contact-head h2 {
+    font-family: "Huninn", "Noto Sans TC", "PingFang TC", sans-serif;
+    font-size: 1.25rem; line-height: 1.25; margin: 0;
+  }
+  .contact-close {
+    flex-shrink: 0; width: 36px; height: 36px;
+    display: flex; align-items: center; justify-content: center;
+    border: 0; border-radius: 999px; cursor: pointer;
+    background: var(--bg, #fff7ec); color: var(--text, #4a2c1a);
+    font-size: 1rem; line-height: 1;
+    outline: 1px solid var(--border, #f3ddc4); outline-offset: -1px;
+  }
+  .contact-form { margin-top: 0.75rem; }
+  .contact-form > * + * { margin-top: 1rem; }
+  .contact-intro { margin: 0; font-size: 0.875rem; font-weight: 500; color: var(--dim, #97755f); line-height: 1.7; }
+  .contact-label { display: block; font-size: 0.875rem; font-weight: 900; }
+  .contact-label .req { color: var(--accent-deep, #e85a38); }
+  .contact-types { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.375rem; }
+  .contact-type {
+    min-height: 44px; padding: 0.5rem 1rem;
+    border: 0; border-radius: 999px; cursor: pointer;
+    font: inherit; font-size: 0.875rem; font-weight: 900;
+    background: var(--bg, #fff7ec); color: var(--dim, #97755f);
+    outline: 1px solid var(--border, #f3ddc4); outline-offset: -1px;
+    transition: filter 0.15s ease;
+  }
+  .contact-type[aria-checked="true"] {
+    background: var(--accent, #ff7a59); color: var(--on-accent, #fff);
+    outline-color: var(--accent, #ff7a59);
+  }
+  .contact-type:focus-visible, .contact-close:focus-visible,
+  .contact-submit:focus-visible, .contact-copy:focus-visible {
+    outline: 3px solid var(--sunny, #ffc53d); outline-offset: 2px;
+  }
+  .contact-textarea {
+    margin-top: 0.375rem; width: 100%; box-sizing: border-box;
+    border: 0; border-radius: 16px; padding: 0.625rem 0.875rem;
+    background: var(--bg, #fff7ec); color: var(--text, #4a2c1a);
+    font: inherit; font-size: 0.875rem; font-weight: 500; line-height: 1.7;
+    outline: 1px solid var(--border, #f3ddc4); outline-offset: -1px; resize: vertical;
+  }
+  .contact-textarea:focus { outline: 2px solid var(--accent, #ff7a59); outline-offset: -2px; }
+  .contact-error {
+    margin: 0.25rem 0 0; font-size: 0.75rem; font-weight: 700;
+    color: var(--accent-deep, #e85a38);
+  }
+  .contact-submit {
+    display: flex; align-items: center; justify-content: center;
+    box-sizing: border-box; text-decoration: none;
+    width: 100%; min-height: 48px; padding: 0.75rem 1.5rem;
+    border: 0; border-radius: 999px; cursor: pointer;
+    background: var(--accent, #ff7a59); color: var(--on-accent, #fff);
+    font: inherit; font-size: 1rem; font-weight: 900;
+    box-shadow: 0 1px 3px rgba(122, 63, 32, 0.25);
+  }
+  .contact-submit:hover { filter: brightness(1.05); }
+  .contact-fallback {
+    border-radius: 16px; padding: 0.75rem 0.875rem;
+    background: var(--bg, #fff7ec);
+    outline: 1px solid var(--border, #f3ddc4); outline-offset: -1px;
+  }
+  .contact-fallback p { margin: 0; font-size: 0.75rem; font-weight: 500; color: var(--dim, #97755f); line-height: 1.7; }
+  .contact-fallback .contact-mailrow {
+    margin-top: 0.5rem; display: flex; flex-wrap: wrap; align-items: center;
+    column-gap: 0.75rem; row-gap: 0.5rem;
+  }
+  .contact-fallback .contact-email {
+    min-width: 0; overflow-wrap: anywhere;
+    font-size: 0.875rem; font-weight: 900;
+  }
+  .contact-copy {
+    min-height: 40px; flex-shrink: 0; padding: 0.5rem 1rem;
+    border: 0; border-radius: 999px; cursor: pointer;
+    background: var(--surface, #fffdf9); color: var(--accent-deep, #e85a38);
+    font: inherit; font-size: 0.875rem; font-weight: 900;
+    box-shadow: 0 1px 3px rgba(122, 63, 32, 0.18);
+    outline: 1px solid var(--border, #f3ddc4); outline-offset: -1px;
+  }
+  .contact-copy:hover { filter: brightness(1.05); }
+  @media (prefers-reduced-motion: reduce) {
+    .contact-fab, .contact-type { transition: none; }
+    .contact-fab { animation: none; }
+  }
 </style>
 </head>
 <body>
@@ -204,6 +359,274 @@
     });
   }
 
+  /* ✉️ 聯絡站主：表單＋mailto（同步封測版規格）。無後端——送出開啟
+     訪客自己的信箱 App，收件人／主旨 [全台親子活動地圖-類型]／內容
+     預填；沒有信箱 App 的裝置可用複製 email 備援。 */
+  var OWNER_EMAIL = "i220n284@gmail.com";
+  var CONTACT_TYPES = ["活動錯誤", "提供活動", "合作", "其他"];
+  var CONTACT_PLACEHOLDER = {
+    "活動錯誤": "例如：「○○活動」的日期寫錯了，正確是 12/28（附上來源連結更好）",
+    "提供活動": "貼上活動連結，或寫下活動名稱、日期、地點與主辦方",
+    "合作": "簡單介紹你是誰、想怎麼合作",
+    "其他": "想跟站主說的話…"
+  };
+  var contactLastFocus = null;
+
+  function closeContact(overlay) {
+    document.removeEventListener("keydown", overlay._onKey, true);
+    overlay.remove();
+    if (contactLastFocus && document.contains(contactLastFocus)) contactLastFocus.focus();
+  }
+
+  function copyOwnerEmail(btn, failNote) {
+    function done(ok) {
+      if (ok) {
+        btn.textContent = "已複製 ✓";
+        failNote.hidden = true;
+        window.setTimeout(function () { btn.textContent = "複製 email"; }, 2500);
+      } else {
+        failNote.hidden = false;
+      }
+    }
+    function fallback() {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = OWNER_EMAIL;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand("copy");
+        ta.remove();
+        done(ok);
+      } catch (e) { done(false); }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(OWNER_EMAIL).then(
+        function () { done(true); },
+        fallback
+      );
+    } else {
+      fallback();
+    }
+  }
+
+  function openContact() {
+    if (document.querySelector(".contact-overlay")) return;
+    contactLastFocus = document.activeElement;
+    var type = CONTACT_TYPES[0];
+
+    var overlay = document.createElement("div");
+    overlay.className = "contact-overlay";
+
+    var sheet = document.createElement("div");
+    sheet.className = "contact-sheet pop-in";
+    sheet.setAttribute("role", "dialog");
+    sheet.setAttribute("aria-modal", "true");
+    sheet.setAttribute("aria-labelledby", "contact-title");
+
+    var head = document.createElement("div");
+    head.className = "contact-head";
+    var title = document.createElement("h2");
+    title.id = "contact-title";
+    title.textContent = "✉️ 聯絡站主";
+    var closeBtn = document.createElement("button");
+    closeBtn.type = "button";
+    closeBtn.className = "contact-close";
+    closeBtn.setAttribute("aria-label", "關閉聯絡站主表單");
+    closeBtn.textContent = "✕";
+    closeBtn.addEventListener("click", function () { closeContact(overlay); });
+    head.appendChild(title);
+    head.appendChild(closeBtn);
+
+    var form = document.createElement("form");
+    form.className = "contact-form";
+    form.noValidate = true;
+
+    var intro = document.createElement("p");
+    intro.className = "contact-intro";
+    intro.textContent = "選類型、寫內容，按送出會開啟你的信箱 App，收件人、主旨與內容都幫你填好了，確認後按寄出即可。";
+    form.appendChild(intro);
+
+    var typeWrap = document.createElement("div");
+    var typeLabel = document.createElement("span");
+    typeLabel.className = "contact-label";
+    typeLabel.id = "contact-type-label";
+    typeLabel.textContent = "類型";
+    var typeGroup = document.createElement("div");
+    typeGroup.className = "contact-types";
+    typeGroup.setAttribute("role", "radiogroup");
+    typeGroup.setAttribute("aria-labelledby", "contact-type-label");
+    typeWrap.appendChild(typeLabel);
+    typeWrap.appendChild(typeGroup);
+    form.appendChild(typeWrap);
+
+    var msgWrap = document.createElement("div");
+    var msgLabel = document.createElement("label");
+    msgLabel.className = "contact-label";
+    msgLabel.htmlFor = "contact-message";
+    msgLabel.appendChild(document.createTextNode("內容 "));
+    var req = document.createElement("span");
+    req.className = "req";
+    req.textContent = "*";
+    msgLabel.appendChild(req);
+    var textarea = document.createElement("textarea");
+    textarea.id = "contact-message";
+    textarea.className = "contact-textarea";
+    textarea.rows = 5;
+    textarea.maxLength = 2000;
+    textarea.placeholder = CONTACT_PLACEHOLDER[type];
+    var msgError = document.createElement("p");
+    msgError.className = "contact-error";
+    msgError.setAttribute("role", "alert");
+    msgError.hidden = true;
+    textarea.addEventListener("input", function () {
+      if (textarea.value.trim()) msgError.hidden = true;
+      updateMailto();
+    });
+    msgWrap.appendChild(msgLabel);
+    msgWrap.appendChild(textarea);
+    msgWrap.appendChild(msgError);
+    form.appendChild(msgWrap);
+
+    CONTACT_TYPES.forEach(function (t) {
+      var chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "contact-type";
+      chip.setAttribute("role", "radio");
+      chip.setAttribute("aria-checked", t === type ? "true" : "false");
+      chip.setAttribute("aria-label", "類型：" + t);
+      chip.textContent = t;
+      chip.addEventListener("click", function () {
+        type = t;
+        textarea.placeholder = CONTACT_PLACEHOLDER[t];
+        typeGroup.querySelectorAll(".contact-type").forEach(function (c) {
+          c.setAttribute("aria-checked", c === chip ? "true" : "false");
+        });
+        updateMailto();
+      });
+      typeGroup.appendChild(chip);
+    });
+
+    /* 送出是真正的 mailto 連結，href 隨類型與內容即時更新——
+       iframe 內點連結開信箱 App 比程式跳轉可靠。 */
+    var submit = document.createElement("a");
+    submit.className = "contact-submit";
+    submit.setAttribute("aria-label", "開啟信箱寄給站主");
+    submit.textContent = "開啟信箱寄出";
+    function updateMailto() {
+      var subject = "[全台親子活動地圖-" + type + "]";
+      submit.href = "mailto:" + OWNER_EMAIL +
+        "?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(textarea.value.trim());
+    }
+    updateMailto();
+    submit.addEventListener("click", function (e) {
+      if (!textarea.value.trim()) {
+        e.preventDefault();
+        msgError.textContent = "請先寫下想說的內容";
+        msgError.hidden = false;
+        textarea.focus();
+      }
+    });
+    form.appendChild(submit);
+
+    var fallbackBox = document.createElement("div");
+    fallbackBox.className = "contact-fallback";
+    var fbText = document.createElement("p");
+    fbText.textContent = "沒有信箱 App？複製站主 email，自己寄也可以：";
+    var mailRow = document.createElement("div");
+    mailRow.className = "contact-mailrow";
+    var emailSpan = document.createElement("span");
+    emailSpan.className = "contact-email";
+    emailSpan.textContent = OWNER_EMAIL;
+    var copyBtn = document.createElement("button");
+    copyBtn.type = "button";
+    copyBtn.className = "contact-copy";
+    copyBtn.setAttribute("aria-label", "複製站主 email");
+    copyBtn.textContent = "複製 email";
+    var copyFail = document.createElement("p");
+    copyFail.className = "contact-error";
+    copyFail.setAttribute("role", "alert");
+    copyFail.textContent = "複製失敗，請長按上方 email 手動複製。";
+    copyFail.hidden = true;
+    copyBtn.addEventListener("click", function () { copyOwnerEmail(copyBtn, copyFail); });
+    mailRow.appendChild(emailSpan);
+    mailRow.appendChild(copyBtn);
+    fallbackBox.appendChild(fbText);
+    fallbackBox.appendChild(mailRow);
+    fallbackBox.appendChild(copyFail);
+    form.appendChild(fallbackBox);
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      submit.click();
+    });
+
+    sheet.appendChild(head);
+    sheet.appendChild(form);
+    overlay.appendChild(sheet);
+
+    overlay.addEventListener("click", function (e) {
+      if (e.target === overlay) closeContact(overlay);
+    });
+    overlay._onKey = function (e) {
+      if (e.key === "Escape") { e.stopPropagation(); closeContact(overlay); }
+      if (e.key === "Tab") {
+        var focusables = sheet.querySelectorAll(
+          "button:not([disabled]), textarea, [href], input, select, [tabindex]:not([tabindex='-1'])"
+        );
+        if (!focusables.length) return;
+        var first = focusables[0];
+        var last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault(); last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault(); first.focus();
+        }
+      }
+    };
+    document.addEventListener("keydown", overlay._onKey, true);
+
+    document.body.appendChild(overlay);
+    textarea.focus();
+  }
+
+  /* 右下角浮動入口：插進 app 的浮動按鈕堆疊、「提供活動」正上方，
+     並同步它往下滑收起的狀態。app 重新渲染堆疊時由 observer 補回。 */
+  function mountContactFab() {
+    var submitBtn = document.querySelector('button[aria-label="提供活動資訊"]');
+    if (!submitBtn || !submitBtn.parentNode) return;
+    var stack = submitBtn.parentNode;
+    var fab = stack.querySelector(".contact-fab");
+    if (!fab) {
+      fab = document.createElement("button");
+      fab.type = "button";
+      fab.className = "contact-fab";
+      fab.setAttribute("aria-label", "聯絡站主");
+      var icon = document.createElement("span");
+      icon.setAttribute("aria-hidden", "true");
+      icon.textContent = "✉️";
+      fab.appendChild(icon);
+      fab.appendChild(document.createTextNode(" 聯絡站主"));
+      fab.addEventListener("click", openContact);
+      stack.insertBefore(fab, submitBtn);
+    }
+    var syncHidden = function () {
+      fab.classList.toggle(
+        "is-hidden",
+        submitBtn.className.indexOf("translate-y-24") !== -1
+      );
+    };
+    syncHidden();
+    if (!submitBtn._contactObserved) {
+      submitBtn._contactObserved = true;
+      new MutationObserver(syncHidden).observe(submitBtn, {
+        attributes: true, attributeFilter: ["class"]
+      });
+    }
+  }
+
   function buildLegalFooter() {
     var section = document.createElement("section");
     section.className = "legal-footer";
@@ -235,6 +658,24 @@
     p3.appendChild(reopen);
     p3.appendChild(document.createTextNode("（本站為測試版，完整功能將於正式網域上線後提供）"));
 
+    var contactRow = document.createElement("div");
+    contactRow.className = "contact-row";
+    var contactHint = document.createElement("span");
+    contactHint.textContent = "活動資訊有誤、想合作或有其他建議？";
+    var contactBtn = document.createElement("button");
+    contactBtn.type = "button";
+    contactBtn.className = "contact-open";
+    contactBtn.setAttribute("aria-label", "聯絡站主");
+    contactBtn.textContent = "✉️ 聯絡站主";
+    contactBtn.addEventListener("click", openContact);
+    var contactEmail = document.createElement("span");
+    contactEmail.className = "contact-email";
+    contactEmail.textContent = OWNER_EMAIL;
+    contactRow.appendChild(contactHint);
+    contactRow.appendChild(contactBtn);
+    contactRow.appendChild(contactEmail);
+
+    section.appendChild(contactRow);
     section.appendChild(p1);
     section.appendChild(p2);
     section.appendChild(p3);
@@ -255,6 +696,16 @@
   }
 
   mountLegalFooter(20);
+  mountContactFab();
+  var fabMountScheduled = false;
+  new MutationObserver(function () {
+    if (fabMountScheduled) return;
+    fabMountScheduled = true;
+    window.requestAnimationFrame(function () {
+      fabMountScheduled = false;
+      mountContactFab();
+    });
+  }).observe(document.body, { childList: true, subtree: true });
   if (!seen()) {
     window.setTimeout(openBeta, 600);
   }
