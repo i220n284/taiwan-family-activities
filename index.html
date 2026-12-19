@@ -7,7 +7,7 @@
 <meta name="robots" content="index, follow" />
 <link rel="icon" href="data:," />
 <title>全台親子活動地圖｜22縣市384場</title>
-<meta name="description" content="這個週末，帶孩子去哪玩？全台22縣市384場親子活動地圖、清單與行事曆：官方舉辦、民間活動與 IG／Threads／Facebook 社群分享，含日期、地址、主辦單位、適合年齡與天氣預報。資料更新於 2026/12/18。" />
+<meta name="description" content="這個週末，帶孩子去哪玩？全台22縣市384場親子活動地圖、清單與行事曆：官方舉辦、民間活動與 IG／Threads／Facebook 社群分享，含日期、地址、主辦單位、適合年齡、天氣預報與人潮推估。資料更新於 2026/12/18。" />
 <meta property="og:title" content="全台親子活動地圖｜22縣市384場" />
 <meta property="og:description" content="這個週末，帶孩子去哪玩？全台22縣市384場親子活動地圖、清單與行事曆，含天氣預報與本週末精選。" />
 <meta property="og:type" content="website" />
@@ -269,6 +269,106 @@
   @media (prefers-reduced-motion: reduce) {
     .contact-fab, .contact-type { transition: none; }
     .contact-fab { animation: none; }
+  }
+  /* 👥 人潮推估（同步封測版）：卡片標籤、避開人潮篩選、詳情分時曲線。
+     圖表分層不重疊：現在標籤在保留列、柱體在中層、軸標籤與圖例在下層。 */
+  .crowd-badge {
+    border-radius: 999px; padding: 0.125rem 0.625rem;
+    font-size: 0.75rem; font-weight: 900; line-height: 1.5;
+    box-shadow: inset 0 0 0 1px var(--border, #f3ddc4);
+    white-space: normal; overflow-wrap: anywhere;
+  }
+  .crowd-social-label {
+    display: block; margin-top: 0.25rem;
+    font-size: 0.75rem; font-weight: 900; line-height: 1.5;
+  }
+  .crowd-chip {
+    border: 0; border-radius: 999px; cursor: pointer;
+    padding: 0.375rem 0.875rem; font: inherit;
+    font-size: 0.875rem; font-weight: 700; line-height: 1.5;
+    background: var(--bg, #fff7ec); color: var(--dim, #97755f);
+    box-shadow: inset 0 0 0 1px var(--border, #f3ddc4);
+    transition: filter 0.15s ease;
+  }
+  .crowd-chip:hover { filter: brightness(1.03); }
+  .crowd-chip.is-on { background: #1f7a4d; color: #fff; box-shadow: none; }
+  .crowd-chip:focus-visible { outline: 3px solid var(--sunny, #ffc53d); outline-offset: 2px; }
+  .crowd-filter-note {
+    margin: 0.25rem 0 0; font-size: 0.75rem; font-weight: 500;
+    color: var(--dim, #97755f); line-height: 1.7;
+  }
+  .crowd-chart {
+    margin-top: 1rem; border-radius: 16px; padding: 0.875rem;
+    background: var(--bg, #fff7ec); color: var(--text, #4a2c1a);
+    box-shadow: inset 0 0 0 1px var(--border, #f3ddc4);
+  }
+  .crowd-chart-head {
+    display: flex; flex-wrap: wrap; align-items: center;
+    column-gap: 0.5rem; row-gap: 0.375rem;
+  }
+  .crowd-chart-title {
+    font-family: "Huninn", "Noto Sans TC", "PingFang TC", sans-serif;
+    font-size: 1rem; line-height: 1.25; margin: 0;
+  }
+  .crowd-chart-summary {
+    margin: 0.25rem 0 0; font-size: 0.875rem; font-weight: 700; line-height: 1.7;
+  }
+  .crowd-plot { margin-top: 0.5rem; }
+  .crowd-now-strip { position: relative; height: 1.5rem; }
+  .crowd-now-label {
+    position: absolute; top: 0; white-space: nowrap;
+    border-radius: 999px; padding: 0.125rem 0.5rem;
+    background: var(--accent-deep, #e85a38); color: #fff;
+    font-size: 11px; font-weight: 900; line-height: 1.4;
+  }
+  .crowd-bars-wrap { position: relative; }
+  .crowd-bars { display: flex; align-items: stretch; gap: 3px; height: 8rem; }
+  .crowd-bar-col {
+    position: relative; flex: 1 1 0; min-width: 0;
+    display: flex; align-items: flex-end;
+  }
+  .crowd-bar { width: 100%; border-radius: 6px 6px 0 0; }
+  .crowd-bar-closed {
+    width: 100%; height: 100%; border-radius: 6px 6px 0 0;
+    background: repeating-linear-gradient(45deg, #efe3d3 0 5px, #f7ecdc 5px 10px);
+  }
+  .crowd-now-line {
+    position: absolute; top: 0; bottom: 1.125rem; width: 0;
+    border-left: 2px dashed var(--accent-deep, #e85a38);
+    pointer-events: none;
+  }
+  .crowd-axis {
+    display: flex; gap: 3px; margin-top: 0.25rem;
+    border-top: 1px solid var(--border, #f3ddc4); padding-top: 0.25rem;
+  }
+  .crowd-axis-label {
+    flex: 1 1 0; min-width: 0; text-align: center;
+    font-size: 10px; font-weight: 700; line-height: 1;
+    color: var(--dim, #97755f);
+  }
+  .crowd-legend {
+    margin-top: 0.5rem; display: flex; flex-wrap: wrap; align-items: center;
+    column-gap: 0.75rem; row-gap: 0.25rem;
+    font-size: 11px; font-weight: 700; color: var(--dim, #97755f);
+  }
+  .crowd-legend-item { display: inline-flex; align-items: center; gap: 0.25rem; }
+  .crowd-swatch { display: inline-block; width: 0.625rem; height: 0.625rem; border-radius: 3px; }
+  .crowd-swatch-closed {
+    background: repeating-linear-gradient(45deg, #e3d2ba 0 3px, #f1e4cf 3px 6px);
+  }
+  .crowd-basis { margin-top: 0.5rem; display: flex; flex-wrap: wrap; gap: 0.375rem; }
+  .crowd-basis-chip {
+    border-radius: 999px; padding: 0.125rem 0.625rem;
+    background: var(--surface, #fffdf9); color: var(--dim, #97755f);
+    font-size: 11px; font-weight: 900; line-height: 1.5;
+    box-shadow: inset 0 0 0 1px var(--border, #f3ddc4);
+  }
+  .crowd-chart-note {
+    margin: 0.5rem 0 0; font-size: 11px; font-weight: 500;
+    line-height: 1.7; color: var(--dim, #97755f);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .crowd-chip { transition: none; }
   }
 </style>
 </head>
@@ -656,7 +756,7 @@
     reopen.textContent = "🧪 測試版說明";
     reopen.addEventListener("click", openBeta);
     p3.appendChild(reopen);
-    p3.appendChild(document.createTextNode("（本站為測試版，完整功能將於正式網域上線後提供）"));
+    p3.appendChild(document.createTextNode("（本站為測試版，完整功能將於正式網域上線後提供）・版本 v1.1（人潮推估）"));
 
     var contactRow = document.createElement("div");
     contactRow.className = "contact-row";
@@ -710,6 +810,1444 @@
     window.setTimeout(openBeta, 600);
   }
 })();
+</script>
+<script>
+var CrowdLib = (function () {
+var module = { exports: {} };
+var exports = module.exports;
+var __defProp = Object.defineProperty;
+var __getOwnPropNames = Object.getOwnPropertyNames;
+var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
+var __hasOwnProp = Object.prototype.hasOwnProperty;
+function __accessProp(key) {
+  return this[key];
+}
+var __toCommonJS = (from) => {
+  var entry = (__moduleCache ??= new WeakMap).get(from), desc;
+  if (entry)
+    return entry;
+  entry = __defProp({}, "__esModule", { value: true });
+  if (from && typeof from === "object" || typeof from === "function") {
+    for (var key of __getOwnPropNames(from))
+      if (!__hasOwnProp.call(entry, key))
+        __defProp(entry, key, {
+          get: __accessProp.bind(from, key),
+          enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable
+        });
+  }
+  __moduleCache.set(from, entry);
+  return entry;
+};
+var __moduleCache;
+var __returnValue = (v) => v;
+function __exportSetter(name, newValue) {
+  this[name] = __returnValue.bind(null, newValue);
+}
+var __export = (target, all) => {
+  for (var name in all)
+    __defProp(target, name, {
+      get: all[name],
+      enumerable: true,
+      configurable: true,
+      set: __exportSetter.bind(all, name)
+    });
+};
+
+// crowd.ts
+var exports_crowd = {};
+__export(exports_crowd, {
+  CROWD_LEVEL_STYLE: () => CROWD_LEVEL_STYLE,
+  addDaysStr: () => addDaysStr,
+  crowdBase: () => crowdBase,
+  crowdChart: () => crowdChart,
+  crowdChartDate: () => crowdChartDate,
+  crowdDay: () => crowdDay,
+  crowdEstimate: () => crowdEstimate,
+  crowdPeak: () => crowdPeak,
+  crowdScoreAt: () => crowdScoreAt,
+  dowOf: () => dowOf,
+  fmtMinute: () => fmtMinute,
+  levelOf: () => levelOf,
+  nextActivityDate: () => nextActivityDate,
+  taipeiNow: () => taipeiNow,
+  venueInfoOf: () => venueInfoOf
+});
+module.exports = __toCommonJS(exports_crowd);
+function taipeiNow(at = new Date) {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Taipei",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false
+  }).formatToParts(at);
+  const get = (type) => Number(parts.find((p) => p.type === type)?.value ?? "0");
+  const date = `${get("year")}-${String(get("month")).padStart(2, "0")}-${String(get("day")).padStart(2, "0")}`;
+  const minutes = get("hour") % 24 * 60 + get("minute");
+  return { date, minutes, dow: dowOf(date) };
+}
+function dowOf(date) {
+  const [y = 1970, m = 1, d = 1] = date.split("-").map(Number);
+  return new Date(y, m - 1, d).getDay();
+}
+function addDaysStr(date, n) {
+  const [y = 1970, m = 1, d = 1] = date.split("-").map(Number);
+  const dt = new Date(y, m - 1, d + n);
+  const p = (v) => String(v).padStart(2, "0");
+  return `${dt.getFullYear()}-${p(dt.getMonth() + 1)}-${p(dt.getDate())}`;
+}
+function fmtMinute(minute) {
+  const m = minute === 1440 ? 1440 : (minute % 1440 + 1440) % 1440;
+  const p = (v) => String(v).padStart(2, "0");
+  return `${p(Math.floor(m / 60))}:${p(m % 60)}`;
+}
+var CROWD_LEVEL_STYLE = {
+  熱門: { bg: "#ffe0d6", fg: "#b23a17", bar: "#e85a38", barVenue: "#f4a58c" },
+  適中: { bg: "#fff0c2", fg: "#7a5205", bar: "#f2a93b", barVenue: "#f7cd85" },
+  清幽: { bg: "#dcf2e2", fg: "#1f6b3d", bar: "#5fb878", barVenue: "#a5d8b4" }
+};
+function levelOf(score) {
+  if (score >= 62)
+    return "熱門";
+  if (score >= 38)
+    return "適中";
+  return "清幽";
+}
+var DOW_CHAR = {
+  日: 0,
+  天: 0,
+  一: 1,
+  二: 2,
+  三: 3,
+  四: 4,
+  五: 5,
+  六: 6
+};
+function weekdaysInContext(ctx) {
+  const out = new Set;
+  const range = ctx.match(/(?:週|星期)([一二三四五六日天])\s*至\s*(?:週|星期)?([一二三四五六日天])/);
+  if (range) {
+    const order = [1, 2, 3, 4, 5, 6, 0];
+    const a = order.indexOf(DOW_CHAR[range[1] ?? ""] ?? 1);
+    const b = order.indexOf(DOW_CHAR[range[2] ?? ""] ?? 0);
+    for (let i = 0;i < 7; i++) {
+      const idx = (a + i) % 7;
+      const dow = order[idx];
+      if (dow !== undefined)
+        out.add(dow);
+      if (idx === b)
+        break;
+    }
+    return out;
+  }
+  const list = ctx.match(/(?:每)?(?:週|星期)([一二三四五六日天](?:\s*[、，,]\s*(?:週|星期)?[一二三四五六日天])+)/);
+  if (list?.[1]) {
+    for (const ch of list[1]) {
+      const dow = DOW_CHAR[ch];
+      if (dow !== undefined)
+        out.add(dow);
+    }
+    if (out.size > 0)
+      return out;
+  }
+  const pair = ctx.match(/(?:週|星期)([一二三四五六日天])([一二三四五六日天])/);
+  if (pair) {
+    const a = DOW_CHAR[pair[1] ?? ""];
+    const b = DOW_CHAR[pair[2] ?? ""];
+    if (a !== undefined)
+      out.add(a);
+    if (b !== undefined)
+      out.add(b);
+    if (out.size > 0)
+      return out;
+  }
+  if (/平日/.test(ctx) && !/假日|週末/.test(ctx)) {
+    return new Set([1, 2, 3, 4, 5]);
+  }
+  if (/假日|週末/.test(ctx) && !/平日/.test(ctx)) {
+    return new Set([0, 6]);
+  }
+  const single = ctx.match(/(?:週|星期)([一二三四五六日天])(?![休停至])/);
+  if (single && !/每月/.test(ctx)) {
+    const dow = DOW_CHAR[single[1] ?? ""];
+    if (dow !== undefined)
+      return new Set([dow]);
+  }
+  return null;
+}
+function nthInContext(ctx) {
+  if (!/每月/.test(ctx))
+    return null;
+  const cn = { 一: 1, 二: 2, 三: 3, 四: 4, 五: 5 };
+  const range = ctx.match(/每月第?([一二三四五])\s*至\s*第?([一二三四五])\s*週/);
+  let nths = [];
+  if (range) {
+    const a = cn[range[1] ?? ""] ?? 1;
+    const b = cn[range[2] ?? ""] ?? a;
+    for (let i = a;i <= b; i++)
+      nths.push(i);
+  } else {
+    const list = ctx.match(/每月第?([一二三四五](?:\s*[、，,]\s*第?[一二三四五])*)/);
+    if (list?.[1]) {
+      nths = [...list[1]].map((ch) => cn[ch]).filter((v) => v !== undefined);
+    }
+  }
+  if (nths.length === 0)
+    return null;
+  const dowMatch = ctx.match(/星期([一二三四五六日天])/);
+  const dow = dowMatch ? DOW_CHAR[dowMatch[1] ?? ""] ?? null : null;
+  return { nths, dow, weekend: /週末/.test(ctx) };
+}
+function datesInContext(ctx, startDate, endDate) {
+  const found = [];
+  const push = (month, day) => {
+    if (month >= 1 && month <= 12 && day >= 1 && day <= 31)
+      found.push({ month, day });
+  };
+  let rest = ctx.replace(/(\d{4})-(\d{1,2})-(\d{1,2})/g, (_m, _y, mo, d) => {
+    push(Number(mo), Number(d));
+    return " ";
+  });
+  rest = rest.replace(/(\d{1,2})[/-](\d{1,2})\s*[–—~～-]\s*(?:(\d{1,2})[/-])?(\d{1,2})(?![\d:])/g, (_m, m1, d1, m2, d2) => {
+    const startMonth = Number(m1);
+    const endMonth = m2 !== undefined ? Number(m2) : startMonth;
+    let month = startMonth;
+    let day = Number(d1);
+    for (let i = 0;i < 62; i++) {
+      push(month, day);
+      if (month === endMonth && day === Number(d2))
+        break;
+      day += 1;
+      if (day > 31) {
+        day = 1;
+        month = month === 12 ? 1 : month + 1;
+      }
+    }
+    return " ";
+  });
+  const singleRe = /(\d{1,2})[/-](\d{1,2})(?![\d:])/g;
+  let match;
+  while ((match = singleRe.exec(rest)) !== null) {
+    const month = Number(match[1]);
+    push(month, Number(match[2]));
+    let tail = rest.slice(singleRe.lastIndex);
+    for (;; ) {
+      const cont = tail.match(/^\s*[、，,]\s*(\d{1,2})(?![\d:/-])/);
+      if (!cont)
+        break;
+      push(month, Number(cont[1]));
+      tail = tail.slice(cont[0].length);
+    }
+  }
+  if (found.length === 0 || found.length > 62)
+    return null;
+  const [startYear = 2026] = startDate.split("-").map(Number);
+  const [endYear = startYear] = endDate.split("-").map(Number);
+  const out = new Set;
+  for (const { month, day } of found) {
+    let best = null;
+    let bestDist = Infinity;
+    for (let year = startYear - 1;year <= endYear + 1; year++) {
+      const candidate = `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+      const dist = candidate < startDate ? (Date.parse(startDate) - Date.parse(candidate)) / 86400000 : candidate > endDate ? (Date.parse(candidate) - Date.parse(endDate)) / 86400000 : 0;
+      if (dist < bestDist) {
+        bestDist = dist;
+        best = candidate;
+      }
+    }
+    if (best)
+      out.add(best);
+  }
+  return out.size > 0 ? out : null;
+}
+function singleDuration(category, text, ctx) {
+  const stated = text.match(/約\s*(\d+(?:\.\d+)?)\s*(分鐘|小時)/);
+  if (stated) {
+    const value = Number(stated[1]);
+    const minutes = stated[2] === "小時" ? value * 60 : value;
+    if (minutes >= 15 && minutes <= 360)
+      return Math.round(minutes);
+  }
+  if (/秀|煙火|遊行|飄雪|光雕|聲光/.test(ctx))
+    return 30;
+  if (/起|亮燈|點燈/.test(ctx) && category === "節慶燈會")
+    return 270;
+  switch (category) {
+    case "表演劇場":
+      return 90;
+    case "說故事閱讀":
+      return 60;
+    case "手作課程":
+      return 120;
+    case "親子館課程":
+      return 90;
+    case "市集園遊":
+      return 180;
+    case "節慶燈會":
+      return 150;
+    case "展覽探索":
+      return 120;
+    case "戶外自然":
+      return 120;
+    default:
+      return 90;
+  }
+}
+var parseCache = new Map;
+function parseTimeText(a) {
+  const key = `${a.timeText}|${a.category}|${a.startDate}|${a.endDate}`;
+  const cached = parseCache.get(key);
+  if (cached)
+    return cached;
+  const result = parseTimeTextUncached(a);
+  if (parseCache.size > 2000)
+    parseCache.clear();
+  parseCache.set(key, result);
+  return result;
+}
+function parseTimeTextUncached(a) {
+  const raw = a.timeText.trim();
+  const closedWeekdays = new Set;
+  const venueClosedWeekdays = new Set;
+  for (const m of raw.matchAll(/(?:每)?(?:週|星期)([一二三四五六日天](?:\s*[、，,]\s*(?:週|星期)?[一二三四五六日天])*)[^，。；、]{0,6}?(休館|休園|休展|休演|停演|休市|公休)/g)) {
+    const venueWide = /休館|休園|休展|公休/.test(m[2] ?? "");
+    for (const ch of m[1] ?? "") {
+      const dow = DOW_CHAR[ch];
+      if (dow === undefined)
+        continue;
+      closedWeekdays.add(dow);
+      if (venueWide)
+        venueClosedWeekdays.add(dow);
+    }
+  }
+  let parenWeekdays = null;
+  for (const m of raw.matchAll(/[（(]([^）)]*)[）)]/g)) {
+    const inner = m[1] ?? "";
+    if (!/\d{1,2}:\d{2}/.test(inner) && /週|星期|平日|假日|週末/.test(inner)) {
+      parenWeekdays = weekdaysInContext(inner) ?? parenWeekdays;
+    }
+  }
+  const text = raw.replace(/[（(][^）)]*[）)]/g, " ");
+  const rules = [];
+  if (/全天開放|全天/.test(text) && !/\d{1,2}:\d{2}/.test(text)) {
+    rules.push({
+      start: 0,
+      end: 1440,
+      weekdays: parenWeekdays,
+      dates: null,
+      nth: null
+    });
+    return { rules, closedWeekdays, venueClosedWeekdays, parsed: true };
+  }
+  const tokens = [];
+  const rangeRe = /(\d{1,2}):(\d{2})\s*(?:[–—~～-]|\b至\b|至)\s*(?:翌日\s*)?(?:\d{4}-\d{1,2}-\d{1,2}\s*)?(\d{1,2}):(\d{2})/g;
+  const rangeSpans = [];
+  let rm;
+  while ((rm = rangeRe.exec(text)) !== null) {
+    const sh = Number(rm[1]);
+    const sm = Number(rm[2]);
+    const eh = Number(rm[3]);
+    const em = Number(rm[4]);
+    if (sh > 24 || eh > 24 || sm > 59 || em > 59)
+      continue;
+    let start = sh * 60 + sm;
+    let end = eh * 60 + em;
+    if (end <= start)
+      end += 1440;
+    if (end - start > 16 * 60)
+      continue;
+    const before = text.slice(Math.max(0, rm.index - 8), rm.index);
+    if (/下午|晚上|晚間/.test(before) && sh < 12) {
+      start += 720;
+      end += 720;
+    }
+    tokens.push({
+      start,
+      end,
+      isRange: true,
+      index: rm.index,
+      length: rm[0].length,
+      ctx: "",
+      after: ""
+    });
+    rangeSpans.push([rm.index, rm.index + rm[0].length]);
+  }
+  const singleRe = /(\d{1,2}):(\d{2})/g;
+  let sm2;
+  while ((sm2 = singleRe.exec(text)) !== null) {
+    const idx = sm2.index;
+    if (rangeSpans.some(([s, e]) => idx >= s && idx < e))
+      continue;
+    const h = Number(sm2[1]);
+    const min = Number(sm2[2]);
+    if (h > 24 || min > 59)
+      continue;
+    let start = h * 60 + min;
+    const before = text.slice(Math.max(0, idx - 8), idx);
+    if (/下午|晚上|晚間/.test(before) && h < 12)
+      start += 720;
+    tokens.push({
+      start,
+      end: start,
+      isRange: false,
+      index: idx,
+      length: sm2[0].length,
+      ctx: "",
+      after: ""
+    });
+  }
+  tokens.sort((x, y) => x.index - y.index);
+  tokens.forEach((token, i) => {
+    const prevEnd = i === 0 ? 0 : (tokens[i - 1]?.index ?? 0) + (tokens[i - 1]?.length ?? 0);
+    token.ctx = text.slice(prevEnd, token.index);
+    const next = tokens[i + 1];
+    token.after = text.slice(token.index + token.length, next ? next.index : text.length);
+  });
+  let prevRule = null;
+  let prevToken = null;
+  for (const token of tokens) {
+    const ctx = token.ctx;
+    if (!token.isRange && (/售票至|停止售票|最晚入場|停止入場|報到/.test(ctx) || /^\s*(停止售票|停止入場|最晚入場)/.test(token.after))) {
+      continue;
+    }
+    if (!token.isRange && prevToken?.isRange && prevRule && /^[\s/／]*$/.test(ctx) && token.start > prevRule.start) {
+      prevRule.end = Math.max(prevRule.end, token.start);
+      prevToken = token;
+      continue;
+    }
+    const weekdays = weekdaysInContext(ctx);
+    const dates = datesInContext(ctx, a.startDate, a.endDate);
+    const nth = nthInContext(ctx);
+    const hasOwnRestriction = weekdays !== null || dates !== null || nth !== null;
+    const inherit = !hasOwnRestriction && prevRule !== null && !/[；;。]/.test(ctx) && ctx.replace(/[\s、，,/／]/g, "").length <= 10;
+    const restriction = hasOwnRestriction ? { weekdays, dates, nth } : inherit && prevRule ? {
+      weekdays: prevRule.weekdays,
+      dates: prevRule.dates,
+      nth: prevRule.nth
+    } : { weekdays: parenWeekdays, dates: null, nth: null };
+    if (!token.isRange && /延長至|至\s*$/.test(ctx.trim()) && prevRule && weekdays) {
+      const rule = {
+        start: prevRule.start,
+        end: token.start <= prevRule.start ? token.start + 1440 : token.start,
+        weekdays,
+        dates: null,
+        nth: null
+      };
+      rules.push(rule);
+      prevRule = rule;
+      prevToken = token;
+      continue;
+    }
+    let end = token.isRange ? token.end : token.start + singleDuration(a.category, text, ctx + token.after);
+    if (!token.isRange && /起/.test(ctx + token.after) && (a.category === "節慶燈會" || a.category === "市集園遊")) {
+      const laterRangeEnd = Math.max(0, ...tokens.filter((t) => t.isRange && t.end > token.start).map((t) => t.end));
+      if (laterRangeEnd > end)
+        end = laterRangeEnd;
+    }
+    const rule = {
+      start: token.start,
+      end,
+      weekdays: restriction.weekdays,
+      dates: restriction.dates,
+      nth: restriction.nth
+    };
+    rules.push(rule);
+    prevRule = rule;
+    prevToken = token;
+  }
+  if (rules.length === 0) {
+    for (const m of raw.matchAll(/[（(]([^）)]*)[）)]/g)) {
+      const inner = m[1] ?? "";
+      const range = inner.match(/(\d{1,2}):(\d{2})\s*[–—~～-]\s*(\d{1,2}):(\d{2})/);
+      if (range && /多為|開放|園區|館內|時段|分場/.test(inner)) {
+        const start = Number(range[1]) * 60 + Number(range[2]);
+        let end = Number(range[3]) * 60 + Number(range[4]);
+        if (end <= start)
+          end += 1440;
+        rules.push({
+          start,
+          end,
+          weekdays: parenWeekdays,
+          dates: null,
+          nth: null
+        });
+        break;
+      }
+    }
+  }
+  return {
+    rules,
+    closedWeekdays,
+    venueClosedWeekdays,
+    parsed: rules.length > 0
+  };
+}
+function defaultWindow(a) {
+  const text = a.timeText;
+  if (/晚間|夜櫻|夜間|亮燈|點燈/.test(text))
+    return { start: 18 * 60, end: 21 * 60 };
+  if (/清晨|升旗|迎晨曦/.test(text))
+    return { start: 6 * 60, end: 9 * 60 };
+  switch (a.category) {
+    case "節慶燈會":
+      return { start: 14 * 60, end: 21 * 60 };
+    case "市集園遊":
+      return { start: 11 * 60, end: 19 * 60 };
+    case "表演劇場":
+      return { start: 14 * 60 + 30, end: 16 * 60 + 30 };
+    case "展覽探索":
+      return { start: 9 * 60, end: 17 * 60 };
+    case "手作課程":
+      return { start: 10 * 60, end: 12 * 60 };
+    case "說故事閱讀":
+      return { start: 10 * 60 + 30, end: 11 * 60 + 30 };
+    case "戶外自然":
+      return { start: 9 * 60, end: 17 * 60 };
+    case "親子館課程":
+      return { start: 9 * 60, end: 17 * 60 };
+    default:
+      return { start: 10 * 60, end: 17 * 60 };
+  }
+}
+var VENUE_DEFS = {
+  mall: { label: "百貨商場", window: { start: 11 * 60, end: 22 * 60 }, base: 56, indoor: true },
+  museum: { label: "博物館／美術館", window: { start: 9 * 60, end: 17 * 60 }, base: 40, indoor: true },
+  library: { label: "圖書館", window: { start: 9 * 60, end: 20 * 60 }, base: 34, indoor: true },
+  parent: { label: "親子館", window: { start: 9 * 60, end: 17 * 60 }, base: 42, indoor: true },
+  amusement: { label: "樂園／動物園", window: { start: 9 * 60, end: 17 * 60 }, base: 58, indoor: false },
+  cultural: { label: "文創園區／文化中心", window: { start: 10 * 60, end: 19 * 60 }, base: 45, indoor: false },
+  hotel: { label: "飯店", window: { start: 9 * 60, end: 21 * 60 }, base: 36, indoor: true },
+  farm: { label: "農場／觀光工廠", window: { start: 9 * 60, end: 17 * 60 }, base: 42, indoor: false }
+};
+var MALL_RE = /百貨|大遠百|新光三越|購物中心|商場|OUTLET|Outlets|夢時代|巨城|IKEA|誠品|台茂|漢神|蘭城新月|微風|好食城|叁肆行|超市|賣場|綠園道/;
+var AMUSEMENT_RE = /樂園|遊樂園|遊樂世界|育樂世界|育樂天地|主題樂園|兒童新樂園|六福村|劍湖山|九族文化村|麗寶樂園|義大遊樂|尚順育樂|鈴鹿賽道|動物園|水族館|Xpark|海洋公園|森林遊樂區|築夢城堡/;
+var MUSEUM_RE = /博物館|博物院|美術館|科學教育館|天文科學教育館|文學館|工藝館|文化館|美學館|藝術館|展覽館|科學館|故事館|開拓館|地質探索館|展示館|兒童美術館|影像博物館|紀念堂|戲曲館|布袋戲館|文創館|展覽室|展場|藝廊/;
+var LIBRARY_RE = /圖書館|圖書室|故事屋|繪本館/;
+var PARENT_RE = /親子館|親子悠遊館|兒童館|兒童藝術中心|育兒資源/;
+var CULTURAL_RE = /文創園區|文化創意產業園區|文化產業園區|藝術特區|文化園區|傳藝園區|文化村|文創聚落|文化中心|藝文中心|文化工場|設計中心|展演中心|表演藝術中心|藝術村|森活村|聚落|眷村文化園區/;
+var HOTEL_RE = /飯店|酒店|賓館|渡假村|喜來登/;
+var FARM_RE = /農場|牧場|觀光工廠|酒廠|糖廠|生技園區|生態農場/;
+var TEMPORARY_RE = /公園|廣場|國小|國中|高中|大學|校園|街道|老街|河濱|海灘|沙灘|草地|草坪|花海|碼頭|車站|轉運站|政府前|公所|廟|宮|教會|社區|夜市|周邊|一帶|沿線|街區/;
+function venueInfoOf(a) {
+  const venue = a.venue;
+  const strong = MALL_RE.test(venue) || AMUSEMENT_RE.test(venue) || MUSEUM_RE.test(venue) || LIBRARY_RE.test(venue) || PARENT_RE.test(venue);
+  if (TEMPORARY_RE.test(venue) && !strong)
+    return null;
+  if (/演藝廳|劇場|戲劇院|展演廳|音樂廳|表演廳|放映廳|歌劇院/.test(venue) && !strong) {
+    return null;
+  }
+  let kind = null;
+  if (MALL_RE.test(venue))
+    kind = "mall";
+  else if (AMUSEMENT_RE.test(venue))
+    kind = "amusement";
+  else if (PARENT_RE.test(venue) || a.category === "親子館課程")
+    kind = "parent";
+  else if (MUSEUM_RE.test(venue))
+    kind = "museum";
+  else if (LIBRARY_RE.test(venue))
+    kind = "library";
+  else if (HOTEL_RE.test(venue))
+    kind = "hotel";
+  else if (FARM_RE.test(venue))
+    kind = "farm";
+  else if (CULTURAL_RE.test(venue))
+    kind = "cultural";
+  else if (a.category === "展覽探索" && a.indoorOutdoor === "室內" && /館|中心|倉庫|特區|園區/.test(venue)) {
+    kind = "museum";
+  }
+  if (!kind)
+    return null;
+  const def = VENUE_DEFS[kind];
+  const window = { ...def.window };
+  if (/IKEA/i.test(venue))
+    window.start = 10 * 60;
+  if (/Xpark/i.test(venue)) {
+    window.start = 10 * 60;
+    window.end = 18 * 60;
+  }
+  return { kind, ...def, window };
+}
+function ruleAppliesOn(rule, date) {
+  if (rule.dates && !rule.dates.has(date))
+    return false;
+  const dow = dowOf(date);
+  if (rule.weekdays && !rule.weekdays.has(dow))
+    return false;
+  if (rule.nth) {
+    const day = Number(date.split("-")[2] ?? "1");
+    const nth = Math.ceil(day / 7);
+    if (!rule.nth.nths.includes(nth))
+      return false;
+    if (rule.nth.dow !== null && rule.nth.dow !== dow)
+      return false;
+    if (rule.nth.weekend && dow !== 0 && dow !== 6)
+      return false;
+  }
+  return true;
+}
+function mergeWindows(windows) {
+  const sorted = [...windows].sort((x, y) => x.start - y.start);
+  const out = [];
+  for (const w of sorted) {
+    const last = out[out.length - 1];
+    if (last && w.start <= last.end) {
+      last.end = Math.max(last.end, w.end);
+    } else {
+      out.push({ ...w });
+    }
+  }
+  return out;
+}
+function crowdDay(a, date) {
+  const dow = dowOf(date);
+  const parsed = parseTimeText(a);
+  const venue = venueInfoOf(a);
+  const inRange = date >= a.startDate && date <= a.endDate;
+  const closed = parsed.closedWeekdays.has(dow);
+  let activityWindows = [];
+  let timeSource = "parsed";
+  if (inRange && !closed) {
+    if (parsed.parsed) {
+      activityWindows = mergeWindows(parsed.rules.filter((rule) => ruleAppliesOn(rule, date)).map((rule) => ({ start: rule.start, end: rule.end })));
+    } else {
+      if (venue && /營業時間|開館|開放時間|依館方|依官網公告/.test(a.timeText)) {
+        timeSource = "venue";
+        activityWindows = [{ ...venue.window }];
+      } else {
+        timeSource = "default";
+        const win = defaultWindow(a);
+        activityWindows = [
+          venue ? {
+            start: Math.max(win.start, venue.window.start),
+            end: Math.min(win.end, venue.window.end)
+          } : { ...win }
+        ];
+        const only = activityWindows[0];
+        if (only && only.end <= only.start && venue) {
+          activityWindows = [{ ...venue.window }];
+        }
+      }
+    }
+  }
+  const isActivityDay = activityWindows.length > 0;
+  let venueWindow = null;
+  if (venue && isActivityDay && !parsed.venueClosedWeekdays.has(dow)) {
+    venueWindow = { ...venue.window };
+    for (const w of activityWindows) {
+      venueWindow.start = Math.min(venueWindow.start, w.start);
+      venueWindow.end = Math.max(venueWindow.end, w.end);
+    }
+  }
+  return {
+    date,
+    dow,
+    isActivityDay,
+    closed,
+    activityWindows,
+    venueWindow,
+    venue,
+    timeSource
+  };
+}
+function nextActivityDate(a, from) {
+  let date = from < a.startDate ? a.startDate : from;
+  for (let i = 0;i < 400 && date <= a.endDate; i++) {
+    if (crowdDay(a, date).isActivityDay)
+      return date;
+    date = addDaysStr(date, 1);
+  }
+  return null;
+}
+var CATEGORY_BASE = {
+  節慶燈會: 62,
+  市集園遊: 58,
+  表演劇場: 45,
+  展覽探索: 42,
+  戶外自然: 40,
+  親子館課程: 38,
+  手作課程: 34,
+  說故事閱讀: 28,
+  其他: 40
+};
+function crowdBase(a) {
+  let base = CATEGORY_BASE[a.category] ?? 40;
+  const links = a.socialLinks.length;
+  base += Math.min(18, links * 6);
+  const engagement = a.socialLinks.reduce((sum, l) => sum + (l.likes ?? 0) + (l.comments ?? 0) + (l.shares ?? 0), 0);
+  if (engagement > 0)
+    base += Math.min(14, Math.log10(engagement + 1) * 4);
+  base += Math.min(8, Math.sqrt(a.favoriteCount) * 2);
+  base += Math.min(6, Math.sqrt(a.feedback.visitedCount) * 1.5);
+  const notCrowded = a.feedback.tagStats["notCrowded"];
+  if (notCrowded && notCrowded.up + notCrowded.down >= 3) {
+    const ratio = notCrowded.up / (notCrowded.up + notCrowded.down);
+    base += (0.5 - ratio) * 16;
+  }
+  if (a.free)
+    base += 8;
+  if (a.needsRegistration)
+    base -= 10;
+  if (/額滿|候補|售罄/.test(a.registrationLabel))
+    base += 8;
+  const spanDays = Math.round((Date.parse(a.endDate) - Date.parse(a.startDate)) / 86400000) + 1;
+  if (spanDays > 30)
+    base -= 6;
+  else if (spanDays === 1)
+    base += 5;
+  else if (spanDays <= 3)
+    base += 3;
+  return Math.max(5, Math.min(95, base));
+}
+var SESSION_CATEGORIES = new Set([
+  "表演劇場",
+  "說故事閱讀",
+  "手作課程",
+  "親子館課程"
+]);
+function dowCoeff(a, dow) {
+  const session = SESSION_CATEGORIES.has(a.category);
+  if (dow === 6)
+    return session ? 1.1 : 1.15;
+  if (dow === 0)
+    return session ? 1.05 : 1.1;
+  if (dow === 5)
+    return session ? 1 : 1.05;
+  return session ? 0.92 : dow === 1 ? 0.8 : 0.85;
+}
+function isRainy(weather) {
+  if (!weather)
+    return false;
+  if (weather.rainProb !== null && weather.rainProb >= 60)
+    return true;
+  return weather.code !== null && weather.code >= 51;
+}
+function weatherCoeff(indoorOutdoor, weather) {
+  if (!weather)
+    return 1;
+  const indoor = indoorOutdoor === "室內";
+  const outdoor = indoorOutdoor === "戶外";
+  const mixed = indoorOutdoor === "室內外";
+  let coeff = 1;
+  const rainProb = weather.rainProb;
+  if (isRainy(weather)) {
+    coeff = indoor ? 1.18 : outdoor ? 0.68 : mixed ? 0.92 : 1;
+  } else if (rainProb !== null && rainProb >= 30) {
+    coeff = indoor ? 1.08 : outdoor ? 0.85 : mixed ? 0.97 : 1;
+  } else if (rainProb !== null && rainProb < 30) {
+    coeff = outdoor ? 1.08 : indoor ? 0.96 : 1;
+  }
+  if (weather.tMax !== null && weather.tMax >= 34) {
+    coeff *= outdoor ? 0.88 : indoor ? 1.05 : 0.97;
+  } else if (weather.tMax !== null && weather.tMax <= 12) {
+    coeff *= outdoor ? 0.9 : indoor ? 1.05 : 0.98;
+  }
+  return coeff;
+}
+var HOURLY_SHAPE = {
+  節慶燈會: [0.25, 0.15, 0.1, 0.08, 0.08, 0.1, 0.15, 0.2, 0.3, 0.4, 0.48, 0.55, 0.6, 0.62, 0.65, 0.7, 0.82, 0.98, 1, 1, 0.95, 0.85, 0.6, 0.4],
+  市集園遊: [0.2, 0.12, 0.08, 0.08, 0.08, 0.12, 0.2, 0.3, 0.42, 0.55, 0.72, 0.9, 0.95, 0.9, 0.82, 0.8, 0.85, 0.95, 1, 0.95, 0.8, 0.55, 0.35, 0.25],
+  展覽探索: [0.15, 0.1, 0.08, 0.08, 0.08, 0.1, 0.15, 0.25, 0.45, 0.7, 0.9, 0.95, 0.85, 0.95, 1, 0.95, 0.8, 0.62, 0.5, 0.45, 0.4, 0.3, 0.2, 0.15],
+  戶外自然: [0.15, 0.1, 0.08, 0.08, 0.1, 0.2, 0.35, 0.5, 0.7, 0.85, 0.9, 0.85, 0.72, 0.7, 0.85, 0.95, 1, 0.85, 0.6, 0.45, 0.35, 0.25, 0.18, 0.15],
+  其他: [0.15, 0.1, 0.08, 0.08, 0.08, 0.12, 0.2, 0.3, 0.45, 0.65, 0.82, 0.9, 0.88, 0.9, 0.95, 1, 0.92, 0.8, 0.68, 0.55, 0.45, 0.35, 0.25, 0.18]
+};
+function shapeAt(category, minute, window) {
+  const duration = window.end - window.start;
+  if (duration <= 150) {
+    const progress = Math.min(1, Math.max(0, (minute - window.start) / Math.max(duration, 1)));
+    return 0.9 + 0.1 * Math.sin(Math.PI * progress);
+  }
+  const table = HOURLY_SHAPE[category] ?? HOURLY_SHAPE["其他"] ?? [];
+  const hourFloat = (minute % 1440 + 1440) % 1440 / 60;
+  const h0 = Math.floor(hourFloat) % 24;
+  const h1 = (h0 + 1) % 24;
+  const frac = hourFloat - Math.floor(hourFloat);
+  let shape = (table[h0] ?? 0.5) * (1 - frac) + (table[h1] ?? 0.5) * frac;
+  const sinceOpen = minute - window.start;
+  const untilClose = window.end - minute;
+  if (sinceOpen < 45)
+    shape *= 0.65 + 0.35 * (sinceOpen / 45);
+  if (untilClose < 45)
+    shape *= 0.6 + 0.4 * (untilClose / 45);
+  return shape;
+}
+function venueShapeAt(kind, minute, window) {
+  const hour = (minute % 1440 + 1440) % 1440 / 60;
+  let shape;
+  if (kind === "mall" || kind === "hotel") {
+    shape = hour < 11 ? 0.4 : hour < 12 ? 0.55 : hour < 14 ? 0.72 : hour < 16 ? 0.82 : hour < 18 ? 0.95 : hour < 20 ? 1 : hour < 21 ? 0.88 : 0.6;
+  } else if (kind === "library") {
+    shape = hour < 10 ? 0.55 : hour < 12 ? 0.8 : hour < 17 ? 0.9 : hour < 19 ? 1 : 0.75;
+  } else {
+    shape = hour < 9 ? 0.45 : hour < 10 ? 0.7 : hour < 12 ? 0.92 : hour < 14 ? 0.85 : hour < 16 ? 1 : hour < 17 ? 0.8 : hour < 19 ? 0.62 : 0.45;
+  }
+  const sinceOpen = minute - window.start;
+  const untilClose = window.end - minute;
+  if (sinceOpen < 30)
+    shape *= 0.7 + 0.3 * (sinceOpen / 30);
+  if (untilClose < 30)
+    shape *= 0.65 + 0.35 * (untilClose / 30);
+  return shape;
+}
+function crowdScoreAt(a, day, minute, weather) {
+  const activityWindow = day.activityWindows.find((w) => minute >= w.start && minute < w.end);
+  const inVenue = day.venueWindow !== null && minute >= day.venueWindow.start && minute < day.venueWindow.end;
+  if (!activityWindow && !inVenue) {
+    return { score: 0, level: "清幽", inActivity: false, inVenue: false };
+  }
+  const dow = dowCoeff(a, day.dow);
+  let venueScore = 0;
+  if (inVenue && day.venue && day.venueWindow) {
+    venueScore = day.venue.base * dow * weatherCoeff(day.venue.indoor ? "室內" : "戶外", weather) * venueShapeAt(day.venue.kind, minute, day.venueWindow);
+  }
+  let score = venueScore;
+  if (activityWindow) {
+    const activityScore = crowdBase(a) * dow * weatherCoeff(a.indoorOutdoor, weather) * shapeAt(a.category, minute, activityWindow);
+    score = Math.max(activityScore, venueScore) + venueScore * 0.18;
+  }
+  score = Math.max(0, Math.min(100, score));
+  return {
+    score,
+    level: levelOf(score),
+    inActivity: activityWindow !== undefined,
+    inVenue
+  };
+}
+function crowdPeak(a, day, weather, scope = "activity") {
+  const windows = scope === "all" ? [...day.activityWindows, ...day.venueWindow ? [day.venueWindow] : []] : day.activityWindows;
+  let best = { score: 0, level: "清幽", minute: 0 };
+  for (const w of windows) {
+    for (let m = w.start;m < w.end; m += 15) {
+      const s = crowdScoreAt(a, day, m, weather);
+      if (s.score > best.score) {
+        best = { score: s.score, level: s.level, minute: m };
+      }
+    }
+  }
+  return best;
+}
+function basisOf(a, day, weather) {
+  const basis = [];
+  if (a.socialLinks.length > 0)
+    basis.push(`社群分享 ${a.socialLinks.length} 則`);
+  if (a.favoriteCount > 0)
+    basis.push(`收藏 ${a.favoriteCount}`);
+  if (a.free)
+    basis.push("免費活動");
+  if (/額滿|候補|售罄/.test(a.registrationLabel))
+    basis.push("額滿／候補");
+  else if (a.needsRegistration)
+    basis.push("需報名，人數較可控");
+  basis.push(day.dow === 0 || day.dow === 6 ? "週末" : "平日");
+  if (weather && isRainy(weather)) {
+    if (a.indoorOutdoor === "室內")
+      basis.push("雨天室內上修");
+    else if (a.indoorOutdoor === "戶外")
+      basis.push("雨天下修");
+  } else if (weather && weather.rainProb !== null && weather.rainProb < 30 && a.indoorOutdoor === "戶外") {
+    basis.push("天氣好，戶外上修");
+  }
+  if (day.venue)
+    basis.push(`常設場地（${day.venue.label}）含場地人潮`);
+  if (day.timeSource === "default")
+    basis.push("時間未明，依類型常見時段推估");
+  if (day.timeSource === "venue")
+    basis.push("依場地營業時間推估");
+  return basis;
+}
+function crowdEstimate(a, now, weatherForDate) {
+  const permanentVenue = venueInfoOf(a) !== null;
+  if (now.date > a.endDate) {
+    const day = crowdDay(a, a.endDate);
+    return {
+      state: "ended",
+      label: null,
+      level: null,
+      score: 0,
+      inVenueOnly: false,
+      permanentVenue,
+      timeSource: day.timeSource,
+      avoidOk: false,
+      basis: []
+    };
+  }
+  if (now.date < a.startDate) {
+    const chartDate = nextActivityDate(a, a.startDate) ?? a.startDate;
+    const day = crowdDay(a, chartDate);
+    const peak = crowdPeak(a, day, weatherForDate(chartDate));
+    return {
+      state: "future",
+      label: `\uD83D\uDC65 活動日預估：${peak.level}${permanentVenue ? "（含場地人潮）" : ""}${day.timeSource === "default" ? "（時間未明）" : ""}`,
+      level: peak.level,
+      score: peak.score,
+      inVenueOnly: false,
+      permanentVenue,
+      timeSource: day.timeSource,
+      avoidOk: peak.level !== "熱門",
+      basis: basisOf(a, day, weatherForDate(chartDate))
+    };
+  }
+  const day = crowdDay(a, now.date);
+  const weather = weatherForDate(now.date);
+  const basis = basisOf(a, day, weather);
+  if (!day.isActivityDay) {
+    const next = nextActivityDate(a, addDaysStr(now.date, 1));
+    const nextPeak = next ? crowdPeak(a, crowdDay(a, next), weatherForDate(next)) : null;
+    return {
+      state: "no-session-today",
+      label: day.closed ? "\uD83D\uDC65 今日休館／無場次" : "\uD83D\uDC65 今日無場次",
+      level: null,
+      score: 0,
+      inVenueOnly: false,
+      permanentVenue,
+      timeSource: day.timeSource,
+      avoidOk: nextPeak !== null && nextPeak.level !== "熱門",
+      basis
+    };
+  }
+  let effectiveDay = day;
+  let effectiveMinute = now.minutes;
+  if (now.minutes < 180) {
+    const yesterday = crowdDay(a, addDaysStr(now.date, -1));
+    const tail = yesterday.activityWindows.some((w) => w.end > 1440 && now.minutes + 1440 >= w.start && now.minutes + 1440 < w.end);
+    if (tail) {
+      effectiveDay = yesterday;
+      effectiveMinute = now.minutes + 1440;
+    }
+  }
+  const nowScore = crowdScoreAt(a, effectiveDay, effectiveMinute, weather);
+  if (nowScore.inActivity || nowScore.inVenue) {
+    return {
+      state: "open",
+      label: `\uD83D\uDC65 現在預估：${nowScore.level}${permanentVenue ? "（含場地人潮）" : ""}${day.timeSource === "default" ? "（時間未明）" : ""}`,
+      level: nowScore.level,
+      score: nowScore.score,
+      inVenueOnly: !nowScore.inActivity && nowScore.inVenue,
+      permanentVenue,
+      timeSource: day.timeSource,
+      avoidOk: nowScore.level !== "熱門",
+      basis
+    };
+  }
+  const allWindows = mergeWindows([
+    ...day.activityWindows,
+    ...day.venueWindow ? [day.venueWindow] : []
+  ]);
+  const firstStart = allWindows[0]?.start ?? 0;
+  const lastEnd = allWindows[allWindows.length - 1]?.end ?? 0;
+  const peak = crowdPeak(a, day, weather);
+  if (now.minutes < firstStart) {
+    const firstActivity = day.activityWindows[0];
+    return {
+      state: "before-open",
+      label: `\uD83D\uDC65 今日 ${fmtMinute(firstActivity?.start ?? firstStart)} 開始・預估${peak.level}`,
+      level: peak.level,
+      score: peak.score,
+      inVenueOnly: false,
+      permanentVenue,
+      timeSource: day.timeSource,
+      avoidOk: peak.level !== "熱門",
+      basis
+    };
+  }
+  if (now.minutes >= lastEnd) {
+    return {
+      state: "after-close",
+      label: permanentVenue ? "\uD83D\uDC65 今日已打烊" : "\uD83D\uDC65 今日活動已結束",
+      level: null,
+      score: 0,
+      inVenueOnly: false,
+      permanentVenue,
+      timeSource: day.timeSource,
+      avoidOk: false,
+      basis
+    };
+  }
+  const nextWindow = day.activityWindows.find((w) => w.start > now.minutes);
+  return {
+    state: "between",
+    label: nextWindow ? `\uD83D\uDC65 下一場 ${fmtMinute(nextWindow.start)}・預估${peak.level}` : "\uD83D\uDC65 現在場次間隔",
+    level: peak.level,
+    score: peak.score,
+    inVenueOnly: false,
+    permanentVenue,
+    timeSource: day.timeSource,
+    avoidOk: peak.level !== "熱門",
+    basis
+  };
+}
+function crowdChartDate(a, now) {
+  if (now.date > a.endDate) {
+    let date = a.endDate;
+    for (let i = 0;i < 400 && date >= a.startDate; i++) {
+      if (crowdDay(a, date).isActivityDay)
+        return date;
+      date = addDaysStr(date, -1);
+    }
+    return a.endDate;
+  }
+  if (now.date < a.startDate) {
+    return nextActivityDate(a, a.startDate) ?? a.startDate;
+  }
+  if (crowdDay(a, now.date).isActivityDay)
+    return now.date;
+  return nextActivityDate(a, addDaysStr(now.date, 1)) ?? now.date;
+}
+function crowdChart(a, date, weather) {
+  const day = crowdDay(a, date);
+  const windows = mergeWindows([
+    ...day.activityWindows,
+    ...day.venueWindow ? [day.venueWindow] : []
+  ]);
+  const first = windows[0];
+  const last = windows[windows.length - 1];
+  let domainStart = first ? Math.max(0, Math.floor((first.start - 60) / 60) * 60) : 8 * 60;
+  let domainEnd = last ? Math.ceil((last.end + 60) / 60) * 60 : 18 * 60;
+  if (domainEnd - domainStart > 24 * 60) {
+    domainStart = Math.max(0, (first?.start ?? 0) - 60);
+    domainEnd = domainStart + 24 * 60;
+  }
+  const slots = [];
+  for (let start = domainStart;start < domainEnd; start += 60) {
+    let total = 0;
+    let activityMinutes = 0;
+    let venueMinutes = 0;
+    for (let m = start;m < start + 60; m += 15) {
+      const s = crowdScoreAt(a, day, m + 7, weather);
+      total += s.score;
+      if (s.inActivity)
+        activityMinutes += 15;
+      else if (s.inVenue)
+        venueMinutes += 15;
+    }
+    const score = total / 4;
+    slots.push({
+      start,
+      end: start + 60,
+      score,
+      level: levelOf(score),
+      kind: activityMinutes > 0 ? "activity" : venueMinutes > 0 ? "venue" : "closed"
+    });
+  }
+  const peak = crowdPeak(a, day, weather, "all");
+  let quieterMinute = null;
+  let quieterLevel = null;
+  if (peak.level !== "清幽") {
+    const peakSlotIdx = slots.findIndex((s) => peak.minute >= s.start && peak.minute < s.end);
+    for (let i = peakSlotIdx + 1;i < slots.length; i++) {
+      const slot = slots[i];
+      if (slot && slot.kind !== "closed" && slot.level !== peak.level) {
+        quieterMinute = slot.start;
+        quieterLevel = slot.level;
+        break;
+      }
+    }
+  }
+  return { day, slots, domainStart, domainEnd, peak, quieterMinute, quieterLevel };
+}
+
+return module.exports;
+})();
+</script>
+<script>
+/* 👥 即時人潮推估（同步封測版規格，2026-12-19）
+   f(活動, 現在台北時間, 天氣) 純前端推估，非即時人數：
+   - 卡片標籤「👥 現在預估：熱門／適中／清幽」（含場地人潮／時間未明註記）
+   - 詳情分時推估曲線：現在標記在保留列、柱體、軸標籤、圖例分層不重疊
+   - 活動開始/結束時間外人潮為零（灰色未開放）；常設場地（百貨/博物館/
+     親子館/樂園…，如板橋大遠百）依場地營業時間含場地人潮，不受活動
+     時間限制
+   - 「👥 避開人潮」篩選：只留現在/今日稍後/活動日高峰預估清幽或適中
+   推估邏輯與封測版 crowd.ts 同一份（轉譯內嵌於下方 CrowdLib）；
+   天氣以 Open-Meteo 22 縣市預報一次取得，依活動所在縣市修正。
+   公開版無收藏/回報資料，該兩項訊號以 0 計。 */
+(function () {
+  var DATA = [["生活工藝館-漆藝DIY手作體驗","手作課程","南投縣","國立臺灣工藝研究發展中心生活工藝館2樓","室內","週二至週日09:30–11:00、13:00–16:00","2025-08-01","2027-03-19",0,0,"",[]],["生活藏寶圖（高雄兒童美術館）","展覽探索","高雄市","高雄兒童美術館101展示區／201展示區","室內","09:30–17:30","2026-01-01","2026-12-31",1,0,"",[]],["高小雄冒險記（高雄市立歷史博物館兒童體驗空間）","展覽探索","高雄市","高雄市立歷史博物館105室","室內","09:00–17:00","2026-01-01","2026-12-31",1,0,"",[]],["高雄市電影館親子教育展-光影魔幻樂園","展覽探索","高雄市","高雄市電影館1F","室內","依館方開放時間","2026-01-01","2026-12-31",1,0,"",[]],["澎湖生活博物館常設展","展覽探索","澎湖縣","澎湖生活博物館","室內","09:00–17:00","2026-01-01","2026-12-31",1,0,"",[]],["洪根深美術館常設展","展覽探索","澎湖縣","洪根深美術館","室內","09:00–17:00","2026-01-01","2026-12-31",1,0,"",[]],["東衛坑道藝廊陶藝及攝影作品展","其他","澎湖縣","東衛坑道","室內","09:00–17:00","2026-01-01","2026-12-31",0,0,"",[]],["大嶼常民生活文物常設展","展覽探索","澎湖縣","老人文康活動中心常民生活文物館","室內","08:00–11:30、14:00–17:00，週六、日休館","2026-01-01","2026-12-31",0,0,"",[]],["桃園市土地公文化館常設展-201兒童互動空間","展覽探索","桃園市","桃園市土地公文化館201兒童互動空間","室內","09:00-17:00，週一及國定假日休館","2026-01-02","2026-12-31",1,0,"",[]],["恐龍大復活 關渡探險樂園","戶外自然","臺北市","關渡碼頭貨櫃市集","戶外","每日10:00-18:00（17:00停止售票入場；除夕休館）","2026-01-17","2027-02-21",0,1,"線上/現場購票",[]],["宜蘭傳藝園區駐園大戲《齊天大聖嬉遊記》","表演劇場","宜蘭縣","宜蘭傳藝園區（魯班街→廟埕廣場→文昌街→臨水劇場）","室內外","每日10:30、14:00，每場約45分鐘","2026-01-21","2027-04-13",0,0,"",[]],["大英博物館鉅獻《埃及之王：法老》","展覽探索","臺南市","奇美博物館","室內","","2026-01-29","2027-03-01",0,1,"官網與指定通路售票，建議利用「快速入場預約」",[]],["朱銘美術館兒童藝術中心《我喜歡在這裡》","展覽探索","新北市","朱銘美術館兒童藝術中心","室內外","開館10:00–17:00，週一休館（依官網公告）","2026-02-10","2027-01-17",0,0,"免另外報名",[]],["阮ê海海人生－臺韓海洋文化交流特展","展覽探索","新北市","新北市立十三行博物館第一特展廳","室內","開放時間與休館日依館方公告","2026-04-23","2027-03-01",0,0,"直接入館",[]],["工藝未來式-在山海間的冒險－工藝尋覓密&工藝玩玩聚","展覽探索","南投縣","國立臺灣工藝研究發展中心生活工藝館4–5樓","室內","週一休館，09:00–17:00","2026-06-02","2027-12-31",1,0,"",[]],["《極地探險》Exploring the Poles 特展","展覽探索","基隆市","國立海洋科技博物館主題館3F第二特展廳","室內","時間依主辦公告","2026-06-05","2027-05-02",0,0,"",[]],["《SEA YOU》海洋的見證與再造特展","展覽探索","基隆市","國立海洋科技博物館8K海洋劇場1F大廳","室內","09:00–17:00","2026-07-01","2027-06-30",0,0,"",[]],["國家科技寶藏－科學家的秘密基地2.0特展","展覽探索","基隆市","國立海洋科技博物館主題館1F第一特展廳","室內","時間依主辦公告","2026-07-03","2029-12-31",0,0,"",[]],["以海為度 Nautical World 常設展","展覽探索","基隆市","陽明海洋文化藝術館","室內","週二至週日09:00–17:00，售票至16:00；週一、除夕與大年初一休館","2026-07-07","2029-12-31",0,0,"",[]],["台北偶戲館年度特展「派對代號：扮仙 一場為神明準備的儀式劇場」","展覽探索","臺北市","台北偶戲館2樓特展展場","室內","10:00-17:00（場次頁載明）","2026-07-24","2027-06-27",0,0,"",[]],["樂樂的超時空跳跳門","其他","花蓮縣","花蓮文化創意產業園區第 19 棟","室內","週二至週日 10:00–17:00","2026-08-01","2027-02-28",1,0,"",[]],["遠雄海洋公園美人魚嘉年華","節慶燈會","花蓮縣","遠雄海洋公園","戶外","園區一般 09:30–17:00、15:00 停止售票入園（部落格來源，待官網確認）","2026-09-05","2026-12-31",0,0,"",[]],["澎湖國寶彩繪大師黃友謙「絢麗雅致」逝世週年展","其他","澎湖縣","澎湖開拓館","室內","09:00–17:00","2026-09-19","2027-09-20",0,0,"",[]],["「文字跑進作品裡了!」藝術教育展","展覽探索","臺中市","國立臺灣美術館臺灣兒童藝術基地（B1教育展示空間）","室內","","2026-09-29","2027-08-29",0,0,"",[]],["I Spy Love，發現愛","展覽探索","臺北市","臺北市立美術館兒童藝術教育中心","室內","週二至週日09:30–17:30、週六延長至20:30","2026-10-03","2027-02-21",0,0,"",[[47,null,null]]],["動念如一：營氣動、致虛無—吳炫三、吳奇娜父女雙個展","展覽探索","宜蘭縣","宜蘭美術館101、201、202展覽室","室內","週二至週日09:00–17:00（週一休，國定假日開放）","2026-10-03","2027-01-10",0,0,"",[]],["Xpark Zoom-in!生物微百科探索系列（企鵝奇緣）","展覽探索","桃園市","Xpark","室內","時間依主辦公告","2026-10-08","2026-12-31",0,1,"官網購票",[]],["穿越喜瑪拉雅：從恆河到雪域的藝術行旅","其他","嘉義縣","國立故宮博物院南部院區S101","室內","","2026-10-08","2027-04-06",0,0,"",[]],["萬相天后：臺灣媽祖信仰文化特展","展覽探索","臺南市","國立臺灣歷史博物館展示教育大樓4樓第1特展室","室內","","2026-10-13","2027-05-16",0,0,"",[]],["流動的港口，世界的基隆《瓶中船 Ship in a Bottle》","展覽探索","基隆市","基隆美術館1樓、M樓","室內","週二至週日 10:00–18:00","2026-10-16","2027-01-24",1,0,"",[]],["2026 泛太平洋國際駐村交流展－Moana：從海而來，向島而歸","戶外自然","臺東縣","國立臺灣史前文化博物館第三特展室","室內","週二至週日 09:00–17:00","2026-10-16","2027-02-28",0,0,"",[]],["墨行其間－當代國際版印性藝術展","其他","澎湖縣","洪根深美術館","室內","09:00–17:00","2026-10-17","2026-12-31",0,0,"",[]],["手捧圓月半導體：lololol、eteam雙個展","展覽探索","嘉義市","嘉義市立美術館側棟二樓特展廳","室內","","2026-10-24","2026-12-20",0,0,"",[]],["傳奇葉王200紀念展－國寶交趾陶大師","其他","嘉義市","嘉義市立博物館1樓特展廳","室內","","2026-10-24","2027-04-25",0,0,"",[]],["屏東光旅「HELLO萬！」","其他","屏東縣","萬丹森林公園","戶外","","2026-10-25","2027-01-03",0,0,"",[]],["2026苗栗陶藝術節：2026苗栗國際陶瓷競賽展","展覽探索","苗栗縣","苗栗陶瓷博物館","室內","","2026-10-31","2027-01-03",1,0,"",[]],["2026 花蓮國際石雕藝術季主題特展","展覽探索","花蓮縣","石雕博物館（花蓮市文復路 8 號）、花蓮美術館（花蓮市文復路 4 號）","室內","週二至週日 09:00–17:00","2026-10-31","2027-01-24",0,0,"",[]],["2026屏東聖誕節（屏東公園燈區）","節慶燈會","屏東縣","屏東公園","戶外","","2026-11-06","2027-01-03",1,0,"",[]],["想．玩：好奇球之旅","展覽探索","臺北市","國立臺灣科學教育館7樓東側特展區","室內","平日09:00-17:00、假日及寒暑假09:00-18:00（每週一與除夕休館，寒暑假除外）","2026-11-07","2027-11-14",0,1,"現場或線上購票，不提供團體預約",[]],["「食物，還有下一站」—「惜食零廢棄」行動教育展","展覽探索","宜蘭縣","蘭陽博物館1樓常新展區","室內","每日09:00–17:00，週三休館","2026-11-09","2027-03-02",0,0,"",[]],["漁樂圖－知漁之樂特展","展覽探索","嘉義縣","國立故宮博物院南部院區2F S203","室內","","2026-11-11","2027-02-14",0,0,"",[]],["花東鐵路通車百年－鐵定有客特展","展覽探索","臺東縣","國立臺東生活美學館","室內","未載明","2026-11-11","2027-01-08",0,0,"",[]],["台茂購物中心糖果繽紛聖誕","節慶燈會","桃園市","台茂購物中心B2挑空中庭及戶外公園","室內外","聖誕魔法氣球屋12/20、12/25-12/27 14:00-17:00；音樂會12/19-12/20、12/25-12/27 19:00-21:00；煙火12/25 19:45","2026-11-12","2027-01-03",0,0,"",[]],["2026–2027大湖草莓季（六合高架牛奶草莓等）","戶外自然","苗栗縣","六合草莓農場","戶外","開園，產季至2027年4月","2026-11-12","2027-02-17",0,0,"",[]],["2026新北歡樂耶誕城｜卡娜赫拉的小動物","節慶燈會","新北市","新北市市民廣場等四大燈區","戶外","每日17:30–23:00亮燈；市集與遊樂設施11:00起","2026-11-13","2026-12-27",1,0,"免報名，直接前往",[[160,1,null],[130,14,null],[50,2,null],[null,null,null]]],["2026五股夏綠地耶誕嘉年華（寵物友善燈區）","節慶燈會","新北市","五股環保藝術公園","戶外","每晚17:30起亮燈；市集平日16:00–22:00、假日14:00–22:00","2026-11-13","2026-12-27",1,0,"免報名",[]],["勤美草悟聖誕村 PARKLANE CHRISTMAS 2026","節慶燈會","臺中市","勤美誠品綠園道、金典綠園道商場、PARK2草悟廣場、勤美術館等","室內外","","2026-11-13","2027-01-04",0,0,"",[]],["2026高雄聖誕生活節","節慶燈會","高雄市","中央公園","戶外","聖誕樹/主題燈飾每日17:30–24:00，飄雪秀17:30起每30分鐘一場；聖誕黃金週12/19–12/27","2026-11-13","2027-01-03",0,0,"",[[null,null,null],[2400,1,null],[352,11,null],[36,4,null]]],["遠百竹北7米夢幻聖誕樹","節慶燈會","新竹縣","遠東百貨竹北店","室內","依百貨營業時間","2026-11-13","2027-01-03",1,0,"",[]],["2026雲林Holy High聖誕月光環境","節慶燈會","雲林縣","斗六人文親水公園主展區","戶外","亮燈時間官方未列","2026-11-14","2027-01-03",1,0,"",[]],["2026鹽埕千燈季","節慶燈會","臺南市","市定古蹟鹽埕出張所旁公園與廣場","戶外","每日18:00–22:00亮燈","2026-11-15","2027-04-30",1,0,"",[]],["嘉義時光旅行案內所","手作課程","嘉義市","嘉義文學館：東門町1923","室內","","2026-11-17","2027-03-28",0,0,"",[]],["陳澄波教育展","其他","嘉義縣","嘉藝點水道頭文創聚落文創輔導中心（校長宿舍）","室內","","2026-11-18","2026-12-27",0,0,"",[]],["白沙鄉立圖書館「魚香討海樂・海洋尋寶大挑戰」","說故事閱讀","澎湖縣","白沙鄉立圖書館","室內","圖書館開館時間內","2026-11-18","2026-12-20",0,0,"未載明，完成 3 關並借 3 本海洋主題書可兌換宣導品",[]],["華泰名品城 Christmas Wonderland 聖誕村","節慶燈會","桃園市","GLORIA OUTLETS華泰名品城一至三期廣場","室內外","營業11:00-21:00（五六日至22:00）；飄雪燈音秀每日16:30-20:00整點/半點；馬戲遊行12/19、12/25 19:00-20:00","2026-11-19","2027-01-03",0,0,"",[]],["2026礁溪溫泉燈花季","節慶燈會","宜蘭縣","迎賓廣場、地景廣場、溫泉廣場、水景廣場、湯圍溪步道（主燈「泉起光瀾」5公尺於溫泉廣場）","戶外","每日18:00–23:00點燈","2026-11-19","2027-02-21",1,0,"",[]],["2026基隆美展","展覽探索","基隆市","基隆美術館301展覽室","室內","週二至週日 10:00–18:00","2026-11-20","2026-12-19",1,0,"",[]],["2026苗栗耶誕城－苗栗來尞CHILL耶誕","節慶燈會","苗栗縣","苗北藝文中心、竹南運動公園","戶外","每日17:00–23:00亮燈","2026-11-20","2027-02-21",0,0,"",[]],["觀物視野—從物產至風景的生成","其他","嘉義市","嘉義市立美術館本館棟1-3樓","室內","","2026-11-20","2027-03-07",0,0,"",[]],["虛實交映—日本當代女性藝術家的雙向感知","展覽探索","宜蘭縣","羅東文化工場2F天空藝廊","室內","週二至週日09:00–12:00、13:00–17:00（週一及每月最後一日休館，國定假日照常開放）","2026-11-21","2027-03-14",1,0,"",[[null,null,null]]],["LOOK! KEELUNG｜奇幻基隆・精彩不打「羊」！","節慶燈會","基隆市","海洋廣場、富狗橋至銀蛇橋沿線田寮河兩岸","戶外","每日 17:30–23:00","2026-11-24","2027-02-28",0,0,"",[]],["2026台南聖誕燈節（新營燈區）","節慶燈會","臺南市","新營文化中心暨綠川廊帶","戶外","每日17:30–22:30點燈","2026-11-27","2027-01-03",0,0,"",[]],["尚順購物中心「甜圈耶誕慶典」","節慶燈會","苗栗縣","尚順育樂世界／尚順購物中心","室內","","2026-11-27","2026-12-27",0,0,"",[]],["海羊尋友任務","節慶燈會","基隆市","LOOK! KEELUNG 路線（尋找角色）；兌換點：基隆微風東岸1F","室內外","週六、週日 14:00–20:00","2026-11-28","2027-01-24",0,0,"沿線找到任 3 個藝術角色並完成 1 則公開社群貼文，至微風東岸1F 兌換 1 次限定 IP 徽章扭蛋機會（共 12 款）",[]],["酷奇拉星光故事營（SKM Park高雄草衙）","說故事閱讀","高雄市","SKM Park Outlets高雄草衙／鈴鹿賽道樂園","戶外","每週六18:00–18:30（剩12/19、12/26場次）","2026-11-28","2026-12-26",0,1,"線上報名",[]],["六福村 SNOOPY耶誕祭","節慶燈會","新竹縣","六福村主題遊樂園","戶外","每日14:00耶誕遊行（週二休演）","2026-11-28","2027-01-03",0,0,"",[]],["2026 花蓮鯉魚潭水岸光影節","節慶燈會","花蓮縣","鯉魚潭潭北遊客中心周邊","戶外","每日 17:00–22:00","2026-11-28","2027-01-31",0,0,"",[]],["2026 花蓮幸福聖誕城・13 鄉鎮點燈巡禮","節慶燈會","花蓮縣","花蓮縣 13 鄉鎮市指定教會／場域","戶外","每日亮燈 17:00–22:00，2026-12-17 瑞穗耶穌君王堂 18:00–18:35，其後陸續巡迴萬榮、鳳林、壽豐、吉安、新城、秀林等地","2026-11-29","2027-01-04",0,0,"",[]],["MITSUI OUTLET PARK林口「聖誕魔法・奇幻茶會」","節慶燈會","新北市","MITSUI OUTLET PARK林口 I館中央廣場","戶外","營業時間內（依商場公告）","2026-12-01","2027-01-03",1,0,"免報名",[]],["《燈塔的故事-白沙岬燈塔》施政廷原畫展","展覽探索","桃園市","桃園市立圖書館總館3F兒藝展示區","室內","時間依主辦公告","2026-12-01","2027-01-03",0,0,"",[]],["宜蘭傳藝園區12月主題演出《媽祖虎爺降魔錄》","表演劇場","宜蘭縣","宜蘭傳藝園區廟埕廣場","戶外","週一至週四13:00；週五至週日13:00、15:30","2026-12-01","2026-12-31",0,0,"",[]],["《永不停滯，否則終將消逝！捷克當代玻璃的新銳之聲》","其他","新竹市","新竹市玻璃工藝博物館","室內","週二至週日09:00–17:00","2026-12-01","2027-04-04",0,0,"",[]],["2026南投花卉嘉年華—循花似錦・花漾南投","節慶燈會","南投縣","草屯九九峰一帶為首波展區","戶外","各分區時間不一","2026-12-01","2027-02-28",0,0,"",[]],["中興分館「聖誕閱讀派對」、「冬日動物萬花筒」主題童書展","節慶燈會","南投縣","國立公共資訊圖書館中興分館1樓兒童室","室內","","2026-12-01","2026-12-31",0,0,"",[]],["2026糖都嘉年華・甜味漫遊季","節慶燈會","雲林縣","虎尾糖廠、街區、建國眷村","室內外","","2026-12-01","2027-03-30",1,0,"",[]],["歐樂沃築夢城堡「粉紅耶誕」","節慶燈會","嘉義縣","歐樂沃築夢城堡","室內外","","2026-12-01","2027-01-03",0,0,"",[]],["歲月縫隙裡的指尖繁花——金門素人手工藝聯展","其他","金門縣","金門尚義機場藝文展區","室內","開放時間未載明","2026-12-01","2027-12-30",0,0,"",[]],["刻祝福的人──大溪鑿花藝師的生命印記","展覽探索","桃園市","大溪木藝生態博物館藝師館","室內","週二至週日09:30-17:00，週一休館","2026-12-02","2027-05-30",1,0,"",[]],["2026蘭陽歡樂迎耶誕燈區","節慶燈會","宜蘭縣","宜蘭縣議會紅磚道暨縣議會門口／縣府紅磚廣場燈區","戶外","每日17:00–22:00；音樂光影秀17:00/18:00/19:00/20:00/21:00","2026-12-02","2027-02-21",0,0,"",[]],["《流働的埊—臺灣濕地》特展","展覽探索","臺中市","國立自然科學博物館第四特展室與陽光走道","室內","","2026-12-02","2027-11-28",0,0,"",[]],["「聽故事，迎聖誕」苗栗縣立圖書館志工說故事","節慶燈會","苗栗縣","苗栗縣立圖書館1樓兒童閱覽區","室內","週三15:00–16:00、週六日10:00–11:00","2026-12-02","2026-12-30",1,0,"免費、自由入場、免報名",[]],["且行且走—柳嘉淵書藝展","展覽探索","彰化縣","國立彰化生活美學館第三展覽室","室內","週二至週日09:00–17:00","2026-12-02","2026-12-27",0,0,"",[]],["萬象－鄒瑞騰木雕展","其他","臺東縣","國立臺東生活美學館生活工坊","室內","一般開放 08:30–12:00、13:30–17:00","2026-12-02","2026-12-27",0,0,"",[]],["2026臺北耶誕愛無限","節慶燈會","臺北市","大安森林公園、捷運大安森林公園站陽光大廳","室內外","每日17:00-22:00亮燈","2026-12-03","2027-01-01",0,0,"",[]],["黑腳企鵝保母講古Keeper's Talk＆企鵝走路趣","戶外自然","臺北市","臺北市立動物園溫帶動物區企鵝館","室內外","12/3、12/17、12/29，每日09:30-09:45、09:45-10:00兩場，每場80人","2026-12-03","2026-12-29",0,1,"不開放事先預約；入園後至企鵝館入口排隊領入場貼紙",[]],["2026映像節《追光 LIGHT CHASING》","展覽探索","宜蘭縣","中興文化創意園區","室內外","聖誕樹區2026-12-03至2027-01-03每日17:00–22:00；有料倉庫2026-12-10至2027-01-17 10:00–18:00（週三休）；南榕廣場2026-12-10至2027-03-08全天、亮燈17:00–22:00","2026-12-03","2027-03-08",0,0,"",[]],["2026第30屆桃城美展","展覽探索","嘉義市","嘉義文化創意產業園區O棟1樓展覽室","室內","","2026-12-03","2026-12-27",1,0,"",[]],["2026 蘋平安安、幸福滿城聖誕燈飾","節慶燈會","臺東縣","臺東縣政府廣場及周邊","戶外","每日 17:30–22:00","2026-12-03","2026-12-31",1,0,"",[]],["微光集・鐵道市","市集園遊","臺東縣","鐵花路 371 號一帶／舊站特區","戶外","每日 17:00–22:00","2026-12-03","2026-12-31",0,0,"",[]],["府中15十五週年館慶「1哥5弟現形記」尋寶","展覽探索","新北市","府中15新北市動畫故事館","室內","開館期間（休館日依官網公告）","2026-12-04","2026-12-31",1,0,"免報名，至5F服務台借鑰匙",[[23,2,null]]],["2026冬戀蘭陽溫泉季","節慶燈會","宜蘭縣","礁溪五峰旗重劃區","戶外","12/19、12/20 蘭陽食旅特展與溫泉美食市集18:00–21:00、多元文化音樂會19:00–21:00；相關燈飾「蘭陽四季．四季映湯」2026-12-02至2027-02-21每日17:00–23:00（礁溪湯圍溝溫泉公園）","2026-12-04","2026-12-20",0,0,"",[]],["FUN心聽故事（小港分館十二月）","說故事閱讀","高雄市","高雄市立圖書館小港分館1樓親子區","室內","10:00–11:00（場次含12/18、12/19、12/20、12/26、12/27）","2026-12-04","2026-12-27",1,0,"",[]],["2026-2027屏東四重溪溫泉季","節慶燈會","屏東縣","四重溪溫泉公園及溫泉區","戶外","","2026-12-04","2027-03-01",0,0,"",[]],["臺東，組隊中 TTDC CALLING","展覽探索","臺東縣","臺東設計中心","室內","一般週二至週日 12:00–20:00，週五、六至 21:00","2026-12-04","2027-10-29",1,0,"",[]],["第三漁港國際廣場節慶燈飾","節慶燈會","澎湖縣","第三漁港國際廣場","戶外","每日亮燈時間未載明","2026-12-04","2026-12-17",0,0,"",[]],["2026公館聖誕季 ─ 誕願與你 奇遇水博","市集園遊","臺北市","自來水園區（臺北自來水園區）","室內外","週二至週四09:00-20:00、週五至週日09:00-21:00、週一休園；12/25市集14:00-19:00、音樂會16:00-19:00","2026-12-05","2026-12-31",0,0,"",[]],["2026富岡鐵道藝術生活節「即將抵達—富岡」","節慶燈會","桃園市","臺鐵富岡火車站前廣場及周邊街區","室內外","區間月台市集週末11:00-18:00；各節目依公告","2026-12-05","2026-12-20",0,1,"部分行程需購票/報名",[]],["2026桃園仙草嘉年華－佩佩的紫花園探險","節慶燈會","桃園市","楊梅休閒農業區花田","戶外","每日09:00-17:00（商周整理；農業局頁未載每日時間）","2026-12-05","2026-12-20",0,0,"",[]],["[總館說故事]2026年12月份說故事時間","說故事閱讀","桃園市","桃園市立圖書館總館3樓小故事劇場","室內","每週六、日10:00-10:50/11:00-11:50/14:00-14:50/15:00-15:50","2026-12-05","2026-12-27",1,0,"免費自由入場，無需報名",[]],["2026山谷燈光節（梨山場「雲端上的耶誕樹」）","節慶燈會","臺中市","梨山賓館前、梨山遊客中心、梨山觀景台等","戶外","每日17:00–21:00點燈，每30分鐘一場3分鐘聲光秀","2026-12-05","2027-01-03",0,0,"",[]],["海灣故事繪本館「故事種子接接力/週末故事派」（12月份）","說故事閱讀","臺中市","清水眷村文化園區／海灣繪本館","室內","12/19、12/20、12/26、12/27 10:30、14:00","2026-12-05","2026-12-27",0,0,"",[]],["2026東興圳光藝節「夜巡・探水光」","其他","新竹縣","東興圳公園","戶外","每日17:30–21:30點燈","2026-12-05","2026-12-27",1,0,"",[]],["2026新竹FUN聖誕","節慶燈會","新竹市","新竹火車站、護城河、東門城、新竹州廳","戶外","燈飾每日17:00–22:00、光雕18:00起整點至21:50","2026-12-05","2026-12-31",1,0,"",[]],["新竹FUN聖誕假日聖誕市集","節慶燈會","新竹市","美食、手作選物與街頭藝文演出的聖誕市集。","戶外","12/19、20、25、26、27 15:00–20:00","2026-12-05","2026-12-27",1,0,"",[]],["2026新竹市城市願景展「風城編碼・新竹」","展覽探索","新竹市","新竹市文創館","室內","每日10:00–18:00","2026-12-05","2026-12-20",1,0,"",[]],["2026舊城創生生活季","手作課程","新竹市","東門市場三樓","室內","週六13:00–18:00，12/19最後一場","2026-12-05","2026-12-19",0,0,"",[]],["聖誕老人戰鬥陀螺挑戰賽","節慶燈會","苗栗縣","尚順育樂天地1F旋轉木馬前","室內","12月每週六14:00","2026-12-05","2026-12-26",0,0,"",[]],["2026苗栗獅潭仙草花節「花漾獅潭・山城漫旅」","市集園遊","苗栗縣","獅潭大東勢仙草花海","戶外","週末09:00–16:00，12/19–20最後週末","2026-12-05","2026-12-20",0,0,"",[]],["115年度頭份市客語說故事活動（12月場）","說故事閱讀","苗栗縣","頭份親子館","室內","週六10:00–11:30，12/19《紅圓圓和黑圓圓》＋冬至湯圓黏土畫","2026-12-05","2026-12-19",1,1,"免費，線上報名 https://www.beclass.com/rid=30527d36a85b4bd7b753",[]],["歡樂故事列車（115年12月）","說故事閱讀","南投縣","南投縣政府文化局圖書館2樓親子共讀區","室內","週六10:00–11:00（12/19台語講古會、12/26月亮阿姨）","2026-12-05","2026-12-26",0,0,"",[]],["2026竹藝產品開發競賽得獎作品展","其他","南投縣","文化局竹藝博物館","室內","09:00–17:00，週一休館","2026-12-05","2027-04-07",0,0,"",[]],["2026屏東落山風藝術季《平行呼吸》","節慶燈會","屏東縣","海口沙灘、海口港、看海美術館與海口村落","室內外","","2026-12-05","2027-03-01",0,0,"",[]],["花創角色集郵巴 POP-UP 可愛能量展","展覽探索","花蓮縣","花蓮文創園區第 7 棟","室內","週二至週日 10:00–18:00","2026-12-05","2027-05-30",1,0,"",[]],["「豪爽揮灑・筆竟情真」金門縣書法學會年度會員創作暨兩岸三地交流展","手作課程","金門縣","金門縣文化局三個展場","室內","開放時間未載明","2026-12-05","2027-01-06",0,0,"",[]],["愛在基隆・聖誕奇遇聖誕樹","節慶燈會","基隆市","基隆海洋廣場","戶外","每日 17:30–23:00","2026-12-06","2027-01-10",0,0,"",[]],["IKEA桃園店聖誕夢想村手作","手作課程","桃園市","IKEA桃園店4F斯莫蘭魔法森林前廣場","室內","12/6、12/13、12/20、12/27，14:00-15:00/15:30-16:30","2026-12-06","2026-12-27",0,1,"活動當日12:30起索取號碼牌，每場15名",[[null,null,null]]],["新市區圖書館12月媽媽說故事","說故事閱讀","臺南市","新市圖書館","室內","10:30–11:00（剩12/20、12/27場次）","2026-12-06","2026-12-27",1,0,"",[]],["千載絃管．喧天亂彈－彰化南北管與九甲戲曲文物常設展","表演劇場","彰化縣","南北管音樂戲曲館","室內","09:00–17:00；學習單小禮至","2026-12-08","2027-01-07",0,0,"",[]],["天團降臨：藝術中的仙佛組合","其他","嘉義縣","國立故宮博物院南部院區3F S302","室內","","2026-12-08","2027-03-07",0,0,"",[]],["匠心之夢得獎作品展等4檔展覽","展覽探索","新竹縣","新竹縣政府文化局美術館","室內","","2026-12-09","2027-01-03",0,0,"",[]],["新竹大遠百〔聖誕禮讚〕耶誕尋寶記／聖誕歡樂頌","節慶燈會","新竹市","新竹大遠百","室內","（歡樂頌至12-26）","2026-12-09","2026-12-30",0,0,"",[]],["241藝術空間雙聯展「形．偈－未境之域」「世紀閃耀」","手作課程","新竹市","新竹市241藝術空間","室內","週二至週日10:00–18:00","2026-12-10","2026-12-27",0,0,"",[]],["台塑楊梅有機生態農場松果聖誕樹DIY","手作課程","桃園市","台塑楊梅有機生態農場","室內外","上午10:00、下午14:00，約1.5小時","2026-12-11","2026-12-21",0,1,"預約報名（Google表單/官方Line）",[]],["頭份上公園耶誕樹點燈","節慶燈會","苗栗縣","頭份上公園","戶外","起至元旦假期，結束日—","2026-12-11","2027-02-17",1,0,"",[]],["閱讀好食光｜12月親子繪本故事時間","說故事閱讀","桃園市","桃園文學館・閱食小屋","室內","週六10:30-11:30（12/19《阿英的冬至》、12/26《一個不能沒有禮物的日子》）","2026-12-12","2026-12-26",0,1,"請提前報名（Accupass），每組至多3人",[]],["宜蘭市民之森廣場「冬日雪境」耶誕燈飾","節慶燈會","宜蘭縣","市民之森廣場（宜蘭市公所周邊）","戶外","每日17:00–23:00","2026-12-12","2027-03-01",0,0,"",[]],["村裡有你｜冬日驚喜開箱計畫（審計新村）","市集園遊","臺中市","審計新村／審計368新創聚落","室內外","","2026-12-12","2027-01-10",0,0,"",[[null,null,null]]],["動物王國大探險－比薩大學自然史博物館（高雄站）","展覽探索","高雄市","國立科學工藝博物館","室內","每日09:00–17:00（寒假1/21–2/10週六日09:00–18:00，閉館前1小時停止售票/入場）","2026-12-12","2027-03-07",0,1,"線上售票",[]],["新竹市鐵道藝術村年度雙展《漫射樹叢》《10 000》","展覽探索","新竹市","新竹市鐵道藝術村","室內","（《10 000》至12-20）","2026-12-12","2026-12-31",0,0,"",[]],["2027彰化月影燈季：Miffy的雲朵旅行","節慶燈會","彰化縣","八卦山大佛風景區","戶外","每晚17:30–22:00，Miffy燈光秀18:00–21:30每半小時","2026-12-12","2027-02-28",1,0,"",[]],["2026南投縣玉山美術獎得獎作品展","展覽探索","南投縣","南投縣政府文化局展覽室","室內","09:00–17:00，週一休館","2026-12-12","2027-01-13",0,0,"",[]],["文化科技OpenLab——文化釀造・科技新貌","節慶燈會","嘉義市","嘉義文化創意產業園區S棟1樓","室內","","2026-12-12","2027-01-03",0,0,"",[]],["好食城故事屋：小小雪人過聖誕","說故事閱讀","基隆市","基隆港好食城故事屋","室內","2026-12-13 與 2026-12-26，各日 14:00–15:00、16:00–17:00","2026-12-13","2026-12-26",1,1,"建議線上預先報名；若有名額，活動前 30 分鐘可現場報名",[[null,null,null]]],["2026愛在彰化 miffy主題聖誕樹","節慶燈會","彰化縣","彰化縣立美術館前廣場","戶外","每晚17:30–22:00","2026-12-13","2027-01-10",0,0,"",[]],["虎尾鎮立圖書館-親子共讀繪本故事（12月）","說故事閱讀","雲林縣","虎尾鎮立圖書館","室內","每月二、四星期日09:00–11:00","2026-12-13","2026-12-27",1,0,"",[]],["土庫鎮立圖書館-親子共讀故事時光（12月）","說故事閱讀","雲林縣","土庫鎮立圖書館","室內","09:00–11:00（12/27場）","2026-12-13","2026-12-27",0,0,"",[]],["2026台中耶誕夢幻童話","節慶燈會","臺中市","台中舊火車站前廣場、柳川及綠川水岸廊道","戶外","","2026-12-14","2027-01-03",0,0,"",[]],["幸福聖誕城 OPEN TABLE 愛的辦桌靜態展暨愛之光廊、聖誕胖卡市集","節慶燈會","花蓮縣","花蓮縣政府前石雕公園","戶外","2026-12-23 至 2026-12-27 每日 15:00–21:00","2026-12-14","2027-01-01",0,0,"",[]],["浮世逍遙遊：時空行者蔡志忠的藝與道特展","展覽探索","彰化縣","彰化縣立美術館1、3樓","室內","週二至週日09:00–17:00","2026-12-15","2027-02-28",0,0,"",[]],["色彩漫行－林姿平西畫個展","展覽探索","彰化縣","員林演藝廳展覽室","室內","週二至週日09:00–17:00","2026-12-15","2027-01-03",0,0,"",[]],["《形與境之間》Beyond the Realm of Forms","展覽探索","嘉義市","嘉義文化創意產業園區S棟2樓202展覽空間","室內","","2026-12-15","2027-01-14",0,0,"",[]],["Mikolu蜜可魯快閃","展覽探索","新竹市","遠東巨城購物中心5F","室內","","2026-12-16","2027-01-18",1,0,"",[]],["2026彰化閱讀節—半線拾光．縣圖新開章","節慶燈會","彰化縣","彰化縣立圖書館","室內外","","2026-12-16","2027-01-31",0,0,"",[]],["新北市親子館入館與親子課程（全市60多間）","親子館課程","新北市","新北市各區親子館","室內","各館場次依報名系統（多為09:00–17:00分場）","2026-12-17","2027-01-31",1,1,"需線上預約（每月15日開放次月）",[]],["TOMICA & PLARAIL 交通慶典","展覽探索","臺北市","中正紀念堂(一展廳)","室內","每日10:00-18:00（17:00停止售票及入場）","2026-12-17","2027-03-01",0,1,"Klook購票",[[1200,null,null],[140,140,null]]],["米特動物樂園《Do Re Mi 喜咧兜？》臺中場","表演劇場","臺中市","臺中國家歌劇院中劇院","室內","12/17 19:30、12/18 15:00","2026-12-17","2026-12-18",0,1,"即日起至各場次額滿為止",[]],["115年12月繪本幸福•親子一起GO","親子館課程","高雄市","高雄市社會局婦女及青少年活動中心（萬象屋／兒童科學遊戲室）","室內","12/17 10:30–11:00（萬象屋）、12/19 10:30–11:30（兒童科學遊戲室）","2026-12-17","2026-12-19",1,1,"電話預約（07-7466900#245或262）或至服務台現場報名",[]],["青草湖光湖作用","節慶燈會","新竹市","青草湖","戶外","光環境18:00–22:00、光湖市集每月第二至四週週末16:00–21:30","2026-12-17","2027-02-28",0,0,"",[]],["《靈魂的回聲：慈悲的符號》","其他","新竹市","新竹市美術館","室內","開始日—","2026-12-17","2027-01-24",1,0,"",[]],["夜森林・微光聖誕村（薰衣草森林九九峰園區）","節慶燈會","南投縣","薰衣草森林南投九九峰園區","戶外","飄雪平日18:00、19:00，假日17:30、18:30、19:30","2026-12-17","2027-01-04",0,0,"",[]],["三昧堂精工布袋戲展","表演劇場","嘉義縣","嘉義縣表演藝術中心","室內","","2026-12-17","2026-12-31",0,0,"",[]],["Merry Christmas耶誕驚喜——9公尺寶可夢耶誕樹","節慶燈會","嘉義市","新光三越嘉義垂楊店1樓戶外廣場","戶外","","2026-12-17","2027-01-03",1,0,"",[]],["2026家將藝術節：裝將ē囡仔","其他","嘉義市","嘉義市立博物館","室內","","2026-12-17","2027-03-07",0,0,"",[]],["南寮社區「雞母狗捏捏樂」冬季農村小旅行","手作課程","澎湖縣","南寮社區；完整集合地址：未載明","戶外","","2026-12-17","2026-12-17",0,0,"",[]],["2026 Like 澎湖・幸福慢旅九大場館免費參觀","展覽探索","澎湖縣","澎湖生活博物館、海洋資源館、洪根深美術館、澎湖開拓館、第一賓館、化石館、小門地質探索館、龍門軍事遺址、西嶼彈藥本庫等；完整街道地址：各館未一併載明","室內","依各館開放時間","2026-12-17","2027-01-31",1,0,"",[]],["親子科學DIY（北投親子館）","親子館課程","臺北市","北投親子館2樓多功能教室","室內","16:00-16:40","2026-12-18","2026-12-18",0,1,"線上報名11/25-12/16",[]],["2026德國聖誕市集桃園場","市集園遊","桃園市","桃園藝文廣場","戶外","12/18、12/19 11:00-20:00；12/20 11:00-19:00","2026-12-18","2026-12-20",1,0,"",[[null,null,null]]],["fun風趣~冬日好時光・玉井芒好玩","市集園遊","臺南市","玉井區運動公園","戶外","草地親子同樂會14:00–17:00；12/19芒果集章14:00–17:00、美食市集15:00–19:30","2026-12-18","2026-12-20",1,0,"",[]],["衛武營芭蕾舞劇《遇見胡桃鉗》","表演劇場","高雄市","衛武營國家藝術文化中心戲劇院","室內","12/18 19:30–21:30、12/19 14:30–16:30、12/20 14:30–16:30","2026-12-18","2026-12-20",0,1,"OPENTIX售票",[]],["MUNDO PIXAR皮克斯世界巡迴展（高雄站）","展覽探索","高雄市","高雄展覽館（輕軌高雄展覽館站C8）","室內","週一、三、四10:00–21:50，週五至週日及假日10:00–22:50，週二休館","2026-12-18","2027-04-18",0,1,"需預約參觀日期與入場時段，Klook售票",[[26000,74,null],[7800,65,null]]],["東興圳光藝節「光童樂」親子週末＋風味食集","市集園遊","新竹縣","東興圳公園","戶外","市集12/18 16:00–20:00、12/19–20 14:00–20:00，12/19 16:00波力救援小英雄","2026-12-18","2026-12-20",1,0,"",[]],["新竹縣立總圖書館正式開館＋開館之夜＋閱讀嘉年華","節慶燈會","新竹縣","新竹縣立總圖書館","室內外","12/18 14:00開放、晚間開館之夜，12/19–20閱讀嘉年華","2026-12-18","2026-12-20",0,0,"",[]],["馨生公益市集","市集園遊","新竹市","遠東巨城購物中心6F特賣場","室內","","2026-12-18","2026-12-20",1,0,"",[]],["2026溪圳糖香風車節","市集園遊","雲林縣","馬光有機集團栽培區","戶外","12/19主活動10:00–16:00","2026-12-18","2026-12-20",1,0,"",[]],["二崙故事屋《草木之間－民俗植物誌：節慶與飲食篇》","節慶燈會","雲林縣","二崙故事屋","室內","週末14:00–14:30「來說故事」","2026-12-18","2027-01-20",0,0,"",[]],["阿猴城媽祖燈區（慈鳳宮周邊）","節慶燈會","屏東縣","慈鳳宮周邊永福路一帶","戶外","","2026-12-18","2027-03-01",0,0,"",[]],["2026 叮叮噹～歡樂迎聖誕耶誕市集","節慶燈會","澎湖縣","澎湖福朋喜來登酒店 1 樓戶外木棧道","戶外","每日 18:00–21:00","2026-12-18","2026-12-19",0,0,"",[]],["新北童樂趣｜九天民俗技藝團《搶救壽桃大作戰》","表演劇場","新北市","新北市政府三重安芯中心前廣場","戶外","16:00–18:00","2026-12-19","2026-12-19",1,0,"免索票，自由入場",[[1000,20,null],[110,7,null],[59,4,null]]],["2026光映淡水×異國文化市集（紅毛城）","市集園遊","新北市","淡水紅毛城","戶外","10:30–17:30","2026-12-19","2026-12-20",0,0,"免報名",[]],["信誼Bookstart「豆豆水果派對」閱讀起步走","說故事閱讀","新北市","新北市立圖書館總館3樓快樂天地","室內","10:30–11:00、11:30–12:00共兩場","2026-12-19","2026-12-19",1,1,"需網路報名，額滿為止",[]],["小樹市集 in 新北板橋（2026秋冬親子限定場）","市集園遊","新北市","板橋第一運動場前廣場","戶外","11:30–17:30","2026-12-19","2026-12-20",1,0,"逛市集免報名（擺攤需事先報名）",[[null,null,null]]],["IKEA新莊店快樂動手做｜聖誕樹黏土音樂盒DIY","手作課程","新北市","IKEA新莊店","室內","場次時間依報名頁公告","2026-12-19","2026-12-19",0,1,"需報名（至12/18，額滿為止）",[]],["義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒勇》","表演劇場","新北市","樹林藝文中心演藝廳","室內","10:30、14:30共兩場","2026-12-19","2026-12-19",0,1,"OPENTIX購票，自由入座",[]],["新北好茶冬茶市集（坪林茶業博物館旁）","市集園遊","新北市","坪林茶業博物館旁廣場","戶外","市集時間依官網公告；9:00起坪林國中站領好茶券","2026-12-19","2026-12-20",1,1,"免報名（手作體驗另行報名）",[]],["12月兒童說故事（天母分館林老師說故事）","說故事閱讀","臺北市","臺北市立圖書館天母分館","室內","時間依主辦公告","2026-12-19","2026-12-19",1,0,"",[[null,null,null]]],["Merry Taipeimas 兒童新樂園×貓空纜車耶誕限定套票（社群分享）","節慶燈會","臺北市","臺北市立兒童新樂園（另於貓空纜車動物園站販售套票）","室內外","時間依主辦公告","2026-12-19","2026-12-27",0,0,"",[[null,null,null]]],["【林老師說故事】溫馨聖誕故事與趣味互動遊戲（內湖分館）","說故事閱讀","臺北市","臺北市立圖書館內湖分館視聽室","室內","14:30-16:00","2026-12-19","2026-12-19",0,0,"",[[null,null,null]]],["大同分館「小小館員過聖誕」林老師說故事活動","說故事閱讀","臺北市","臺北市立圖書館大同分館B1樂齡學習中心","室內","14:30-16:00","2026-12-19","2026-12-19",0,1,"親子或祖孫2人一組共20組，抽籤；報名11/25-12/14",[]],["誠品親子音樂劇《阿卡的兒歌大冒險》三部曲—時光旅行篇","表演劇場","臺北市","誠品表演廳","室內","12/19 14:30、18:30；12/20 10:30、14:30；約90分鐘含中場","2026-12-19","2026-12-20",0,1,"OPENTIX購票",[]],["2026大海裡的小巨人～有孔蟲繪本特展教育推廣活動","展覽探索","基隆市","國立海洋科技博物館典藏館1樓","室內","上午場 10:30–12:00；下午場 14:00–15:30","2026-12-19","2026-12-19",1,1,"線上報名，額滿為止；每場上限 30 人",[]],["不務正業市集・聖誕星光夜（叁肆行）","市集園遊","基隆市","基隆港東3東4旅客服務中心・叁肆行2F、3F","室內外","2026-12-19 12:00–18:00；2026-12-20 12:00–17:00","2026-12-19","2026-12-20",0,0,"",[]],["安樂親子館「好好玩沙」親子互動體驗","親子館課程","基隆市","基隆安樂親子館","室內","時間依主辦公告","2026-12-19","2026-12-19",0,1,"親子館 12 月活動可電話、現場或掃描 BeClass QR Code 報名；每週至多報名 2 場",[[null,null,null]]],["時報出版基隆本鋪《環遊世界大冒險》繪本導讀","說故事閱讀","基隆市","時報出版基隆本鋪（基隆市公共圖書館總館內）","室內","活動約40分鐘，開始時間依主辦公告","2026-12-19","2026-12-19",1,0,"",[]],["暖暖親子館：親子手作～綠意小森林親子植栽DIY","親子館課程","基隆市","基隆暖暖親子館","室內","10:30開始","2026-12-19","2026-12-19",0,1,"BeClass 線上報名；查閱時已額滿／候補",[]],["潮聲回港－2026基隆年終演唱會","表演劇場","基隆市","基隆國門廣場","戶外","18:00開始","2026-12-19","2026-12-19",0,0,"",[]],["Open!轉來做客－桃園市客家文化館重新開館系列","展覽探索","桃園市","桃園市客家文化館","室內外","開館音樂會12/19-12/20；週六主題市集12/26、1/2、1/9、1/16、1/23、1/30（市民卡頁）","2026-12-19","2027-01-31",0,0,"",[]],["中原文創聖誕節活動《逃跑薑餅人》","手作課程","桃園市","中原文創園區14倉","室內","12/19、12/20、12/25-12/27每日10:00-17:00；闖關/DIY 11:00-17:00，電影10:00/15:30","2026-12-19","2026-12-27",1,0,"直接至現場，無須事先報名",[[null,null,null]]],["吉祥刻印－肖形印與單字印創作體驗（橫山書法藝術館）","手作課程","桃園市","橫山書法藝術館B棟1樓","室內","14:00-16:00（13:30-14:00報到）","2026-12-19","2026-12-19",0,1,"線上報名購票，上限20人",[]],["歡樂聖誕（大園親子館課程）","親子館課程","桃園市","桃園市大園親子館","室內","10:30-11:00（活動前15分鐘報到）","2026-12-19","2026-12-19",1,1,"需報名（可能額滿，請查報名頁）",[]],["草莓學校冬日雙醬研究所｜五天快閃限定","手作課程","桃園市","草莓學校","室內外","12/19、12/20、12/25、12/26、12/27，上午09:30/下午13:30","2026-12-19","2026-12-27",0,1,"需報名，每場限20套組",[]],["2026嬉遊．戲曲：假面的魅力","手作課程","宜蘭縣","宜蘭美術館台灣戲劇館暫駐場所（九芎通）","室內","10:00、14:30兩場（系統時段10:00–15:30）","2026-12-19","2026-12-19",1,1,"服務台現場登記，每場限20名額滿為止",[]],["湯姆熊2026年度親子兒童劇《湯姆西遊記2.0》蘭城新月店","表演劇場","宜蘭縣","蘭城新月店1樓老樹廣場","室內","15:00起","2026-12-19","2026-12-19",1,1,"VIP線上預約（2026-12-12 20:00起，210席，每卡限3席，12/19 14:30前持VIP卡報到）或當日13:00現場排隊領號（34席）",[]],["興創村市集｜聖誕小鎮","市集園遊","宜蘭縣","中興文化創意園區光合屋、戲棚下／戶外步道","室內外","12/19–12/20、12/25–12/27，10:00–18:00","2026-12-19","2026-12-27",1,0,"",[]],["2026臺中市立圖書館故事志工劇團全新製作演出","表演劇場","臺中市","綠美圖1F遮蔭廣場","戶外","12/19 11:00–11:40、15:00–15:40；12/20 15:00–15:40","2026-12-19","2026-12-20",0,0,"",[]],["綠美圖館慶系列活動｜親子藝術探索：我和你，以及我們周遭的一切","手作課程","臺中市","臺中市立美術館公共空間及展覽室","室內","09:30–11:00","2026-12-19","2026-12-19",0,1,"需事先報名（連結見原始來源）",[]],["12/19故事百寶箱~豆豆水果派對之聖誕節快樂","說故事閱讀","臺中市","臺中市立圖書館北區分館2樓兒童室","室內","10:30起（來源時間欄位不一致，出發前請確認）","2026-12-19","2026-12-19",0,1,"限臨櫃報名，借閱10本圖書後至櫃台填寫報名資料（名額15位小朋友）",[]],["12/19好大的紅蘋果 豆豆吃水果（梧棲親子館）","親子館課程","臺中市","梧棲親子館1樓故事屋","室內","10:00–11:00","2026-12-19","2026-12-19",0,0,"",[]],["2027龍崎光節：空山祭《山息共鳴》","節慶燈會","臺南市","虎形山公園（從龍崎國小校門入場）","戶外","每週四至週日18:00–22:00開放看展","2026-12-19","2027-02-14",0,0,"",[]],["2026臺南南島文化節《南島食光‧用味道走進文化》","市集園遊","臺南市","安億路公有停車場（近Tabe札哈木樂原）","戶外","12/19 15:00起；文化知識尋寶15:00–19:30、舞臺樂舞展演15:30–19:30","2026-12-19","2026-12-20",1,0,"",[]],["安南區親子悠遊館假日預約入館（上午場自由探索）","親子館課程","臺南市","臺南市安南區親子悠遊館","室內","09:00–10:20（09:10前完成報到）","2026-12-19","2026-12-19",0,1,"線上報名，開放至2026-12-18 23:59",[]],["2026奇美博物館聖誕週末","節慶燈會","臺南市","奇美博物館戶外園區與館內空間","室內外","14:00–22:00（戶外園區09:30–22:00、館內09:30–21:30）","2026-12-19","2026-12-20",0,1,"預售於奇美官網、7-11 ibon、Klook、KKday等通路；當日票於戶外售票口09:30–20:30",[[41,3,null]]],["莓好朋友－年末感謝手作派對（歸仁）","手作課程","臺南市","歸仁區看西里活動中心","室內","14:30–16:00","2026-12-19","2026-12-19",0,1,"官方頁面線上報名，報名到12/18（連結見貼文）",[[null,null,null]]],["壽山動物園「萌虎慶生派對」小虎慶生系列活動","戶外自然","高雄市","壽山動物園","室內外","12/19上午慶生派對；12/19、12/20、12/25、12/26、12/27著老虎裝扮免費入園；12/25下午繪本說故事與徽章DIY","2026-12-19","2026-12-27",0,0,"",[]],["故事達人說故事（梓官分館）","說故事閱讀","高雄市","高雄市立圖書館梓官分館3F多功能教室","室內","10:00開始，含手作不超過1小時","2026-12-19","2026-12-19",1,1,"線上報名，親子為單位限15組，先報先得（報名期間2026-12-15 17:00至12-17 12:00）",[]],["長短腳電影院—蘿拉的魔法鋼琴","表演劇場","高雄市","高雄市電影館3F放映廳","室內","14:00–14:33，映後活動40分鐘","2026-12-19","2026-12-19",0,1,"線上售票",[]],["岡山醒村「眾神聖誕」","節慶燈會","高雄市","岡山醒村","戶外","14:00–20:00","2026-12-19","2026-12-20",0,0,"",[[null,null,null]]],["山宛然劇團兒童布袋戲《鷂婆在哪裡？》","表演劇場","新竹縣","新竹縣政府文化局實驗劇場","室內","每日10:00、14:00","2026-12-19","2026-12-20",0,0,"",[]],["2026新竹縣國際移民日嘉年華「打開我的家鄉－World in Hsinchu」","節慶燈會","新竹縣","新竹縣政府前廣場","戶外","09:00–15:00","2026-12-19","2026-12-19",0,0,"",[]],["九歌兒童劇團《小寶歷險記》","表演劇場","新竹縣","新竹縣立總圖書館B2城市劇場","室內","12/19 16:00、12/20 10:30","2026-12-19","2026-12-20",0,0,"",[]],["聖誕童話－一場專屬於冬日的古典沙龍","節慶燈會","新竹縣","新竹縣立總圖書館兒童室不外借區","室內","16:30–17:30","2026-12-19","2026-12-19",0,0,"",[]],["爹地媽咪說故事（新豐鄉立圖書館）","說故事閱讀","新竹縣","新豐鄉立圖書館","室內","12/19、20、26、27 10:00–11:00","2026-12-19","2026-12-27",1,0,"免費、免報名",[]],["Minecraft Education《茶香竹縣》","展覽探索","新竹縣","新竹縣立總圖書館2F Gaming & AI Hub","室內","多場14:00、15:30、17:00","2026-12-19","2026-12-27",1,0,"",[]],["愛在新竹聖誕晚會","節慶燈會","新竹市","新竹FUN聖誕活動場域","戶外","時間—","2026-12-19","2026-12-19",0,0,"",[]],["親子劇場《小丑特攻隊》","表演劇場","新竹市","新竹市文創館","室內","14:00–15:00","2026-12-19","2026-12-19",0,0,"",[]],["苗栗耶誕城「文創親子市集」","節慶燈會","苗栗縣","苗北藝文中心、竹南運動公園","戶外","15:00–21:00","2026-12-19","2026-12-20",1,0,"",[]],["頭份歲末系列：蘆竹湳定向越野＋後花園製茶體驗小旅行","市集園遊","苗栗縣","蘆竹湳、頭份後花園","戶外","","2026-12-19","2026-12-20",0,0,"",[]],["2026彰化歲末演唱會","表演劇場","彰化縣","鹿港鎮立體育場","戶外","18:00–22:00","2026-12-19","2026-12-19",1,0,"",[]],["彰化縣立圖書館開館慶","節慶燈會","彰化縣","彰化縣立圖書館廣場與館內","室內外","14:00–17:00；親子帶動跳14:00–14:55、魔術秀16:00–16:30","2026-12-19","2026-12-19",0,0,"",[]],["卦山3號歲末感恩市集","節慶燈會","彰化縣","彰化縣立美術館前廣場","戶外","12:00–18:00","2026-12-19","2026-12-20",0,0,"",[]],["2026信義鄉《和平．盼望》聖誕系列活動：聖誕音樂市集","節慶燈會","南投縣","羅娜景觀園區（信義鄉羅娜村）","戶外","市集13:00–19:00、舞台15:00–20:00","2026-12-19","2026-12-19",1,0,"",[]],["奧萬大森林楓聖誕—森療聖誕樹手作","節慶燈會","南投縣","奧萬大國家森林遊樂區","","場次時間以現場公告；園區08:00–17:00","2026-12-19","2026-12-20",0,0,"",[]],["中興分館兒童繪本故事時間","說故事閱讀","南投縣","國立公共資訊圖書館中興分館1樓兒童室","室內","09:30–10:30（系列至12/26）","2026-12-19","2026-12-19",0,0,"",[]],["2026聖誕老饕潮市集","節慶燈會","雲林縣","斗六籽公園","戶外","15:00–20:00","2026-12-19","2026-12-20",0,0,"",[]],["雲林布袋戲館12月週末劇場","表演劇場","雲林縣","雲林布袋戲館劇院","室內","12/19–20《愛情的騙子》14:30–15:00，12/25《豬八戒的夢中情人》14:00–15:00，12/26–27《真武收妖錄》14:30–15:00","2026-12-19","2026-12-27",0,0,"",[]],["雲林故事館19周年館慶","其他","雲林縣","雲林故事館","室內","12/20兒童劇11:00–12:00、竹工藝14:00–15:00","2026-12-19","2026-12-20",0,0,"",[]],["村里蚤市（建國眷村）","市集園遊","雲林縣","虎尾建國眷村己棟蓄水池大草皮","戶外","13:00–17:00","2026-12-19","2026-12-19",0,0,"",[]],["雲林好GOOD(s)手作體驗（北港1911）","手作課程","雲林縣","北港1911好庫文化產業園區10號倉庫","室內","12/19手搖發電黏土燈飾10:00–12:00、水井姻緣花13:00–15:00，12/25三角零錢包10:00–12:00","2026-12-19","2026-12-25",0,0,"",[]],["《魔幻樂章－銅管村嘉年華》親子互動音樂會","表演劇場","嘉義縣","嘉義縣表演藝術中心演藝廳","室內","","2026-12-19","2026-12-19",0,0,"",[]],["學習好日集","節慶燈會","嘉義縣","嘉藝點水道頭文創聚落","戶外","","2026-12-19","2026-12-20",0,0,"",[]],["2026嘉義市國際管樂節管樂踩街嘉年華及大型晚會","表演劇場","嘉義市","中央噴水池圓環出發至嘉義市立體育場","戶外","","2026-12-19","2026-12-19",1,0,"",[]],["Merry Christmas嘉＋酒市集","節慶燈會","嘉義市","嘉義文化創意產業園區","","","2026-12-19","2026-12-20",0,0,"",[]],["2026大鵬灣暖冬派對","節慶燈會","屏東縣","大鵬灣青洲灣","戶外","","2026-12-19","2026-12-20",1,0,"",[]],["龍鑾潭「雁遇龍鑾・冬日之約」","戶外自然","屏東縣","龍鑾潭自然中心","室內外","","2026-12-19","2026-12-20",1,0,"",[]],["東港圖書館《紅屁股小偷事件》台語繪本＋粉筆墜仔DIY","說故事閱讀","屏東縣","東港圖書館","室內","","2026-12-19","2026-12-19",0,0,"",[]],["親子劇場《聖誕玩具奇遇記》","節慶燈會","屏東縣","TQ mart頂甲生鮮購物超市3樓","室內","","2026-12-19","2026-12-19",0,0,"",[]],["2026屏東無人機航空嘉年華","節慶燈會","屏東縣","屏東縣遙控無人機飛行場","戶外","","2026-12-19","2026-12-20",1,0,"",[]],["2026 森之音・美崙山森林季","說故事閱讀","花蓮縣","美崙山大草坪／美崙山公園","戶外","12-19 11:00–19:00、12-20 11:00–18:00","2026-12-19","2026-12-20",1,0,"",[]],["2026 洄瀾藝術節「夢回心聲・唱響洄瀾」","表演劇場","花蓮縣","花蓮縣立中正體育館","室內","14:00–15:30","2026-12-19","2026-12-19",0,0,"",[]],["2026 花蓮國際石雕藝術季《化生》策展人專場導覽","節慶燈會","花蓮縣","石雕博物館","室內","14:00","2026-12-19","2026-12-19",1,0,"免報名",[]],["2026 洄瀾美展","展覽探索","花蓮縣","花蓮縣運動休閒園區 A 棟","室內","09:00–17:00，週一及國定假日休館；開幕暨頒獎 2026-12-20 10:00","2026-12-19","2027-01-17",1,0,"",[]],["年末花流聖誕節","節慶燈會","花蓮縣","花蓮文創園區第 19 棟","室內","週二至週日 10:00–17:00，12-25 下午另有聖誕 PARTY","2026-12-19","2026-12-27",0,0,"",[]],["釀市集","市集園遊","花蓮縣","花蓮文創園區第 7 棟簷廊","","每日 11:00–17:00","2026-12-19","2026-12-20",0,0,"",[]],["臺東有機友善農夫市集","市集園遊","臺東縣","浙江路","","15:00–18:00","2026-12-19","2026-12-19",0,0,"",[]],["金寧鄉圖書館「薑餅屋裡的聖誕奇蹟」","節慶燈會","金門縣","金寧鄉圖書館二樓研習教室","室內","09:00–12:00","2026-12-19","2026-12-19",0,1,"線上表單報名，錄取後須借 10 本書",[]],["金寧鄉圖書館「冬至玩創意・幸福來團圓」","其他","金門縣","金寧鄉圖書館二樓研習教室","室內","14:30–16:30","2026-12-19","2026-12-19",0,1,"線上表單報名，錄取後須借 10 本書",[]],["金城國中假日職業試探與體驗營隊","節慶燈會","金門縣","各梯集合與體驗場地完整地址未載明","","未載明","2026-12-19","2026-12-20",1,1,"依學區／學校分配，透過就讀國小報名",[]],["新北童樂趣｜紙風車劇團《寶莉回家》","表演劇場","新北市","新北市政府三重安芯中心前廣場","戶外","16:00–18:00","2026-12-20","2026-12-20",1,0,"免索票，自由入場",[[1000,20,null],[110,7,null],[59,4,null]]],["2026新北耶誕平安晚會—萌幻奇遇・佳音來臨","節慶燈會","新北市","新北市市民廣場","戶外","14:00–19:00愛心園遊會；19:00–22:00平安夜晚會","2026-12-20","2026-12-20",1,0,"免報名",[]],["聖誕植感・香冠柏苔球（壢小故事森林）","手作課程","桃園市","壢小故事森林","室內","15:00-16:30（BeClass加開場；另有12/13場次已過/額滿）","2026-12-20","2026-12-20",0,1,"BeClass報名至12/10（已截止，名額請洽主辦）",[[null,null,null]]],["宜蘭縣壯圍親子館「聖誕樹DIY」","親子館課程","宜蘭縣","宜蘭縣壯圍親子館","室內","10:00–11:00（提前10分鐘報到）","2026-12-20","2026-12-20",1,1,"已額滿（貼文載明，當日親子遊戲區因活動額滿關閉）",[[null,null,null]]],["醜小鴨故事劇團假日故事劇場","說故事閱讀","宜蘭縣","宜蘭文學館","室內","10:00–11:00","2026-12-20","2026-12-20",0,0,"",[[null,null,null]]],["lovelovecircle聖誕三場：杯子蛋糕／提拉米蘇／大鵬老師戲劇科學","手作課程","臺南市","東區（場館見貼文私訊確認）","","12/20做杯子蛋糕、12/25做提拉米蘇、12/27繪本戲劇與科學（時間見貼文）","2026-12-20","2026-12-27",0,1,"Threads私訊報名",[[null,null,null]]],["瓶子先生魔術劇團《小寶夢三國》","表演劇場","新竹縣","新竹縣立總圖書館B2城市講堂","室內","13:30–14:30","2026-12-20","2026-12-20",1,1,"免費，線上報名，名額70人",[]],["2026語言復振影展《太陽的孩子》放映暨座談","其他","新竹市","新竹市影像博物館","室內","10:00–12:00","2026-12-20","2026-12-20",1,0,"",[]],["2026苗北藝術節《國王歌手與TSO的聖誕音樂會》","節慶燈會","苗栗縣","苗栗縣苗北藝文中心演藝廳","室內","14:30–16:10","2026-12-20","2026-12-20",0,0,"",[]],["箏韻流芳｜新象樂團","其他","彰化縣","員林演藝廳小劇場","室內","14:30開演（14:00入場）","2026-12-20","2026-12-20",1,0,"",[]],["2026卦山天空音樂會：彰化青年管樂團《冬日聖誕經典》","節慶燈會","彰化縣","國立彰化生活美學館游藝堂","室內","16:00–17:00","2026-12-20","2026-12-20",1,0,"",[]],["說故事聖誕PARTY+薑餅屋DIY","節慶燈會","雲林縣","雲林縣政府文化觀光處1樓兒童圖書室","室內","09:40–11:40","2026-12-20","2026-12-20",0,1,"12/10起圖書館服務台現場報名，限20組",[]],["三小市集・週日農學市集","市集園遊","雲林縣","雲中街生活聚落","戶外","08:00–12:00（每週日）","2026-12-20","2026-12-20",0,0,"",[]],["陣頭劇場《守破離》","表演劇場","嘉義縣","嘉義縣表演藝術中心演藝廳","室內","","2026-12-20","2026-12-20",0,0,"",[]],["2026嘉義市國際管樂節戶外音樂會","表演劇場","嘉義市","中正公園（國華街與民權路交叉口）、文化公園（民族路、興中街、垂楊路、文化路區塊）","戶外","","2026-12-20","2027-01-01",1,0,"",[]],["屏東總圖「聖誕光影交織」手作","節慶燈會","屏東縣","屏東縣立圖書館總館5樓長廊","室內","","2026-12-20","2026-12-20",0,0,"",[]],["潮州聖誕金勾盃×叮叮噹市集","節慶燈會","屏東縣","潮好玩幸福村","戶外","","2026-12-20","2026-12-20",0,0,"",[]],["澎湖親子冬令營","手作課程","澎湖縣","活動含魚市場、南寮、馬公走讀等；完整集合地址：未載明","室內外","未載明","2026-12-20","2026-12-22",0,0,"",[]],["2026 歡慶聖誕光和鹽市集","節慶燈會","金門縣","金門榮美教會對面籃球場；鄉鎮與","戶外","15:00–18:00","2026-12-20","2026-12-20",0,0,"",[]],["臺東美術館戶外地景《潮脊之嶼》","展覽探索","臺東縣","臺東美術館戶外展區","戶外","戶外園區全天開放；室內展館休館至 2027-04-09","2026-12-22","2027-04-09",0,0,"",[]],["巴魯巴的謎題","展覽探索","桃園市","桃園市兒童美術館","室內","時間依主辦公告","2026-12-23","2027-05-23",0,1,"線上購票/現場購票",[]],["南瀛親子館故事+體能幾何拼貼樂","親子館課程","臺南市","南瀛親子館4樓課程區","室內","10:00–11:00","2026-12-23","2026-12-23",0,1,"線上報名，開放至2026-12-21 23:59",[]],["《與幾米頭碰頭》全境式沉浸互動展","展覽探索","臺北市","Magic Box數位故事館 台北華山文創園區東3A","室內","每日10:00-18:00（最晚入場17:00；2027-02-05除夕休館）","2026-12-24","2027-02-14",0,0,"",[]],["原創馬戲音樂劇《腳不落地的孩子》","表演劇場","臺北市","臺北表演藝術中心藍盒子劇場","室內","12/24、12/25 19:30；12/26、12/27 10:30、15:00；約90分鐘","2026-12-24","2026-12-27",0,1,"OPENTIX購票",[]],["華山愛手創聖誕市集－冬日森之集","市集園遊","臺北市","華山1914文化創意產業園區華山劇場、金八廣場","戶外","11:00-19:00","2026-12-24","2026-12-27",1,0,"",[]],["12/24皮斯童樂繪","親子館課程","臺中市","臺中市立圖書館東區分館2樓嬰幼兒區","室內","10:00–10:40","2026-12-24","2026-12-24",0,0,"",[]],["2026台中好聖誕","節慶燈會","臺中市","臺中市民廣場","戶外","","2026-12-24","2026-12-27",0,0,"",[[null,null,null]]],["2026森之市聖誕市集台南場（森誕小村）","市集園遊","臺南市","水交社文化園區戶外園區","戶外","14:00–20:00","2026-12-24","2026-12-27",1,0,"",[]],["義大遊樂世界「雪花恐龍星光月」","市集園遊","高雄市","義大遊樂世界（戶外秀於木馬廣場）","室內外","戶外秀《冰河神殿－時間兔的神祕任務》每日15:30，週二停演","2026-12-24","2027-01-03",0,0,"",[]],["2026新竹縣新響藝術季親子劇《成長的「風」狂冒險》","節慶燈會","新竹縣","新竹縣政府文化局演藝廳","室內","19:30","2026-12-24","2026-12-24",1,0,"",[]],["苗栗耶誕城「CHILL TONIGHT」演唱會","節慶燈會","苗栗縣","竹南運動公園李科永紀念圖書館後方大草地","戶外","晚間","2026-12-24","2026-12-27",0,0,"",[]],["飛爾市集｜中興莊聖誕島嶼地啤祭","節慶燈會","彰化縣","彰化中興莊眷村文化園區","戶外","12/24、12/31為17:00–21:00，其餘假日14:00–21:00","2026-12-24","2027-01-03",1,0,"",[]],["2026草屯聖誕煙火嘉年華","節慶燈會","南投縣","草屯鎮演藝中心天幕（12/24）；草屯酷比親子運動公園（12/25–26）","戶外","12/24 19:00–21:00，12/25–26 15:00–21:00","2026-12-24","2026-12-26",0,0,"",[]],["歡慶耶誕節、116元旦！金磚耶誕樹打卡換好禮（黃金博物館）","節慶燈會","新北市","新北市立黃金博物館","室內外","12/25–12/27、1/1–1/3舉辦（開館時間依官網）","2026-12-25","2027-01-03",0,0,"免報名，贈品限量兌完為止",[]],["《星塵印記-您的專屬星夜徽章DIY》特展親子活動","手作課程","臺北市","臺北市立天文科學教育館（立體劇場、特展室、展示場天文教室）","室內","梯次12/25、12/26、12/27、1/1、1/2、1/3，08:45-10:30","2026-12-25","2027-01-03",0,1,"網路報名，每梯40人",[]],["2026聖誕愛無限・光照基隆港音樂園遊會","節慶燈會","基隆市","基隆城際轉運站大頂棚下","戶外","15:00–20:00","2026-12-25","2026-12-25",0,0,"",[[null,null,null]]],["麗寶樂園聖誕放肆玩，18歲以下免費入園","市集園遊","臺中市","麗寶樂園渡假區探索世界","室內外","","2026-12-25","2026-12-27",0,0,"",[]],["漢神洲際聖誕有愛心願巡遊","市集園遊","臺中市","漢神洲際1F光嶼中庭","室內","15:00–16:30","2026-12-25","2026-12-25",0,0,"",[]],["春園夢想聖誕派對","市集園遊","臺南市","春園親子農場","戶外","10:00–15:30（園區開放09:00–16:00）","2026-12-25","2026-12-26",0,1,"入園不用報名；窯烤野餐組與兒童彩繪優惠需預約（2026-12-22 23:59截止）",[]],["東興圳光藝節「光影聖誕市集」","節慶燈會","新竹縣","東興圳公園","戶外","12/25–26 15:00–20:00、12/27 13:00–18:00","2026-12-25","2026-12-27",1,0,"",[]],["Jazz好時光聖誕晚會","節慶燈會","新竹市","新竹FUN聖誕活動場域","戶外","時間—","2026-12-25","2026-12-25",0,0,"",[]],["2027苗北新春藝廊《羊羊得意：繪本與玩偶的奇想世界》","說故事閱讀","苗栗縣","苗北藝文中心B1藝廊","室內","","2026-12-25","2027-03-14",0,0,"",[]],["銀河谷音劇團《屁屁偵探》南方島嶼的神秘遺跡","說故事閱讀","彰化縣","員林演藝廳表演廳","室內","14:30","2026-12-25","2026-12-25",0,0,"",[]],["Holy Rock聖誕狂歡演唱會","節慶燈會","雲林縣","斗六膨鼠森林公園","戶外","18:00–21:30","2026-12-25","2026-12-25",1,0,"",[]],["劍湖山世界聖誕花火秀","節慶燈會","雲林縣","劍湖山世界KU Coffee美學館廣場","戶外","","2026-12-25","2026-12-26",0,0,"",[]],["2026繽紛綠聖誕－森林祝福卡","節慶燈會","嘉義縣","鰲鼓濕地生態展示館","","","2026-12-25","2027-01-03",1,0,"",[]],["2026佐登妮絲城堡聖誕奇幻慶典","節慶燈會","嘉義縣","佐登妮絲城堡生技園區","室內外","","2026-12-25","2026-12-25",0,0,"",[]],["2026世界耶誕・異國風味嘉年華","節慶燈會","嘉義市","嘉義市立博物館戶外廣場","戶外","","2026-12-25","2026-12-26",0,0,"",[]],["小日市集冬日祭典","節慶燈會","嘉義市","嘉義遠東百貨陽光廣場","戶外","","2026-12-25","2026-12-27",0,0,"",[]],["寶可夢見面會","節慶燈會","嘉義市","新光三越嘉義垂楊店","","","2026-12-25","2026-12-25",0,0,"",[]],["弗金森手作選物市集（檜意森活村）","市集園遊","嘉義市","檜意森活村","戶外","","2026-12-25","2026-12-27",0,0,"",[]],["FOCASA《屏東野馬戲》","市集園遊","屏東縣","屏東縣民公園大草地區","","","2026-12-25","2027-01-03",0,0,"",[]],["115 年度聖誕傳愛幸福達仁市集","節慶燈會","臺東縣","達仁鄉立圖書館前廣場","戶外","15:00–20:00","2026-12-25","2026-12-25",0,0,"",[]],["史前館「尋精靈：尊嘟假嘟？沿藏佇遮！」","節慶燈會","臺東縣","國立臺灣史前文化博物館康樂本館時間織軸旁","室內","每日 10:00、14:00","2026-12-25","2026-12-26",0,1,"現場登記，每場 20 人",[]],["史前館「尋找炊煙之謎──兒童版語音導覽趣探索」","展覽探索","臺東縣","國立臺灣史前文化博物館康樂本館常設展廳","室內","每日 09:00–16:00，約 1 小時","2026-12-25","2026-12-27",0,1,"洽售票處",[]],["真善美舞團《尋找聖誕星》兒童舞劇","表演劇場","新北市","樹林藝文中心演藝廳","室內","14:30","2026-12-26","2026-12-26",0,1,"年代售票購票",[]],["12/26聖誕節繪本閱讀活動x魔幻劇場箱DIY","手作課程","臺中市","臺中市立圖書館總館B1多媒體講堂","室內","10:00–12:00（09:30報到）","2026-12-26","2026-12-26",0,1,"線上報名",[]],["12/26台語繪本說故事《貧惰鬼欲洗身軀》","說故事閱讀","臺中市","臺中市立圖書館中區分館兒童室","室內","10:30–11:30","2026-12-26","2026-12-26",0,0,"臨櫃或電洽04-22252462#21",[]],["Big City星際寶貝探索爬行賽＆搬運賽","表演劇場","新竹市","遠東巨城購物中心","室內","","2026-12-26","2026-12-27",0,0,"",[]],["苗栗CHILL & FUN親子同樂活動","手作課程","苗栗縣","竹南運動公園","戶外","13:00–18:00","2026-12-26","2026-12-27",0,0,"",[]],["繪本說故事暨DIY活動（線西）","說故事閱讀","彰化縣","線西鄉立圖書館1F兒童閱覽室","室內","09:30–11:00","2026-12-26","2026-12-26",0,0,"",[]],["史蒂芬・賀夫爵士、黃俊文《狂歡節》音樂會","表演劇場","嘉義縣","嘉義縣表演藝術中心演藝廳","室內","","2026-12-26","2026-12-26",0,0,"",[]],["2026嘉義市國際管樂節室內音樂會——幼獅管樂團","表演劇場","嘉義市","嘉義市音樂廳","室內","","2026-12-26","2026-12-26",1,0,"",[]],["山海農村派對","手作課程","花蓮縣","大農大富平地森林園區","戶外","10:30–16:00","2026-12-26","2026-12-26",0,0,"",[]],["音樂的繪本動物樂團","表演劇場","新北市","新北市藝文中心演藝廳","室內","11:00、14:30共兩場","2026-12-27","2026-12-27",0,1,"OPENTIX購票",[]],["米特動物樂園《Do Re Mi 喜咧兜？》宜蘭場","表演劇場","宜蘭縣","宜蘭演藝廳","室內","10:30–11:30、15:00–16:00","2026-12-27","2026-12-27",0,1,"OPENTIX售票",[]],["小小騎士中世紀冒險（夢時代愛．Sharing）","市集園遊","高雄市","統一夢時代購物中心1F時代廣場","室內","14:00–16:00","2026-12-27","2026-12-27",0,1,"需報名（扣點方式見原始來源）",[]],["2027嘉義新年音樂會——從彼岸到希望","表演劇場","嘉義縣","嘉義縣表演藝術中心演藝廳","室內","","2026-12-27","2026-12-27",0,0,"",[]],["115 年關山收冬戲","表演劇場","臺東縣","關山天后宮","","18:00–20:30","2026-12-27","2026-12-27",0,0,"",[]],["故宮南院開館紀念日及元旦免費參觀、新春揮毫","手作課程","嘉義縣","國立故宮博物院南部院區二樓大廳（揮毫）","室內","","2026-12-28","2027-01-01",1,0,"",[]],["《七龍珠 英雄崛起》特展","展覽探索","屏東縣","屏菸1936文化基地10號倉庫","室內","","2026-12-30","2027-04-11",0,0,"",[]],["2027閃耀新北1314跨河煙火","節慶燈會","新北市","淡水金色水岸廣場（淡水、八里兩岸皆可觀賞）","戶外","16:00市集與演出開始；20:27煙火施放","2026-12-31","2026-12-31",1,0,"免報名",[]],["【台北第一發，世界零時差！】兒童新樂園跨年雙場煙火秀","節慶燈會","臺北市","臺北市立兒童新樂園","戶外","精彩活動18:30起；煙火19:00、20:27","2026-12-31","2026-12-31",0,1,"套票12/18 20:27開搶限量300組",[]],["侏羅紀恐龍奇遇記高雄站","展覽探索","高雄市","高雄駁二藝術特區P2倉庫","室內","10:00–17:00，閉館前30分鐘停止售票/入場（休展日見原始來源）","2026-12-31","2027-03-01",0,1,"寬宏售票系統",[]],["六福村2027樂園跨年YA!派對","節慶燈會","新竹縣","六福村主題遊樂園","戶外","19:00–00:05","2026-12-31","2027-01-01",0,0,"",[]],["美好新竹・星耀未來 2027大新竹跨年晚會","節慶燈會","新竹縣","新竹縣政府前廣場及縣政六路廣場","戶外","19:00–00:30","2026-12-31","2027-01-01",1,0,"免費、免報名",[]],["2027竹山竹藝燈會-竹光漫步．羊溢幸福","節慶燈會","南投縣","竹山菸葉館、竹山市區","戶外","17:00–22:00（系統另列起，兩者不一致）","2026-12-31","2027-02-20",1,0,"",[]],["Holy High音浪全開跨年夜","節慶燈會","雲林縣","斗六膨鼠森林公園","戶外","19:00–00:40","2026-12-31","2027-01-01",1,0,"",[]],["劍湖山世界「名偵探柯南」跨年夜狂歡／摩天輪跨年煙火秀","節慶燈會","雲林縣","劍湖山世界","戶外","晚會20:00起","2026-12-31","2027-01-01",0,0,"",[]],["阿里山日出印象音樂會暨嘉義君提燈免費發送","表演劇場","嘉義縣","阿里山森林遊樂區7-ELEVEN神木門市前（提燈發送）","戶外","","2026-12-31","2027-01-01",1,0,"",[]],["嘉義市迎接2027跨年晚會「綻放」","節慶燈會","嘉義市","嘉義市立體育場","戶外","","2026-12-31","2027-01-01",0,0,"",[]],["《歌舞昇屏High歌之夜》跨年晚會","節慶燈會","屏東縣","屏東縣立體育館前草地","戶外","","2026-12-31","2027-01-01",0,0,"",[]],["花蓮太平洋觀光節跨年演唱會","表演劇場","花蓮縣","東大門廣場","戶外","20:00 起，午夜高空煙火","2026-12-31","2026-12-31",1,0,"",[]],["2027 臺東跨年晚會－東漂去旅行","節慶燈會","臺東縣","國際地標／海濱公園","戶外","2026-12-31 17:30 至 2027-01-01 01:00","2026-12-31","2027-01-01",1,0,"",[]],["2027 金門新歲・百福齊至跨年晚會","節慶燈會","金門縣","莒光共融公園；煙火於金門石雕公園","戶外","18:00 至翌日 00:20，18:30 開場","2026-12-31","2027-01-01",0,0,"未載明，市集 35 攤、摸彩",[]],["馬祖跨年 Chill!! 2026–2027 馬祖跨年晚會","節慶燈會","連江縣","白馬王公園（介壽澳口公園）","戶外","19:00 開放入場、20:00–23:59 演出","2026-12-31","2026-12-31",1,0,"未載明，另有美食市集、拍貼機、摸彩",[]],["羅東林業文化園區「林場Kids扣屋」2027年1月預約","戶外自然","宜蘭縣","羅東林業文化園區林場Kids扣屋","室內","週三至週日四場次09:20–10:00、10:50–11:30、14:20–15:00、15:50–16:30","2027-01-01","2027-01-31",1,1,"線上預約（2026-12-01 20:00至12-31 20:00申請1月場次）加現場排隊，每場8組親子（線上4組、現場4組）",[]],["太陽國度的故事大冒險──西班牙主題書展","說故事閱讀","臺南市","國立臺灣文學館B1文學樂園","室內","09:00–18:00","2027-01-01","2027-03-21",1,0,"",[]],["斷與續：鳥居龍藏與當代臺灣原住民族的對話","展覽探索","臺南市","國立臺灣史前文化博物館南科考古館2樓特展廳","室內","週二至週日09:00–17:00（週一、除夕、農曆年初一休館）","2027-01-01","2027-03-01",0,0,"",[]],["【間隙中的狂歡】臺日藝術家三人聯展","表演劇場","新竹市","愛上藝廊","室內","","2027-01-01","2027-02-20",0,0,"",[]],["臺灣客家文化館兒童館繪本說故事（116年1月）","說故事閱讀","苗栗縣","臺灣客家文化館兒童館","室內","每日10:30、15:30各一場，週二休園","2027-01-01","2027-01-31",1,0,"",[]],["中寮鄉立圖書館116年度春季書法研習班（北中寮）","手作課程","南投縣","楚園","室內","週四19:00–21:00","2027-01-01","2027-06-30",0,1,"報名費200元",[]],["金湖鎮 116 年元旦升旗典禮暨健走活動","市集園遊","金門縣","健走起點金湖國小自強路側門","戶外","清晨升旗後健走，確切時間未載明","2027-01-01","2027-01-01",0,0,"未載明，沿途蓋章可兌換限量禮品",[]],["2027 迎晨曦（北竿壁山元旦迎曙光暨升旗）","戶外自然","連江縣","壁山觀景平台；接駁於北竿鄉公所對面","戶外","06:00 接駁、06:30 迎晨曦、07:25 健行下山、08:00 塘岐運動場元旦升旗","2027-01-01","2027-01-01",0,1,"「大聲公迎晨曦」限額 30 名，2026-12-16 起線上報名，資訊見「馬祖愛趴GO」Facebook",[]],["Give Me Five－基隆少年合唱團5周年團慶音樂會","表演劇場","基隆市","基隆表演藝術中心演藝廳","室內","14:30–16:30","2027-01-03","2027-01-03",0,1,"OPENTIX 售票",[]],["116年1月彰化縣行動圖書車展覽（北斗鎮萬來國小）","說故事閱讀","彰化縣","北斗鎮萬來國小","室內外","09:00–16:00","2027-01-04","2027-01-14",1,0,"",[]],["116年1月彰化縣行動圖書車展覽（溪州鄉潮洋國小）","說故事閱讀","彰化縣","溪州鄉潮洋國小","室內外","09:00–16:00","2027-01-05","2027-01-15",1,0,"",[]],["躍演《地球人遇見小王子》","表演劇場","新北市","劉戀藝文空間","室內","1/9、1/10每日14:00、19:00","2027-01-09","2027-01-10",0,1,"OPENTIX購票（查詢時顯示已售完，以售票頁為準）",[[null,null,null]]],["『牛爺爺的心願』兒童劇（新北場）","表演劇場","新北市","新莊文化藝術中心演藝廳","室內","14:30–16:30","2027-01-09","2027-01-09",1,1,"需線上索票（KKTIX）",[]],["文山劇場2027年《親子玩藝》活動系列","手作課程","臺北市","文山劇場","室內","指定週六10:00–11:40；場次1/9、1/23、2/13、2/20、3/6、3/20","2027-01-09","2027-03-20",0,1,"OPENTIX購票",[]],["[兒童玩具圖書館]爬蟲動物的生命故事－草原巨蜥","戶外自然","桃園市","兒童玩具圖書館木偶人的玩具創作室","室內","10:30開始（10:15報到）","2027-01-09","2027-01-09",0,1,"僅限網路報名，12組親子（一大一小）",[]],["名間鄉立圖書館兒童繪畫研習班","手作課程","南投縣","名間鄉立圖書館","室內","每週六09:30–11:30，共20週","2027-01-09","2027-06-19",0,1,"報名費1500／3000元（來源如此列）",[]],["屏東縣客家文化中心一月客語親子課程","手作課程","屏東縣","屏東縣客家文化中心","室內","","2027-01-09","2027-01-31",0,0,"",[]],["泰美親子圖書館｜當繪本遇到藝術家（兒童班）","說故事閱讀","屏東縣","泰美親子圖書館3樓","室內","","2027-01-09","2027-03-20",0,0,"",[]],["《樂幕初啟》莫爾藝術學生音樂會","表演劇場","基隆市","基隆表演藝術中心演藝廳","室內","時間依主辦公告","2027-01-10","2027-01-10",0,0,"",[]],["布袋戲音樂劇《重生》","表演劇場","嘉義縣","嘉義縣表演藝術中心實驗劇場","室內","","2027-01-10","2027-01-10",0,0,"",[]],["海生館「我與企鵝的0.1毫米」體驗","其他","屏東縣","國立海洋生物博物館","室內","起","2027-01-13","2027-02-17",0,0,"",[]],["暖暖親子館：爸爸日～北鼻泡澡球DIY","親子館課程","基隆市","基隆暖暖親子館","室內","10:30開始","2027-01-16","2027-01-16",0,1,"BeClass 線上報名，2026-12-22 10:00 開放",[]],["苗栗耶誕城「苗栗在地好食光」市集","節慶燈會","苗栗縣","苗北藝文中心、竹南運動公園","戶外","15:00–21:00","2027-01-16","2027-01-17",1,0,"",[]],["關山米國學校限定拔蘿蔔體驗","戶外自然","臺東縣","關山米國學校","戶外","未載明","2027-01-16","2027-01-24",0,0,"",[]],["2027 金門馬拉松","市集園遊","金門縣","2027-01-16 健康休閒組 4KM 於金城田徑場；2027-01-17 競賽組於金馬聯合服務中心前廣場","戶外","競賽日集合 06:20、06:50 起跑（英文彙整來源）","2027-01-16","2027-01-17",0,0,"已於 2026-10-30 截止",[]],["葫蘆墩文化中心116年度寒假營隊","手作課程","臺中市","葫蘆墩文化中心藝術工坊B、研習教室(一)","室內","蜥蜴研究所生態藝術營1/21–1/22 09:00–16:30；霍格魔法學院麥塊程式營1/26–1/29 09:00–12:00；觀察達人養成1/26–1/29 13:30–16:30","2027-01-21","2027-01-29",0,0,"",[]],["2027科工冬令營","手作課程","高雄市","國立科學工藝博物館","室內外","","2027-01-21","2027-02-03",0,1,"線上報名，2026-12-03 09:00起",[]],["海科館里海學堂～大手牽小手：神奇的水下滑翔機","手作課程","基隆市","國立海洋科技博物館（含漁村／漁港走讀）","室內外","2027-01-23 與 2027-02-13 兩場次，每場 09:30–15:30","2027-01-23","2027-02-13",0,1,"線上報名；1月場早鳥至 2027-01-11，2月場早鳥至 2027-02-01",[]],["2027年春季巧虎大型舞台劇《尋找蒙娜麗莎的微笑》桃園場","表演劇場","桃園市","桃園展演中心展演廳","室內","每日10:30、14:30，約85分鐘含中場15分鐘","2027-01-23","2027-01-24",0,1,"年代售票購票",[]],["2027蘇澳港邊－益童挖寶趣親子後車廂聯合市集","市集園遊","宜蘭縣","蘇澳港新旅客中心旁廣場","戶外","11:00–16:00","2027-01-23","2027-01-24",0,0,"",[[null,null,null]]],["卡通大冒險2.0－紅白藍大作戰","表演劇場","宜蘭縣","宜蘭演藝廳","室內","14:30–16:30（約120分鐘含中場休息）","2027-01-23","2027-01-23",0,1,"OPENTIX售票",[]],["「繡一片神明衣」親子體驗工作坊","手作課程","臺南市","國立臺灣歷史博物館湖畔教室","室內","14:00–16:00（名額50位）","2027-01-23","2027-01-23",0,1,"詳情與報名方式見臺史博官網或臉書（原始來源）",[]],["2027高雄冬日遊樂園｜小小兵","節慶燈會","高雄市","愛河灣及高雄港16-18號碼頭","戶外","","2027-01-23","2027-02-14",0,0,"",[]],["2027 關山千人拔蘿蔔季主場","戶外自然","臺東縣","指定蘿蔔田區","戶外","09:00 起","2027-01-23","2027-01-23",0,0,"",[]],["「飛行魔法學院」無人機足球親子體驗營","手作課程","連江縣","塘岐國小","","上午 09:00–12:00、下午 13:30–16:30","2027-01-23","2027-01-23",0,0,"",[]],["親子拓印春聯","手作課程","高雄市","阿爾堤斯美學教室","室內","10:30–12:00","2027-01-24","2027-01-24",0,1,"ACCUPASS活動頁報名",[]],["「飛行魔法學院」無人機足球高年級培訓營","其他","連江縣","塘岐國小","","09:00–16:00","2027-01-24","2027-01-24",0,0,"",[]],["2027 歡樂冬令「金門披風探險隊－騎尋風獅爺」","其他","金門縣","騎行尋訪風獅爺、翟山坑道、獅山砲陣地、金門大橋；集合地點完整地址：未載明","戶外","三天兩夜","2027-01-25","2027-01-27",0,0,"URL 未載明",[]],["寒假林場小學堂「魚類偵探社」","戶外自然","宜蘭縣","羅東林業文化園區、羅東自然教育中心、雙連埤","室內外","三日不過夜營隊，約09:30–16:00/17:00（報到07:30–09:30、接送16:00–18:00；週五08:30出發前往雙連埤）","2027-01-27","2027-01-29",0,1,"2026-12-14 10:00起報名，限32名，依營隊簡章／系統申請",[]],["海科館遙控帆船水上試航體驗活動","戶外自然","基隆市","國立海洋科技博物館教育中心","室內","時間依主辦公告","2027-01-29","2027-01-30",1,1,"現場報名，名額有限、額滿為止",[]],["「糊一柄媽祖如意」親子體驗工作坊","手作課程","臺南市","國立臺灣歷史博物館湖畔教室","室內","14:00–16:00（名額50位）","2027-01-30","2027-01-30",0,1,"詳情與報名方式見臺史博官網或臉書（原始來源）",[]],["把四季做成甜點：日式和菓子手作體驗","手作課程","新竹縣","新竹縣立總圖書館B2城市灶下","室內","14:00–17:00","2027-01-30","2027-01-30",0,0,"",[]],["2027九族櫻花祭","節慶燈會","南投縣","九族文化村","戶外","夜櫻","2027-01-30","2027-03-07",0,0,"",[]],["2027中臺灣燈會","節慶燈會","臺中市","中央公園","戶外","","2027-02-06","2027-02-21",0,0,"",[]],["寶可夢 × 工藝展：美與匠心的綺趣相遇","展覽探索","臺北市","松山文創園區五號倉庫","室內","每日10:00-18:00（17:00停止售票及入場）","2027-02-08","2027-05-02",0,1,"指定參觀日期購票",[]],["武陵農場櫻花季（交通管制期間）","戶外自然","臺中市","武陵農場","戶外","","2027-02-13","2027-03-01",0,0,"",[]],["2027十鼓魔法藝術節｜歸墟","表演劇場","臺南市","十鼓文創園區","室內外","園區09:30–18:50、市集13:00–18:50（不連續八天：2/13–2/14、2/19–2/21、2/27–3/1）","2027-02-13","2027-03-01",0,1,"官方購票入口須先登入會員，開賣與使用規則待公告",[]],["苗栗歡聚城「甜蜜慶元宵」市集","節慶燈會","苗栗縣","苗北藝文中心、竹南運動公園","戶外","15:00–21:00","2027-02-13","2027-02-14",1,0,"",[]],["2026田裡有腳印－里山生活節（神農市集年末壓軸場）","市集園遊","高雄市","凹子底森林公園","戶外","15:00–21:00","2026-12-19","2026-12-20",0,0,"",[[null,null,null]]],["115年親職教育聖誕親子嘉年華","市集園遊","宜蘭縣","南屏國小","","10:00–13:00（09:30報到）","2026-12-19","2026-12-19",1,1,"現場報名",[[null,null,null]]],["聖誕餅乾彩繪DIY","手作課程","宜蘭縣","綠舞國際觀光飯店蝶舞咖啡廳","","12/19、12/20、12/25、12/26、12/27 每日14:30–16:00","2026-12-19","2026-12-27",0,0,"",[[null,null,null]]],["Funny拾光 元旦連假三大沉浸式Messy Play主題","手作課程","臺北市","Funny拾光","室內","每日09:00–19:30，五場次","2027-01-01","2027-01-03",0,1,"需線上預約",[]]];
+  var CITY_POINTS = {"南投縣":[23.9362,120.6939],"高雄市":[22.6234,120.2993],"澎湖縣":[23.5672,119.5797],"桃園市":[25.0017,121.2195],"臺北市":[25.0708,121.529],"宜蘭縣":[24.7537,121.7698],"臺南市":[23.0587,120.2331],"新北市":[25.0392,121.4595],"基隆市":[25.1313,121.7442],"花蓮縣":[23.9757,121.6043],"臺中市":[24.1777,120.6649],"嘉義縣":[23.5271,120.4329],"臺東縣":[22.7588,121.1492],"嘉義市":[23.4764,120.4446],"屏東縣":[22.5945,120.501],"苗栗縣":[24.6893,120.8861],"新竹縣":[24.8265,121.0173],"雲林縣":[23.7017,120.4858],"金門縣":[24.4439,118.3348],"彰化縣":[24.0758,120.5458],"新竹市":[24.8051,120.9725],"連江縣":[26.2255,119.997]};
+  var byTitle = {};
+  DATA.forEach(function (r) {
+    byTitle[r[0]] = {
+      title: r[0], category: r[1], city: r[2], venue: r[3],
+      indoorOutdoor: r[4], timeText: r[5], startDate: r[6], endDate: r[7],
+      free: r[8] === 1, needsRegistration: r[9] === 1, registrationLabel: r[10],
+      favoriteCount: 0,
+      socialLinks: r[11].map(function (l) {
+        return { likes: l[0], comments: l[1], shares: l[2] };
+      }),
+      feedback: { visitedCount: 0, tagStats: {} }
+    };
+  });
+
+  var now = CrowdLib.taipeiNow();
+  var weatherByCity = {}; // city -> {date: CrowdWeather}
+  var weatherState = "loading"; // loading | ok | failed
+  var avoidOnly = false;
+
+  function weatherFor(activity, date) {
+    var days = weatherByCity[activity.city];
+    return (days && days[date]) || null;
+  }
+  function estimate(activity) {
+    return CrowdLib.crowdEstimate(activity, now, function (date) {
+      return weatherFor(activity, date);
+    });
+  }
+
+  function fetchWeather() {
+    var cities = Object.keys(CITY_POINTS);
+    if (!cities.length || !window.fetch) { weatherState = "failed"; return; }
+    var lat = cities.map(function (c) { return CITY_POINTS[c][0]; }).join(",");
+    var lng = cities.map(function (c) { return CITY_POINTS[c][1]; }).join(",");
+    var url = "https://api.open-meteo.com/v1/forecast?latitude=" + lat +
+      "&longitude=" + lng +
+      "&daily=weather_code,temperature_2m_max,precipitation_probability_max" +
+      "&timezone=Asia%2FTaipei&forecast_days=14";
+    fetch(url).then(function (res) {
+      if (!res.ok) throw new Error("weather " + res.status);
+      return res.json();
+    }).then(function (json) {
+      var list = Array.isArray(json) ? json : [json];
+      list.forEach(function (loc, i) {
+        var city = cities[i];
+        var daily = loc && loc.daily;
+        if (!city || !daily || !daily.time) return;
+        var days = {};
+        daily.time.forEach(function (date, j) {
+          days[date] = {
+            date: date,
+            code: daily.weather_code ? daily.weather_code[j] : null,
+            rainProb: daily.precipitation_probability_max
+              ? daily.precipitation_probability_max[j] : null,
+            tMax: daily.temperature_2m_max ? daily.temperature_2m_max[j] : null
+          };
+        });
+        weatherByCity[city] = days;
+      });
+      weatherState = "ok";
+      refreshAll();
+    }).catch(function () {
+      weatherState = "failed";
+      refreshAll();
+    });
+  }
+
+  /* ---------- 卡片標籤 ---------- */
+  function badgeStyle(el, est) {
+    var style = est.level
+      ? CrowdLib.CROWD_LEVEL_STYLE[est.level]
+      : { bg: "var(--bg)", fg: "var(--dim)" };
+    el.style.background = style.bg;
+    el.style.color = style.fg;
+  }
+  function mountBadges() {
+    document.querySelectorAll("article[aria-label]").forEach(function (article) {
+      var activity = byTitle[article.getAttribute("aria-label")];
+      if (!activity) return;
+      var est = estimate(activity);
+      var badge = article.querySelector(":scope .crowd-badge");
+      if (!est.label) { if (badge) badge.remove(); return; }
+      if (!badge) {
+        var chipRow = null;
+        var divs = article.querySelectorAll("div");
+        for (var i = 0; i < divs.length; i++) {
+          if (divs[i].className.indexOf("flex-wrap") !== -1 &&
+              divs[i].querySelector("span")) { chipRow = divs[i]; break; }
+        }
+        if (!chipRow) return;
+        badge = document.createElement("span");
+        badge.className = "crowd-badge";
+        chipRow.appendChild(badge);
+      }
+      if (badge.textContent !== est.label) badge.textContent = est.label;
+      badge.title = "人潮推估（非即時人數）：" + est.basis.join("、");
+      badgeStyle(badge, est);
+      if (avoidOnly) {
+        var hide = !est.avoidOk;
+        if (hide && article.style.display !== "none") {
+          article.style.display = "none";
+          article.setAttribute("data-crowd-hidden", "1");
+        } else if (!hide && article.getAttribute("data-crowd-hidden")) {
+          article.style.display = "";
+          article.removeAttribute("data-crowd-hidden");
+        }
+      } else if (article.getAttribute("data-crowd-hidden")) {
+        article.style.display = "";
+        article.removeAttribute("data-crowd-hidden");
+      }
+    });
+  }
+
+  /* ---------- 社群分享精選卡片標籤 ---------- */
+  function mountSocialLabels() {
+    document.querySelectorAll("button").forEach(function (btn) {
+      if (btn.closest("article") || btn.querySelector(".crowd-social-label")) return;
+      var spans = btn.querySelectorAll("span");
+      for (var i = 0; i < spans.length; i++) {
+        var activity = byTitle[spans[i].textContent.trim()];
+        if (!activity) continue;
+        if (!/社群分享|分享連結|互動/.test(btn.textContent)) return;
+        var est = estimate(activity);
+        if (!est.label) return;
+        var el = document.createElement("span");
+        el.className = "crowd-social-label";
+        el.textContent = est.label;
+        el.style.color = est.level
+          ? CrowdLib.CROWD_LEVEL_STYLE[est.level].fg : "var(--dim)";
+        spans[i].parentNode.appendChild(el);
+        return;
+      }
+    });
+  }
+
+  /* ---------- 避開人潮篩選 ---------- */
+  function mountFilterChip() {
+    if (document.querySelector(".crowd-chip")) { updateChip(); return; }
+    var anchor = null;
+    document.querySelectorAll("button").forEach(function (btn) {
+      if (!anchor && btn.textContent.trim().indexOf("推車友善") === 0) anchor = btn;
+    });
+    if (!anchor || !anchor.parentNode) return;
+    var chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "crowd-chip";
+    chip.textContent = "👥 避開人潮";
+    chip.addEventListener("click", function () {
+      avoidOnly = !avoidOnly;
+      updateChip();
+      mountBadges();
+      mountFilterNote(anchor);
+    });
+    anchor.parentNode.insertBefore(chip, anchor.nextSibling);
+    updateChip();
+  }
+  function updateChip() {
+    var chip = document.querySelector(".crowd-chip");
+    if (!chip) return;
+    var count = 0, total = 0;
+    document.querySelectorAll("article[aria-label]").forEach(function (article) {
+      var activity = byTitle[article.getAttribute("aria-label")];
+      if (!activity) return;
+      total++;
+      if (estimate(activity).avoidOk) count++;
+    });
+    chip.setAttribute("aria-pressed", avoidOnly ? "true" : "false");
+    chip.classList.toggle("is-on", avoidOnly);
+    chip.setAttribute("aria-label",
+      "避開人潮，只看現在或活動日預估清幽或適中的活動" +
+      (total ? "，目前畫面共 " + count + " 場符合" : ""));
+  }
+  function mountFilterNote(anchor) {
+    var existing = document.querySelector(".crowd-filter-note");
+    if (!avoidOnly) { if (existing) existing.remove(); return; }
+    if (existing || !anchor) return;
+    var row = anchor.parentNode;
+    var note = document.createElement("p");
+    note.className = "crowd-filter-note";
+    note.textContent = "避開人潮只留現在（或今日稍後、活動日高峰）預估清幽／適中的活動，熱門活動卡片會先隱藏（上方總場數與地圖圖釘仍為全部）；人潮為依社群分享、活動類型與天氣的推估，非即時人數。";
+    if (row.parentNode) row.parentNode.insertBefore(note, row.nextSibling);
+  }
+
+  /* ---------- 詳情分時曲線 ---------- */
+  function fmtDate(date) {
+    var p = date.split("-").map(Number);
+    var dow = ["日", "一", "二", "三", "四", "五", "六"][CrowdLib.dowOf(date)];
+    return p[1] + "/" + p[2] + "（" + dow + "）";
+  }
+  function el(tag, cls, text) {
+    var node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text != null) node.textContent = text;
+    return node;
+  }
+  function buildChart(activity) {
+    var chartDate = CrowdLib.crowdChartDate(activity, now);
+    var weather = weatherFor(activity, chartDate);
+    var chart = CrowdLib.crowdChart(activity, chartDate, weather);
+    var est = estimate(activity);
+    var day = chart.day, slots = chart.slots;
+    var isToday = chartDate === now.date;
+    var hasWindows = day.activityWindows.length > 0;
+    var windowText = day.activityWindows.map(function (w) {
+      return CrowdLib.fmtMinute(w.start) + "–" + CrowdLib.fmtMinute(w.end);
+    }).join("、");
+    var venueWindowText = day.venueWindow
+      ? CrowdLib.fmtMinute(day.venueWindow.start) + "–" +
+        CrowdLib.fmtMinute(day.venueWindow.end) : "";
+    var nowInDomain = isToday && now.minutes >= chart.domainStart &&
+      now.minutes <= chart.domainEnd;
+    var nowPct = nowInDomain
+      ? ((now.minutes - chart.domainStart) /
+         (chart.domainEnd - chart.domainStart)) * 100 : null;
+    var axisStep = slots.length <= 10 ? 1 : slots.length <= 16 ? 2 : 3;
+    var kinds = {};
+    slots.forEach(function (s) { kinds[s.kind] = true; });
+    var summary = !hasWindows
+      ? "這天沒有場次，人潮推估為零。"
+      : "高峰約 " + CrowdLib.fmtMinute(chart.peak.minute) +
+        "（" + chart.peak.level + "）" +
+        (chart.quieterMinute !== null
+          ? "，" + CrowdLib.fmtMinute(chart.quieterMinute) + " 後較" +
+            (chart.quieterLevel === "清幽" ? "清幽" : "不擠") : "") + "。" +
+        (day.venue
+          ? "常設場地（" + day.venue.label + "），活動時間外仍有場地人潮。"
+          : "活動時間外無人潮。");
+    var timeNote = day.timeSource === "parsed"
+      ? "活動時間依主辦公告（" + windowText + "）" +
+        (day.venue ? "；場地營業時間依一般時段（" + venueWindowText + "）推估" : "") + "。"
+      : day.timeSource === "venue"
+        ? "主辦未明載確切時間，依場地一般營業時間（" + venueWindowText + "）推估。"
+        : "主辦未明載每日時間，依活動類型常見時段（" + windowText + "）推估，出發前請查原始來源。";
+    var weatherNote = weather
+      ? "天氣依" + activity.city + " " + fmtDate(chartDate) + "預報" +
+        (weather.rainProb !== null ? "（降雨機率 " + weather.rainProb + "%）" : "") +
+        "納入推估。"
+      : weatherState === "loading"
+        ? "天氣載入中，載入後會納入推估。"
+        : "該日天氣預報未取得，未納入天氣修正。";
+    var hourlyText = slots.map(function (s) {
+      return CrowdLib.fmtMinute(s.start) + " " + (s.kind === "closed"
+        ? "未開放" : s.level + (s.kind === "venue" ? "（場地人潮）" : ""));
+    }).join("；");
+
+    var section = el("section", "crowd-chart");
+    section.setAttribute("aria-label", "人潮推估：" + activity.title);
+    var head = el("div", "crowd-chart-head");
+    head.appendChild(el("h3", "crowd-chart-title",
+      "👥 人潮推估・" + fmtDate(chartDate) + (isToday ? "（今天）" : "")));
+    if (est.label) {
+      var pill = el("span", "crowd-badge", est.label);
+      badgeStyle(pill, est);
+      head.appendChild(pill);
+    }
+    section.appendChild(head);
+    section.appendChild(el("p", "crowd-chart-summary", summary));
+
+    /* 圖表三層不重疊：上層保留列放「現在」標籤、中層柱體、下層軸標籤 */
+    var plot = el("div", "crowd-plot");
+    plot.setAttribute("role", "img");
+    plot.setAttribute("aria-label", "分時人潮推估：" + summary + hourlyText);
+    var nowStrip = el("div", "crowd-now-strip");
+    nowStrip.setAttribute("aria-hidden", "true");
+    if (nowPct !== null) {
+      var nowLabel = el("span", "crowd-now-label",
+        "現在 " + CrowdLib.fmtMinute(now.minutes));
+      nowLabel.style.left = nowPct + "%";
+      nowLabel.style.transform = nowPct < 16 ? "translateX(0)"
+        : nowPct > 84 ? "translateX(-100%)" : "translateX(-50%)";
+      nowStrip.appendChild(nowLabel);
+    }
+    plot.appendChild(nowStrip);
+    var barsWrap = el("div", "crowd-bars-wrap");
+    barsWrap.setAttribute("aria-hidden", "true");
+    var bars = el("div", "crowd-bars");
+    slots.forEach(function (slot) {
+      var col = el("div", "crowd-bar-col");
+      col.title = CrowdLib.fmtMinute(slot.start) + "–" +
+        CrowdLib.fmtMinute(slot.end) + " " + (slot.kind === "closed"
+          ? "未開放" : slot.level + (slot.kind === "venue" ? "（場地人潮）" : ""));
+      var bar = el("div", slot.kind === "closed" ? "crowd-bar-closed" : "crowd-bar");
+      if (slot.kind !== "closed") {
+        bar.style.height = Math.max(6, Math.round(slot.score)) + "%";
+        bar.style.background = slot.kind === "venue"
+          ? CrowdLib.CROWD_LEVEL_STYLE[slot.level].barVenue
+          : CrowdLib.CROWD_LEVEL_STYLE[slot.level].bar;
+      }
+      col.appendChild(bar);
+      bars.appendChild(col);
+    });
+    barsWrap.appendChild(bars);
+    if (nowPct !== null) {
+      var line = el("div", "crowd-now-line");
+      line.style.left = nowPct + "%";
+      barsWrap.appendChild(line);
+    }
+    var axis = el("div", "crowd-axis");
+    slots.forEach(function (slot, i) {
+      axis.appendChild(el("div", "crowd-axis-label",
+        i % axisStep === 0 ? String(Math.floor(slot.start / 60) % 24) : ""));
+    });
+    barsWrap.appendChild(axis);
+    plot.appendChild(barsWrap);
+    section.appendChild(plot);
+
+    var legend = el("div", "crowd-legend");
+    legend.setAttribute("aria-hidden", "true");
+    function legendItem(swatchCls, text, bg) {
+      var item = el("span", "crowd-legend-item");
+      var sw = el("span", "crowd-swatch " + swatchCls);
+      if (bg) sw.style.background = bg;
+      item.appendChild(sw);
+      item.appendChild(document.createTextNode(text));
+      legend.appendChild(item);
+    }
+    if (kinds.activity) legendItem("", "活動時段", "var(--accent)");
+    if (kinds.venue) legendItem("", "場地人潮（活動時間外）", "#f4a58c");
+    if (kinds.closed) {
+      legendItem("crowd-swatch-closed",
+        day.venue ? "未開放" : "未開放・活動時間外無人潮");
+    }
+    legend.appendChild(el("span", null, "柱色：紅＝熱門・黃＝適中・綠＝清幽"));
+    section.appendChild(legend);
+
+    if (est.basis.length) {
+      var basis = el("div", "crowd-basis");
+      est.basis.forEach(function (item) {
+        basis.appendChild(el("span", "crowd-basis-chip", item));
+      });
+      section.appendChild(basis);
+    }
+    section.appendChild(el("p", "crowd-chart-note",
+      "推估非即時人數：依社群分享、活動類型、免費／報名、星期與天氣推估，每根柱為該小時平均。" +
+      timeNote + weatherNote));
+    return section;
+  }
+  function mountDetailChart() {
+    var dialog = document.querySelector(
+      '[role="dialog"][aria-label^="活動介紹："]');
+    if (!dialog) return;
+    var title = dialog.getAttribute("aria-label").slice("活動介紹：".length);
+    var activity = byTitle[title];
+    if (!activity) return;
+    var sheet = dialog.firstElementChild;
+    if (!sheet) return;
+    var sig = title + "|" + now.date + "|" + Math.floor(now.minutes / 5) +
+      "|" + weatherState;
+    var existing = sheet.querySelector(":scope > .crowd-chart");
+    if (existing && existing.getAttribute("data-sig") === sig) return;
+    var chart = buildChart(activity);
+    chart.setAttribute("data-sig", sig);
+    if (existing) { existing.replaceWith(chart); return; }
+    var dl = sheet.querySelector(":scope > dl");
+    if (dl) sheet.insertBefore(chart, dl);
+    else sheet.appendChild(chart);
+  }
+
+  function refreshAll() {
+    mountBadges();
+    mountSocialLabels();
+    mountFilterChip();
+    mountDetailChart();
+  }
+  var scheduled = false;
+  new MutationObserver(function () {
+    if (scheduled) return;
+    scheduled = true;
+    window.requestAnimationFrame(function () {
+      scheduled = false;
+      refreshAll();
+    });
+  }).observe(document.body, { childList: true, subtree: true });
+
+  refreshAll();
+  fetchWeather();
+  window.setInterval(function () {
+    now = CrowdLib.taipeiNow();
+    refreshAll();
+  }, 30000);
+})();
+
 </script>
 </body>
 </html>
