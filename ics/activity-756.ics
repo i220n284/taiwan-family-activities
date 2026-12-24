@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-756@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+SUMMARY:2027年冬令營－海底「鼓擊」事件（黑手打擊樂團）
+LOCATION:黑手打擊樂團彰化校本部，彰化縣彰化市埔西街62
+ 號
+DESCRIPTION:主辦：黑手打擊樂團\n適合：6～15歲\n時間：09:00
+ -16:00\n費用：7200元/人，早鳥6500元/人\n報名：線上報名\n
+ 來源：才藝課程家長聯盟 https://tuptalent.com.tw/category/lesson
+ /changhua-county/changhua-city/feed/\n全台親子活動地圖 https://i22
+ 0n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://tuptalent.com.tw/category/lesson/changhua-county/changhua-city/
+ feed/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

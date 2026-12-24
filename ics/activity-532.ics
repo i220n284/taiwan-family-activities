@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-532@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:「Prompt: I Am A ________」國立陽明交通大學應用藝術
+ 研究所聯展
+LOCATION:國立陽明交通大學浩然圖書館藝文空間，新竹市東
+ 區大學路1001號
+DESCRIPTION:主辦：國立陽明交通大學\n時間：依藝文空間開
+ 放時間\n費用：不售票，免費參觀\n報名：免報名\n來源
+ ：文化部全國藝文活動資訊系統 https://event.moc.gov.tw/search
+ -2888827.html\n全台親子活動地圖 https://i220n284.github.io/taiwan-
+ family-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://event.moc.gov.tw/search-2888827.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-504@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:新瓦屋【Mr. One Cajon】親子共創 X 木箱鼓講座
+LOCATION:新瓦屋客家文化保存區，新竹縣竹北市文興路一段
+ 123號
+DESCRIPTION:主辦：Mr. One Cajon\n時間：10:00起\n來源：文化部
+ 全國藝文活動資訊系統（全國藝文活動資訊系統）\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

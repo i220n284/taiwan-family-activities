@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-616@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270220
+TRANSP:TRANSPARENT
+SUMMARY:2026光映淡水
+LOCATION:淡水紅毛城、前清淡水關稅務司官邸（小白宮），
+ 新北市淡水區中正路28巷1號
+DESCRIPTION:主辦：新北市立淡水古蹟博物館\n時間：假日攤
+ 位10:30-17:30\n費用：門票80元，市民及未滿12歲等免票\n報
+ 名：工作坊依公告報名\n來源：新北市觀光旅遊網 https://
+ newtaipei.travel/zh-tw/calendar/detail/4155\n全台親子活動地圖 http
+ s://i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://newtaipei.travel/zh-tw/calendar/detail/4155
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

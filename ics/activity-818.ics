@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-818@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:三重台北橋親子館2027年1月課程
+LOCATION:新北市三重台北橋公共托育中心親子館，新北市三
+ 重區（三重台北橋親子館）
+DESCRIPTION:主辦：新北市三重台北橋公共托育中心親子館\n
+ 來源：@childcare02_ https://www.instagram.com/p/Dg859ktjRx3/\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.instagram.com/p/Dg859ktjRx3/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-752@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:彰化縣立鹿鳴國中第十三屆音樂班成果發表會
+LOCATION:員林演藝廳表演廳，彰化縣員林市員林大道二段99
+ 號
+DESCRIPTION:主辦：彰化縣立鹿鳴國民中學\n時間：14:00-16:30
+ ，13:30開始入場\n費用：免票自由入場\n報名：免票自由
+ 入場\n來源：彰化縣文化局表演活動頁 https://www.bocach.gov.
+ tw/News_Content.aspx?n=91&s=55133\n全台親子活動地圖 https://i220n2
+ 84.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://www.bocach.gov.tw/News_Content.aspx?n=91&s=55133
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

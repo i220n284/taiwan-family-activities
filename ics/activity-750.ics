@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-750@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:走讀半線・穿越文學地景《鹿港場次》
+LOCATION:鹿港藝文館（公會堂）集合，步行走讀鹿港老街，
+ 彰化縣鹿港鎮（鹿港藝文館（公會堂）集合，步行走讀
+ 鹿港老街）
+DESCRIPTION:主辦：彰化縣文化局\n時間：14:00-16:00，13:50集合
+ \n費用：不售票\n報名：線上報名，額滿為止\n來源：彰
+ 化縣文化局 https://www.bocach.gov.tw/News_Content.aspx?n=19&sms=9967&
+ s=54702\n全台親子活動地圖 https://i220n284.github.io/taiwan-family
+ -activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.bocach.gov.tw/News_Content.aspx?n=19&sms=9967&s=54702
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

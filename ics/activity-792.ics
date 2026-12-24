@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-792@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:2027紅瓦文化祭春節活動-狂歡馬戲遊樂場
+LOCATION:歸仁仁壽宮廟埕，臺南市歸仁區（歸仁仁壽宮廟埕
+ ）
+DESCRIPTION:主辦：臺南市政府文化局\n時間：19:00\n報名：依
+ 主辦公告\n來源：臺南市政府文化局 http://culture.tainan.gov.
+ tw/active/Details?Parser=99\,3\,31\,\,\,\,25590\n全台親子活動地圖 
+ https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:http://culture.tainan.gov.tw/active/Details?Parser=99,3,31,,,,25590
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

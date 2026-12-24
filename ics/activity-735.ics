@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-735@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:2027趴趴熊親子電影院
+LOCATION:臺中市立圖書館霧峰以文分館1樓兒童室，臺中市
+ 霧峰區（臺中市立圖書館霧峰以文分館1樓兒童室）
+DESCRIPTION:主辦：臺中市立圖書館霧峰以文分館\n時間：各
+ 場13:30-15:30\n費用：非售票活動\n報名：未明載\n來源：臺
+ 中市政府文化局藝文活動查詢 https://activity.culture.taichung.
+ gov.tw/activites/index-1.asp?id=160839\n全台親子活動地圖 https://i
+ 220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://activity.culture.taichung.gov.tw/activites/index-1.asp?id=16083
+ 9
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

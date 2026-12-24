@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-471@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:從前從前－繪說童話郵票特展
+LOCATION:郵政博物館，臺北市中正區重慶南路2段45號
+DESCRIPTION:主辦：郵政博物館\n時間：09:00起\n來源：文化部
+ 全國藝文活動資訊系統（全國藝文活動資訊系統） https:/
+ /museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&c
+ ontrol_type=page&ne\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=15254
+ 02172794&control_type=page&ne
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

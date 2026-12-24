@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-702@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270211
+TRANSP:TRANSPARENT
+SUMMARY:蔗裡有村光・建國眷村甜味時光漫遊
+LOCATION:虎尾建國眷村文化園區，雲林縣虎尾鎮建國一村55
+ 號
+DESCRIPTION:主辦：虎尾建國眷村文化園區\n時間：各場14:30-1
+ 5:30\n費用：免費參加\n報名：線上報名，每場30人\n來源
+ ：慢遊雲林 https://tour.yunlin.gov.tw/main/modules/MySpace/BlogList.p
+ hp?sn=yunlin&cn=ZC10366913\n全台親子活動地圖 https://i220n284.gith
+ ub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://tour.yunlin.gov.tw/main/modules/MySpace/BlogList.php?sn=yunlin&
+ cn=ZC10366913
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

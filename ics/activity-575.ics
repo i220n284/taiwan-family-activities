@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-575@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:東潮光年・東港跨年晚會
+LOCATION:大鵬灣賽車場，屏東縣東港鎮大鵬灣賽車場
+DESCRIPTION:主辦：東港跨年晚會主辦單位\n時間：12/31晚間
+ 至翌日凌晨\n費用：免費\n來源：Gliserland（彙整） https://
+ www.gliserland.com/1-1%e3%80%811-2%e3%80%811-3-%e5%b1%8f%e6%9d%b1%e9%80%b1
+ %e6%9c%ab%e6%b4%bb%e5%8b%95%ef%bd%9c2027%e5%85%83%e6%97%a6%e9%80%a3%e5%81%
+ 87%e3%80%81%e5%b1%8f%e6%9d%b1%e8%81%96%e8%aa%95%e7%87%88%e6%b5%b7/\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.gliserland.com/1-1%e3%80%811-2%e3%80%811-3-%e5%b1%8f%e6%9d%
+ b1%e9%80%b1%e6%9c%ab%e6%b4%bb%e5%8b%95%ef%bd%9c2027%e5%85%83%e6%97%a6%e9%8
+ 0%a3%e5%81%87%e3%80%81%e5%b1%8f%e6%9d%b1%e8%81%96%e8%aa%95%e7%87%88%e6%b5%
+ b7/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

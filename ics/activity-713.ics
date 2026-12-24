@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-713@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:2026嘉義家將藝術節－裝將ē囡仔主題展
+LOCATION:嘉義市立博物館一樓簡報室前廳，嘉義市東區忠孝
+ 路275-1號
+DESCRIPTION:主辦：嘉義市政府文化局\n時間：週二至週日09:0
+ 0-17:00，週一休館\n費用：未載明\n來源：非池中藝術網 ht
+ tps://artemperor.tw/focus/7506\n全台親子活動地圖 https://i220n284.
+ github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://artemperor.tw/focus/7506
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

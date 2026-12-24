@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-522@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:桃園文學館「閱讀好食光」12月親子繪本故事時間
+LOCATION:桃園文學館・閱食小屋，桃園市桃園區忠孝街11號
+DESCRIPTION:主辦：桃園市政府文化局桃園文學館\n適合：3-7
+ 歲親子\n時間：10:30-11:30\n費用：依官網公告\n報名：事先
+ 報名，名額有限\n來源：桃園文學館 https://tylm.tycg.gov.tw/t
+ ylm/wSite/ct?ctNode=38190&detail=2c94830da1a08a8301a262f0b501006b&mp=1&xIt
+ em=CAL_2c94830da1a08a8301a262f0b501006b\n全台親子活動地圖 https://
+ i220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://tylm.tycg.gov.tw/tylm/wSite/ct?ctNode=38190&detail=2c94830da1a0
+ 8a8301a262f0b501006b&mp=1&xItem=CAL_2c94830da1a08a8301a262f0b501006b
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

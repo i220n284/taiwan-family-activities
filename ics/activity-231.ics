@@ -5,19 +5,22 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-231@i220n284.github.io
-DTSTAMP:20261217T090253Z
+DTSTAMP:20261224T150828Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
 SUMMARY:浮世逍遙遊：時空行者蔡志忠的藝與道特展
 LOCATION:彰化縣立美術館1、3樓，彰化縣彰化市卦山路3號
 GEO:24.07747;120.54582
-DESCRIPTION:主辦：彰化縣立美術館\n時間：週二至週日09:00
- –17:00\n費用：官方未列票價\n來源：活動資訊 https://www.l
- inego.me/news/6802\n全台親子活動地圖 https://i220n284.github.io/ta
- iwan-family-activities/\n出發前請再確認主辦公告的時間、地
- 點與報名狀態。
-URL:https://www.linego.me/news/6802
+DESCRIPTION:主辦：彰化縣文化局\n時間：週二至週日09:00-17:0
+ 0；除夕休館\n費用：官方未列票價\n報名：自由參觀；導
+ 覽活動另依公告\n來源：彰化縣政府全球資訊網 https://www
+ .chcg.gov.tw/ch2/newsdetail.aspx?bull_id=443149&utm_source=website&utm_med
+ ium=index&utm_campaign=news01\n全台親子活動地圖 https://i220n284.g
+ ithub.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://www.chcg.gov.tw/ch2/newsdetail.aspx?bull_id=443149&utm_source=w
+ ebsite&utm_medium=index&utm_campaign=news01
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

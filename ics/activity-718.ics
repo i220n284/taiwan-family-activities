@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-718@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270210
+TRANSP:TRANSPARENT
+SUMMARY:山杉市集尋福記（檜意森活村）
+LOCATION:檜意森活村，嘉義市東區共和路356巷3號
+DESCRIPTION:主辦：山杉市集\n時間：時段未載明\n費用：未
+ 載明\n來源：台灣最新文創市集twmarket市集查詢 https://www.
+ twmarket.tw/vendor/market-category-query/\n全台親子活動地圖 https:
+ //i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://www.twmarket.tw/vendor/market-category-query/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

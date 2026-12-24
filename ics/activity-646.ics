@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-646@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:花蓮花海季
+LOCATION:新城至台11丙線、台9線沿線休耕農田，花蓮縣新城
+ 鄉台9線沿線
+DESCRIPTION:主辦：花蓮縣政府\n時間：全日\n費用：免費參
+ 觀\n來源：東區觀光圈 https://east.taiwan.net.tw/zh-tw/new/6968\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://east.taiwan.net.tw/zh-tw/new/6968
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-811@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027迎晨曦—北竿壁山迎新年
+LOCATION:北竿壁山觀景平台，連江縣北竿鄉壁山觀景平台
+DESCRIPTION:主辦：交通部觀光署馬祖國家風景區管理處\n時
+ 間：06:00接駁、06:30活動、07:25健行下山、08:00塘岐運動場
+ 升旗\n報名：大聲公迎晨曦線上報名限30名，餘額現場報
+ 名\n來源：yes新聞（商傳媒） https://sunmedia.tw/news/collaborat
+ ive/SjPLoekVCmOMWNZC8Ajui0z8PJ05rZgMz7apeDrT9i9MxGeGpEsSBxCrjQjiYN9\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://sunmedia.tw/news/collaborative/SjPLoekVCmOMWNZC8Ajui0z8PJ05rZgM
+ z7apeDrT9i9MxGeGpEsSBxCrjQjiYN9
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

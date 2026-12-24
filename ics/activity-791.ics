@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-791@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+TRANSP:TRANSPARENT
+SUMMARY:「阿嬤的超大碗粿」闖關趣
+LOCATION:劉啟祥美術紀念館，臺南市柳營區中山西路3段112
+ 號
+DESCRIPTION:主辦：新營文化中心\n適合：6-12歲\n時間：13:30-1
+ 5:30\n報名：2027-01-01 09:00至01-23 23:55線上報名\n來源：臺南
+ 市政府文化局新營文化中心 https://xinying-culture.tainan.gov.tw
+ /index.php?inter=apply&id=156\n全台親子活動地圖 https://i220n284.g
+ ithub.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://xinying-culture.tainan.gov.tw/index.php?inter=apply&id=156
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

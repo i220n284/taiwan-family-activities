@@ -1,12 +1,25 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//taiwan-family-activities//ZH
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-160@i220n284.github.io
-DTSTAMP:20261218T003000Z
+DTSTAMP:20261224T150828Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
 SUMMARY:岡山醒村「眾神聖誕」
-URL:https://i220n284.github.io/taiwan-family-activities/
+LOCATION:岡山醒村，高雄市岡山區醒路88號
+GEO:22.78398;120.28503
+DESCRIPTION:主辦：高雄市政府文化局\n時間：14:00–20:00\n來
+ 源：高雄市政府文化局 Facebook https://www.facebook.com/khccultur
+ e/posts/pfbid02FNWKvZW9u8Kx9RjPEUiAprZGsVVEZffkGhs6aY7cVw6DYU7irfj7xEYuBsJ
+ fMcWml\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-
+ activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.facebook.com/khcculture/posts/pfbid02FNWKvZW9u8Kx9RjPEUiApr
+ ZGsVVEZffkGhs6aY7cVw6DYU7irfj7xEYuBsJfMcWml
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

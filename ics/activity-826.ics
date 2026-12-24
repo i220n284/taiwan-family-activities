@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-826@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:九如鄉二手聖誕嘉年華
+LOCATION:九如運動公園，屏東縣九如鄉（九如運動公園）
+DESCRIPTION:主辦：主辦未確認\n來源：屏東新聞 PT News https:/
+ /www.facebook.com/reel/1892239845531234/\n全台親子活動地圖 https:/
+ /i220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/reel/1892239845531234/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

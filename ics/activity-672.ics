@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-672@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:第三漁港國際廣場歲末節慶燈飾
+LOCATION:第三漁港國際廣場，澎湖縣馬公市第三漁港國際廣
+ 場
+DESCRIPTION:主辦：澎湖縣政府\n時間：夜間亮燈（以現場為
+ 準）\n來源：蕃新聞（說新聞） https://n.yam.com/Article/202612
+ 04251589\n全台親子活動地圖 https://i220n284.github.io/taiwan-famil
+ y-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://n.yam.com/Article/20261204251589
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

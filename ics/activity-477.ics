@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-477@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:吳肇勳書法館展覽
+LOCATION:鹿港鎮（彰化縣）=，彰化縣鹿港鎮
+DESCRIPTION:主辦：彰化縣文化局\n時間：09:30起\n來源：文化
+ 部全國藝文活動資訊系統（全國藝文活動資訊系統） http
+ s://culture.bocach.gov.tw/portfolio/\n全台親子活動地圖 https://i22
+ 0n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://culture.bocach.gov.tw/portfolio/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-558@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20280101
+TRANSP:TRANSPARENT
+SUMMARY:賽夏族文化器物常設展
+LOCATION:苗栗縣賽夏族民俗文物館，苗栗縣南庄鄉東河村16
+ 鄰向天湖25號
+DESCRIPTION:主辦：苗栗縣政府原住民族及族群發展處\n時間
+ ：依館方開放時間\n費用：全票30元，團體20元，優待10元
+ \n報名：購票入場\n來源：文化部全國藝文活動資訊系統 
+ https://event.moc.gov.tw/search-2896783.html\n全台親子活動地圖 htt
+ ps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2896783.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-497@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:歷史建築旗山車站–糖鐵故事館常設展
+LOCATION:旗山車站(原旗山驛)，高雄市旗山區007鄰中山路1號
+GEO:22.8846224;120.4819792
+DESCRIPTION:主辦：高雄市政府文化局\n時間：10:00起\n費用：
+ --+30\n來源：文化部全國藝文活動資訊系統（全國藝文活
+ 動資訊系統）\n全台親子活動地圖 https://i220n284.github.io/ta
+ iwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

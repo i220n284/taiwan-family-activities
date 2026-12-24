@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-406@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:生活工藝館-漆藝DIY手作體驗
+LOCATION:國立臺灣工藝研究發展中心（臺灣工藝文化園區）
+ ，南投縣草屯鎮中正路573號
+GEO:23.9807747;120.6918567
+DESCRIPTION:主辦：國立臺灣工藝研究發展中心\n時間：09:30
+ 起\n費用：韶光拂葉－4吋點心盤+200\;一生愉筷－天然漆
+ 筷+300\;赤誠相守－根來塗項鍊+300\;漆溜溜球+600\;妙染華
+ 彩－美扇+250\;古琴紙鎮+300\;妙染華彩－漂\n來源：文化部
+ 全國藝文活動資訊系統（全國藝文活動資訊系統） https:/
+ /event.culture.tw/mocweb/reg/NTCRI/Index.init.ctr?openExternalBrowser=1\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.culture.tw/mocweb/reg/NTCRI/Index.init.ctr?openExternalBr
+ owser=1
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

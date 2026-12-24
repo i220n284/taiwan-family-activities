@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-442@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:公館鄉立圖書館收藏（典藏）常設展
+LOCATION:苗栗縣公館鄉立圖書館，苗栗縣公館鄉館中村8鄰
+ 宮前路6-1號
+DESCRIPTION:主辦：苗栗縣公館鄉公所\n時間：08:30起\n來源：
+ 文化部全國藝文活動資訊系統（全國藝文活動資訊系統
+ ） https://www.facebook.com/kungkuanbooks\n全台親子活動地圖 https
+ ://i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/kungkuanbooks
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

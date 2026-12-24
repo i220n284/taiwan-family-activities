@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-834@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:好識集科教館親子生活假日市集
+LOCATION:國立臺灣科學教育館，臺北市士林區士商路189號
+DESCRIPTION:主辦：好識集\n適合：親子家庭\n時間：10:00-17:00
+ \n來源：好識集 Facebook https://www.facebook.com/TWgoodmarket/posts/
+ pfbid035wup8Pzb1jynx7sQ5QnBCwhgrzgrsiQDim2QpB7LVtioyX919vNiRjEpwjXeuKPkl\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/TWgoodmarket/posts/pfbid035wup8Pzb1jynx7sQ5QnB
+ CwhgrzgrsiQDim2QpB7LVtioyX919vNiRjEpwjXeuKPkl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

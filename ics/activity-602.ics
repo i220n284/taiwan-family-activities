@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-602@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:山海農村派對｜農村集章・漫遊花蓮
+LOCATION:大農大富平地森林園區，花蓮縣光復鄉農場路31號
+DESCRIPTION:主辦：農業部農村發展及水土保持署花蓮分署\n
+ 時間：10:30-16:00\n費用：市集消費另計，部分體驗須預約\
+ n報名：部分體驗ACCUPASS報名\n來源：農業易遊網 https://ezg
+ o.ardswc.gov.tw/zh-tw/event/5593/\n全台親子活動地圖 https://i220n2
+ 84.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://ezgo.ardswc.gov.tw/zh-tw/event/5593/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

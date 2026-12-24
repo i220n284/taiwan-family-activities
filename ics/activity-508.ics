@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-508@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:篳路藍縷．大埔城故事多｜埔里社廳設治150年紀念
+ 主題特展
+LOCATION:國立暨南國際大學圖書館，南投縣埔里鎮大學路500
+ 號
+GEO:23.9511431;120.9306649
+DESCRIPTION:主辦：南投縣埔里鎮公所、南投縣埔里鎮民代表
+ 會\n時間：09:00起\n來源：文化部全國藝文活動資訊系統
+ （全國藝文活動資訊系統） https://www.lib.ncnu.edu.tw/index.php
+ /tw/?fbclid=IwAR31wf7246eQMyBN4erTdYwfb4mC-0Trdib-kfTXSmN1kUqjxyLXIVAmfr0\
+ n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activit
+ ies/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.lib.ncnu.edu.tw/index.php/tw/?fbclid=IwAR31wf7246eQMyBN4erT
+ dYwfb4mC-0Trdib-kfTXSmN1kUqjxyLXIVAmfr0
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

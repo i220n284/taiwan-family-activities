@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-587@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:醜小鴨故事劇場（12月份）羅東場
+LOCATION:羅東鎮立圖書館李科永紀念圖書館兒童閱覽室，宜
+ 蘭縣羅東鎮純精路一段88號
+DESCRIPTION:主辦：宜蘭縣政府文化局\n時間：10:00-11:00\n費用
+ ：不售票\n來源：全國藝文活動資訊系統網 https://event.moc
+ .gov.tw/search-2892198.html\n全台親子活動地圖 https://i220n284.git
+ hub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2892198.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

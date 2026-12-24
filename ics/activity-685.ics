@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-685@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:歡樂聖誕香蕉派（連江縣親子館）
+LOCATION:連江縣托育資源中心（親子館），連江縣南竿鄉353
+ 之5號一樓
+GEO:26.154839;119.951063
+DESCRIPTION:主辦：連江縣政府民政社會處（唐氏症基金會經
+ 營）\n適合：3-6歲\n時間：15:00-16:00\n報名：親子e起來線
+ 上報名（活動前7天開放）\n來源：連江縣托育資源中心-
+ 親子館 https://www.facebook.com/permalink.php?story_fbid=pfbid0U3okCXUx
+ hAz2c5re4fqNJBpLxfQaaDYT54jBdo9kNUpraZ6fRhFgxk5fKhF5TkiJl&id=6156407086225
+ 8\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activ
+ ities/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid0U3okCXUxhAz2c5r
+ e4fqNJBpLxfQaaDYT54jBdo9kNUpraZ6fRhFgxk5fKhF5TkiJl&id=61564070862258
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

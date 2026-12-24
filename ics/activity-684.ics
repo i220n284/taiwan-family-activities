@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-684@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20270227
+TRANSP:TRANSPARENT
+SUMMARY:尋找風獅爺APP集章活動
+LOCATION:金門各鄉鎮風獅爺據點，金門縣各鄉鎮風獅爺據點
+DESCRIPTION:主辦：金門縣政府\n來源：金門觀光旅遊網 https:
+ //www.kinmen.travel/zh-tw/event-calendar/download?id=2027\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.kinmen.travel/zh-tw/event-calendar/download?id=2027
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

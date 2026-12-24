@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-635@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:永晝海濱美術館 陳則瑋個展《炒麵的料可以直接用
+ 來炒飯嗎？》
+LOCATION:SPACE MOOR 永晝海濱美術館，基隆市中正區正濱路一
+ 帶
+DESCRIPTION:主辦：永晝海濱美術館\n來源：Gliserland https://www
+ .gliserland.com/12-25%e3%80%8112-26%e3%80%8112-27-%e5%9f%ba%e9%9a%86%e9%80
+ %b1%e6%9c%ab%e6%b4%bb%e5%8b%95%ef%bd%9c%e8%81%96%e8%aa%95%e7%af%80%e9%80%a
+ 3%e5%81%87%e3%8017%e5%85%ac%e5%b0%ba%e8%81%96%e8%aa%95%e6%a8%b9/\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.gliserland.com/12-25%e3%80%8112-26%e3%80%8112-27-%e5%9f%ba%
+ e9%9a%86%e9%80%b1%e6%9c%ab%e6%b4%bb%e5%8b%95%ef%bd%9c%e8%81%96%e8%aa%95%e7
+ %af%80%e9%80%a3%e5%81%87%e3%8017%e5%85%ac%e5%b0%ba%e8%81%96%e8%aa%95%e6%a8
+ %b9/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

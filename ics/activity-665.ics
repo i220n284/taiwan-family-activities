@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-665@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:南寮社區「雞母狗捏捏樂」冬季農村小旅行（12/26
+ 場）
+LOCATION:南寮社區活動中心，澎湖縣湖西鄉南寮村121-5號
+DESCRIPTION:主辦：澎湖縣政府旅遊處\n時間：09:00-11:00\n費用
+ ：每人NT$200\n報名：線上報名（Like澎湖活動網站）\n來源
+ ：食農教育資訊整合平臺（轉載縣府訊息） https://fae.moa.
+ gov.tw/theme_data.php?id=34787&sub_theme=event_info&theme=news\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://fae.moa.gov.tw/theme_data.php?id=34787&sub_theme=event_info&the
+ me=news
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

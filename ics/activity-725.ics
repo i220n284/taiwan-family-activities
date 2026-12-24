@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-725@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:2026台中好聖誕
+LOCATION:市民廣場，臺中市西區（市民廣場）
+DESCRIPTION:主辦：臺中市政府民政局、台中市教會發展策略
+ 聯盟協會\n時間：12/24 17:00起市集；12/25-27連假持續展出\n
+ 費用：未明載\n報名：未明載\n來源：臺中市政府全球資
+ 訊網 https://www.taichung.gov.tw/8868/8872/9962/3431854\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.taichung.gov.tw/8868/8872/9962/3431854
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

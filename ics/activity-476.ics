@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-476@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260129
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:VR沉浸探險【消失的法老】
+LOCATION:臺南市奇美博物館，臺南市仁德區文華路二段66號
+DESCRIPTION:主辦：奇美博物館\n時間：09:30起\n費用：VR線上
+ 票+680\;全票 +800\;優惠票+750\n來源：文化部全國藝文活動
+ 資訊系統（全國藝文活動資訊系統） https://www.chimeimuseum.
+ org/event/691aeece01a23\n全台親子活動地圖 https://i220n284.github.
+ io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.chimeimuseum.org/event/691aeece01a23
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-499@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:東區林森圖書館｜生態攝影常設展
+LOCATION:臺南市東區林森圖書館，臺南市東區林森路二段46
+ 號
+DESCRIPTION:主辦：臺南市東區林森圖書館\n時間：09:00起\n來
+ 源：文化部全國藝文活動資訊系統（全國藝文活動資訊
+ 系統） https://www.facebook.com/profile.php?id=100064371172026\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/profile.php?id=100064371172026
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

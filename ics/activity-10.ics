@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-10@i220n284.github.io
-DTSTAMP:20261217T090253Z
+DTSTAMP:20261224T150828Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
@@ -13,15 +13,12 @@ SUMMARY:阮ê海海人生－臺韓海洋文化交流特展
 LOCATION:新北市立十三行博物館第一特展廳，新北市八里區
  博物館路200號
 GEO:25.157;121.40501
-DESCRIPTION:主辦：新北市立十三行博物館\n適合：親子共賞\
- n時間：開放時間與休館日依館方公告\n費用：含在博物
- 館門票內（票價以官網為準）\n報名：直接入館\n來源：
- 新北市立十三行博物館官網 https://www.sshm.ntpc.gov.tw/xmdoc/co
- nt?xsmsid=0G244541084921596757&sid=0Q073555972184555288\n全台親子活
- 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
- 請再確認主辦公告的時間、地點與報名狀態。
-URL:https://www.sshm.ntpc.gov.tw/xmdoc/cont?xsmsid=0G244541084921596757&sid
- =0Q073555972184555288
+DESCRIPTION:主辦：新北市立十三行博物館\n適合：博物館門
+ 票另計\n來源：中央社訊息平台 https://www.cna.com.tw/postwrite
+ /chi/453287\n全台親子活動地圖 https://i220n284.github.io/taiwan-fa
+ mily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://www.cna.com.tw/postwrite/chi/453287
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

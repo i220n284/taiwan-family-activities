@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-505@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:2026年12月【埔鹽鄉立圖書館-主題書展】
+LOCATION:彰化縣埔鹽鄉立圖書館，彰化縣埔鹽鄉員鹿路2段60
+ 號
+DESCRIPTION:主辦：彰化縣埔鹽鄉立圖書館、彰化縣埔鹽鄉公
+ 所\n時間：09:00起\n來源：文化部全國藝文活動資訊系統
+ （全國藝文活動資訊系統） https://www.facebook.com/PuyanLibrary
+ \n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activi
+ ties/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.facebook.com/PuyanLibrary
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

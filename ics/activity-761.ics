@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-761@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:2026水里浪潮歲末演唱會
+LOCATION:水里入口公園，南投縣水里鄉水里入口公園
+DESCRIPTION:主辦：南投縣水里鄉公所\n時間：12月26日16:00-22:
+ 00，演唱會19:00開始\n費用：洽主辦單位\n報名：洽主辦單
+ 位\n來源：高樹鄉公所轉知南投縣水里鄉公所活動 https://
+ www.pthg.gov.tw/towngto/News_Content.aspx?n=9DB3244D31F05135&s=E4032EAA579
+ 7EDE6\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-a
+ ctivities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.pthg.gov.tw/towngto/News_Content.aspx?n=9DB3244D31F05135&s=
+ E4032EAA5797EDE6
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

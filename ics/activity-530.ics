@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-530@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:《靈魂的回聲：慈悲的符號》
+LOCATION:新竹市美術館，新竹市東區中央路116號
+DESCRIPTION:主辦：新竹市政府（新竹市文化局、新竹市美術
+ 館承辦）\n時間：09:00-17:00，週一休館\n費用：依館方公
+ 告\n報名：免報名\n來源：新竹市文化局 https://culture.hccg.
+ gov.tw/ch/home.jsp?id=9&parentpath=0\,1&mcustomize=activity_view.jsp&datas
+ erno=202610220002&toolsflag=Y\n全台親子活動地圖 https://i220n284.g
+ ithub.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://culture.hccg.gov.tw/ch/home.jsp?id=9&parentpath=0,1&mcustomize=
+ activity_view.jsp&dataserno=202610220002&toolsflag=Y
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

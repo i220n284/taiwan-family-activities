@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-414@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:第三特展室（兒童館）：客庄遊樂去－探索客庄生
+ 活智慧及節慶生活
+LOCATION:臺灣客家文化館（客家委員會客家文化發展中心）
+ ，苗栗縣銅鑼鄉銅科南路6號
+GEO:24.4663812;120.7645055
+DESCRIPTION:主辦：客家委員會客家文化發展中心\n時間：09:0
+ 0起\n來源：文化部全國藝文活動資訊系統（全國藝文活
+ 動資訊系統） https://thcdc.hakka.gov.tw/1241/1258/7372/8011/post\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://thcdc.hakka.gov.tw/1241/1258/7372/8011/post
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

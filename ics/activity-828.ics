@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-828@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:頭城親子館2027年1月活動
+LOCATION:頭城親子館，宜蘭縣頭城鎮復興路145號
+DESCRIPTION:主辦：頭城親子館\n來源：頭城親子館 https://www.
+ facebook.com/TouChenPCC/posts/pfbid034UcjrQdJSV4gptA4XRs7KmDoCtdYgiVWrZ3V2
+ 9miL256chqtCDBWbPkXYYJt6vFjl\n全台親子活動地圖 https://i220n284.gi
+ thub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://www.facebook.com/TouChenPCC/posts/pfbid034UcjrQdJSV4gptA4XRs7Km
+ DoCtdYgiVWrZ3V29miL256chqtCDBWbPkXYYJt6vFjl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

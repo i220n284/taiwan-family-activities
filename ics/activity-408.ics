@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-408@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:生活工藝館-植物染DIY手作體驗
+LOCATION:國立臺灣工藝研究發展中心（臺灣工藝文化園區）
+ ，南投縣草屯鎮中正路573號
+GEO:23.9807747;120.6918567
+DESCRIPTION:主辦：國立臺灣工藝研究發展中心\n時間：09:30
+ 起\n費用：柿汁刷染小手帕29*28公分+150\;柿汁刷染收納小
+ 袋19*23公分+200\;植物染收納小袋19*23公分+250\;植物染棉襪+
+ 250\;植物染43*43公分手帕\n來源：文化部全國藝文活動資
+ 訊系統（全國藝文活動資訊系統） https://event.culture.tw/moc
+ web/reg/NTCRI/Index.init.ctr?openExternalBrowser=1\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://event.culture.tw/mocweb/reg/NTCRI/Index.init.ctr?openExternalBr
+ owser=1
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-748@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:2026彰化閱讀節－半線拾光・縣圖新開章
+LOCATION:彰化縣立圖書館，彰化縣彰化市中山路二段500號
+DESCRIPTION:主辦：彰化縣文化局\n時間：依各子活動公告\n
+ 費用：官方未列票價\n報名：依各子活動公告\n來源：彰
+ 化縣文化局 https://www.bocach.gov.tw/News_Content.aspx?n=19&sms=9967&
+ s=54702\n全台親子活動地圖 https://i220n284.github.io/taiwan-family
+ -activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.bocach.gov.tw/News_Content.aspx?n=19&sms=9967&s=54702
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-673@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:海風．印記：來自島嶼的ECO藝術宣言—迎風藝術群
+ 多媒材創作展
+LOCATION:國立澎湖科技大學圖資館1樓藝文中心，澎湖縣馬
+ 公市六合路300號
+DESCRIPTION:主辦：國立澎湖科技大學\n來源：元智大學公告
+ （轉知） https://announce.yzu.edu.tw/index.php/tw/ch/hs-202611261408-0
+ 3\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activ
+ ities/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://announce.yzu.edu.tw/index.php/tw/ch/hs-202611261408-03
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

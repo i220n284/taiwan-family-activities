@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-757@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:2027南投燈會
+LOCATION:場地待官方完整公告，南投縣南投市（詳細場地待
+ 官方公告）
+DESCRIPTION:主辦：南投縣政府\n時間：預計2027年1月30日至2
+ 月21日\n費用：洽主辦單位\n報名：洽主辦單位\n來源：南
+ 投旅遊網 https://travel.nantou.gov.tw/news-press/%e5%8d%97%e6%8a%95%e8
+ %8a%b1%e5%8d%89%e5%98%89%e5%b9%b4%e8%8f%af12-1%e7%99%bb%e5%a0%b4%ef%bc%81%
+ e8%b3%9e%e6%a2%85%e8%bf%bd%e6%b3%a1%e6%ba%ab%e6%b3%89%e3%80%81%e9%80%a3%e7
+ %ba%8c%e4%b8%89/\n全台親子活動地圖 https://i220n284.github.io/taiw
+ an-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://travel.nantou.gov.tw/news-press/%e5%8d%97%e6%8a%95%e8%8a%b1%e5%
+ 8d%89%e5%98%89%e5%b9%b4%e8%8f%af12-1%e7%99%bb%e5%a0%b4%ef%bc%81%e8%b3%9e%e
+ 6%a2%85%e8%bf%bd%e6%b3%a1%e6%ba%ab%e6%b3%89%e3%80%81%e9%80%a3%e7%ba%8c%e4%
+ b8%89/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-608@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:星塵之眼－看見不一樣的星空特展
+LOCATION:臺北天文館1樓特展室，臺北市士林區基河路363號
+DESCRIPTION:主辦：臺北市立天文科學教育館\n適合：免費參
+ 觀\n費用：True\n來源：臺北旅遊網 https://travel.taipei/zh-tw/a
+ ctivity/details/68431\n全台親子活動地圖 https://i220n284.github.io
+ /taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://travel.taipei/zh-tw/activity/details/68431
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

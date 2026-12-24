@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-753@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027彰化市跨年晚會
+LOCATION:彰化市旭光西路，彰化縣彰化市旭光西路
+DESCRIPTION:主辦：彰化縣政府、彰化市公所\n時間：12/31 19:3
+ 0至翌日01:00\n費用：官方未列票價\n報名：自由參加\n來
+ 源：彰化市公所Facebook https://www.facebook.com/ChanghuaWonderful/p
+ osts/1475519761404986/\n全台親子活動地圖 https://i220n284.github.i
+ o/taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://www.facebook.com/ChanghuaWonderful/posts/1475519761404986/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

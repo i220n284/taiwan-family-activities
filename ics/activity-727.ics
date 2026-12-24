@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-727@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:審計新村「村裡有你｜冬日驚喜開箱計畫」
+LOCATION:審計368新創聚落（審計新村），臺中市西區民生路
+ 368巷2弄12號
+DESCRIPTION:主辦：審計368新創聚落\n時間：每日16:30-21:00點
+ 燈\n費用：造景免費參觀；交換禮物需備399-500元禮物\n報
+ 名：造景免報名；交換禮物線上預約及現場參與\n來源：
+ WalkerLand窩客島（主辦提供資訊） https://www.walkerland.com.tw/
+ subject/view/425977\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.walkerland.com.tw/subject/view/425977
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

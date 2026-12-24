@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-829@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:宜蘭親子館暨培力中心2027年1月活動
+LOCATION:宜蘭縣宜蘭親子館暨培力中心，宜蘭縣宜蘭市（宜
+ 蘭親子館暨培力中心）
+DESCRIPTION:主辦：宜蘭縣宜蘭親子館暨培力中心\n來源：宜
+ 蘭縣宜蘭親子館暨培力中心 https://www.facebook.com/YILANBrauoPa
+ rentChildCenter/posts/pfbid02xYc421DE5FG9we9p6JDcPmkLH9BbNhcjR6znwstMkz75q
+ 51uD3YKzZv2iiLK4Vh1l\n全台親子活動地圖 https://i220n284.github.io/
+ taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://www.facebook.com/YILANBrauoParentChildCenter/posts/pfbid02xYc42
+ 1DE5FG9we9p6JDcPmkLH9BbNhcjR6znwstMkz75q51uD3YKzZv2iiLK4Vh1l
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

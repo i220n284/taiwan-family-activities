@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-698@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:劍湖山世界2027摩天輪跨年煙火秀・名偵探柯南跨年
+ 夜狂歡
+LOCATION:劍湖山世界主題樂園，雲林縣古坑鄉永光村大湖口
+ 67號
+DESCRIPTION:主辦：劍湖山世界\n時間：跨年晚會晚間登場，2
+ 3:54起888秒大秀\n費用：12/31全日499元，配戴領結或蝴蝶結
+ 399元\n報名：購票入園\n來源：劍湖山世界官網 https://www.
+ janfusun.com.tw/fancyworld.php?lang=tw\n全台親子活動地圖 https://i
+ 220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://www.janfusun.com.tw/fancyworld.php?lang=tw
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

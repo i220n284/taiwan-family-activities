@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-580@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:2026礁溪溫泉燈花季
+LOCATION:礁溪溫泉區迎賓、地景、溫泉、水景廣場，宜蘭縣
+ 礁溪鄉礁溪路五段周邊
+DESCRIPTION:主辦：礁溪鄉公所\n時間：每日18:00-23:00\n費用：
+ 免費參觀\n報名：第二波抽獎2027/1/15-2/15，見真愛趣礁溪
+ 粉專\n來源：礁溪旅遊網 https://jiaoxi-tourism.tw/index.php/zh/ne
+ ws/item/2117-2026\n全台親子活動地圖 https://i220n284.github.io/tai
+ wan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://jiaoxi-tourism.tw/index.php/zh/news/item/2117-2026
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

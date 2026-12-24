@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-485@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:「四面亮麗，八方驚奇」玻璃特展
+LOCATION:台灣玻璃館，彰化縣鹿港鎮鹿工南四路30號
+DESCRIPTION:主辦：台灣玻璃館\n時間：08:00起\n來源：文化部
+ 全國藝文活動資訊系統（全國藝文活動資訊系統） https:/
+ /www.timingjump.com.tw/\n全台親子活動地圖 https://i220n284.github.
+ io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.timingjump.com.tw/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

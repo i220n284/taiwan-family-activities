@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-502@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:「陳千武文學客廳」特色展覽
+LOCATION:臺中市精武圖書館，臺中市北區精武路291之3號
+DESCRIPTION:主辦：臺中市精武圖書館\n時間：08:30起\n來源：
+ 文化部全國藝文活動資訊系統（全國藝文活動資訊系統
+ ） https://www.facebook.com/share/p/1CAKRmn7MY/\n全台親子活動地圖
+  https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/share/p/1CAKRmn7MY/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

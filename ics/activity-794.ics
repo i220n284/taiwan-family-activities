@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-794@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:2026高雄聖誕生活節「聖誕黃金週」
+LOCATION:高雄中央公園，高雄市前金區中央公園（捷運中央
+ 公園站）
+DESCRIPTION:主辦：高雄市政府經濟發展局\n時間：演出約15:0
+ 0-21:10；燈飾17:30-24:00\n費用：免費\n來源：@edbkh https://www.
+ instagram.com/p/Dg9fKSEn2T0/\n全台親子活動地圖 https://i220n284.gi
+ thub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://www.instagram.com/p/Dg9fKSEn2T0/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

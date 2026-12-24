@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-745@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:半線台語說故事列車－鬥陣講台語
+LOCATION:彰化縣立圖書館及全縣26鄉鎮市立圖書館，彰化縣
+ 全縣巡迴（彰化縣立圖書館及全縣26鄉鎮市立圖書館）
+DESCRIPTION:主辦：彰化縣文化局\n時間：各場10:00-12:00或14:30
+ -16:30不等，依場次表\n費用：免費活動\n報名：聽故事不
+ 限名額；DIY手作每場限25名，線上報名\n來源：彰化縣立
+ 圖書館 https://lib.bocach.gov.tw/News_Content.aspx?n=886&s=55298\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://lib.bocach.gov.tw/News_Content.aspx?n=886&s=55298
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

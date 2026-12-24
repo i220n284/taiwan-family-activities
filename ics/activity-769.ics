@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-769@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:阿里山跨年限定「嘉義君」提燈免費發送
+LOCATION:阿里山國家森林遊樂區7-ELEVEN神木門市前，嘉義縣
+ 阿里山鄉阿里山國家森林遊樂區
+DESCRIPTION:主辦：嘉義縣文化觀光局\n時間：13:00–17:00\n費
+ 用：提燈免費領取；阿里山國家森林遊樂區入園費用另
+ 依園區規定\n報名：現場領取，每人限領1組\n來源：中央
+ 社訊息平台（主辦單位新聞稿） https://www.cna.com.tw/postwrit
+ e/chi/453166\n全台親子活動地圖 https://i220n284.github.io/taiwan-f
+ amily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://www.cna.com.tw/postwrite/chi/453166
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

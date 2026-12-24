@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-419@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:西方浪漫．臺灣製造—70年代臺灣瓷偶產業的故事
+LOCATION:苗栗工藝產業研發分館，苗栗縣苗栗市水流娘巷11
+ 鄰8-2號
+GEO:24.5328836;120.8165288
+DESCRIPTION:主辦：苗栗工藝產業研發分館\n時間：09:00起\n來
+ 源：文化部全國藝文活動資訊系統（全國藝文活動資訊
+ 系統） https://event.culture.tw/mocweb/reg/NTCRI/Index.init.ctr?openExt
+ ernalBrowser=1\n全台親子活動地圖 https://i220n284.github.io/taiwan
+ -family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://event.culture.tw/mocweb/reg/NTCRI/Index.init.ctr?openExternalBr
+ owser=1
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

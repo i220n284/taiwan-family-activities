@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-790@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:《歲月剪影》新春特展工作坊-剪一個家的祝福-福
+ 門箋
+LOCATION:新營文化中心，臺南市新營區中正路23號
+DESCRIPTION:主辦：臺南市政府文化局新營文化中心\n適合：
+ 年齡不限，三年級以下需家長全程陪同\n時間：14:00-16:00\
+ n費用：每位100元\n報名：2026-12-31 09:00起線上報名，額滿
+ 截止\n來源：臺南市政府文化局新營文化中心 https://xinyin
+ g-culture.tainan.gov.tw/index.php?inter=activity&did=981\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://xinying-culture.tainan.gov.tw/index.php?inter=activity&did=981
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

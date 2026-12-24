@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-423@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:與稻香共生常態展─台灣穀堡：稻米博物館
+LOCATION:台灣穀堡，彰化縣埤頭鄉彰水路二段526號
+DESCRIPTION:時間：09:00起\n來源：文化部全國藝文活動資訊
+ 系統（全國藝文活動資訊系統） https://www.ricecastle.com.tw/\
+ n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activit
+ ies/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.ricecastle.com.tw/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

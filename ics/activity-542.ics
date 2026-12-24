@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-542@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:新竹縣立總圖書館開館系列親子活動
+LOCATION:新竹縣立總圖書館，新竹縣竹北市自強三路155號
+DESCRIPTION:主辦：新竹縣政府文化局\n時間：各場次依文化
+ 局藝文活動資訊網公告\n費用：依各場次公告\n報名：依
+ 各場次公告\n來源：自由藝文網（縣府新聞稿） https://art
+ .ltn.com.tw/article/breakingnews/5677520\n全台親子活動地圖 https:/
+ /i220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://art.ltn.com.tw/article/breakingnews/5677520
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

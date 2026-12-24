@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-728@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:甜蜜耶誕童樂會
+LOCATION:臺中市港區藝術中心展覽大廳，臺中市清水區忠貞
+ 路21號
+DESCRIPTION:主辦：臺中市港區藝術中心\n時間：12/25-27每日10
+ :30、13:30、15:00演出\n費用：演出未明載；12/12手作500元（
+ 已結束）\n報名：未明載\n來源：臺中市港區藝術中心 htt
+ ps://tcsac.taichung.gov.tw/Activity/Activity_more?id=9529bfdddfd7412ca6699
+ 9d786154e4b\n全台親子活動地圖 https://i220n284.github.io/taiwan-fa
+ mily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://tcsac.taichung.gov.tw/Activity/Activity_more?id=9529bfdddfd7412
+ ca66999d786154e4b
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

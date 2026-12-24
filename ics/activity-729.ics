@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-729@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:2026山谷燈光節・梨山篇
+LOCATION:梨山賓館前廣場、梨山遊客中心周邊，臺中市和平
+ 區（梨山賓館前廣場、梨山遊客中心周邊）
+DESCRIPTION:主辦：交通部觀光署參山國家風景區管理處\n時
+ 間：每日17:00-21:00點燈，每30分鐘一場3分鐘聲光秀\n費用
+ ：燈區免費參觀\n報名：免報名\n來源：交通部觀光署 htt
+ ps://www.tad.gov.tw/m1.aspx?sNo=0044669\n全台親子活動地圖 https://
+ i220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://www.tad.gov.tw/m1.aspx?sNo=0044669
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

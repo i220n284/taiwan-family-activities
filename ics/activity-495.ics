@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-495@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:2026年12月【大城鄉立圖書館-主題書展】
+LOCATION:彰化縣大城鄉立圖書館，彰化縣大城鄉中平路163號
+DESCRIPTION:主辦：彰化縣大城鄉立圖書館、彰化縣大城鄉公
+ 所\n時間：08:30起\n來源：文化部全國藝文活動資訊系統
+ （全國藝文活動資訊系統） https://www.facebook.com/profile.php?
+ id=100067193526955\n全台親子活動地圖 https://i220n284.github.io/ta
+ iwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.facebook.com/profile.php?id=100067193526955
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

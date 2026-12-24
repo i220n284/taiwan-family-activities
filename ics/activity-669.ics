@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-669@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:澎湖縣圖書館12月影片欣賞《金魚媽媽》
+LOCATION:澎湖縣圖書館1樓新知講堂，澎湖縣馬公市中華路23
+ 6-1號
+DESCRIPTION:主辦：澎湖縣公共圖書館\n時間：14:00\n來源：澎
+ 湖縣圖書館 https://www.phlib.nat.gov.tw/wSite/ct?xItem=11410&ctNode=5
+ 231&mp=1\n全台親子活動地圖 https://i220n284.github.io/taiwan-famil
+ y-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.phlib.nat.gov.tw/wSite/ct?xItem=11410&ctNode=5231&mp=1
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

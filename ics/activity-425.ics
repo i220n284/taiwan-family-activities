@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-425@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:蘭大弼根的故事常態展
+LOCATION:彰化基督教醫院，彰化縣彰化市南校街135號
+DESCRIPTION:主辦：彰化基督教醫院\n時間：09:00起\n來源：文
+ 化部全國藝文活動資訊系統（全國藝文活動資訊系統） h
+ ttps://cchhmuseum.org/archive/index.php\n全台親子活動地圖 https://
+ i220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://cchhmuseum.org/archive/index.php
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

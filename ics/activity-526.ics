@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-526@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:繽紛・童心—趙國宗的藝術遊樂園
+LOCATION:台灣創價學會美術館桃園館，桃園市大園區高鐵北
+ 路二段140號7樓
+DESCRIPTION:主辦：台灣創價學會\n時間：週二至週日09:30-17:0
+ 0\n費用：不售票，免費參觀\n報名：免報名\n來源：文化
+ 部全國藝文活動資訊系統 https://event.moc.gov.tw/search-2889135.
+ html\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://event.moc.gov.tw/search-2889135.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

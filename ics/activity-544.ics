@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-544@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:美好新竹・星耀未來～2027大新竹跨年晚會
+LOCATION:新竹縣政府前廣場及縣政六路，新竹縣竹北市光明
+ 六路10號
+DESCRIPTION:主辦：新竹縣政府、新竹市政府\n時間：12/31 19:0
+ 0至1/1 00:30\n費用：免費入場，市集消費自理\n報名：免報
+ 名\n來源：自由時報（縣府新聞稿） https://news.ltn.com.tw/ne
+ ws/life/breakingnews/5678516\n全台親子活動地圖 https://i220n284.gi
+ thub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://news.ltn.com.tw/news/life/breakingnews/5678516
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

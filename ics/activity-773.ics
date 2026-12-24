@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-773@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:史蒂芬・賀夫爵士＋黃俊文《狂歡節》音樂會
+LOCATION:嘉義縣表演藝術中心演藝廳，嘉義縣民雄鄉建國路
+ 二段265號
+DESCRIPTION:主辦：嘉義縣表演藝術中心、國家交響樂團、新
+ 港文教基金會\n適合：建議7歲以上\n時間：14:30–16:00，14
+ :00開放進場\n費用：NT$500–2\,500\n報名：OPENTIX購票\n來源
+ ：OPENTIX兩廳院文化生活 https://www.opentix.life/event/20874657588
+ 74710017\n全台親子活動地圖 https://i220n284.github.io/taiwan-famil
+ y-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.opentix.life/event/2087465758874710017
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

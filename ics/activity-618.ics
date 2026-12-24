@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-618@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:十三行綠時尚假日體驗【指尖上的考古】
+LOCATION:新北市立十三行博物館，新北市八里區博物館路200
+ 號
+DESCRIPTION:主辦：新北市立十三行博物館\n時間：週六、日
+ 及國定假日11:00、14:00、15:30\n費用：每場120元/份，限20人
+ \n報名：現場參加\n來源：timefeed.ai https://timefeed.ai/en/calen
+ dars/cmqiapjj70001m4ug5az0yi06\n全台親子活動地圖 https://i220n284.
+ github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://timefeed.ai/en/calendars/cmqiapjj70001m4ug5az0yi06
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

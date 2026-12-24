@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-483@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:廊道計畫：衍生物（2026）
+LOCATION:新北市美術館，新北市鶯歌區館前路300號
+DESCRIPTION:主辦：新北市美術館\n時間：10:00起\n來源：文化
+ 部全國藝文活動資訊系統（全國藝文活動資訊系統） http
+ s://ntcart.museum/exhibition_content.aspx?id=H2604003\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://ntcart.museum/exhibition_content.aspx?id=H2604003
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

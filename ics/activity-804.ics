@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-804@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:故事達人說故事暨FUN心聽故事（中崙分館115年12月
+ ）
+LOCATION:高雄市立圖書館中崙分館兒童閱覽區，高雄市鳳山
+ 區中崙5路1號
+DESCRIPTION:主辦：高雄市立圖書館總館／中崙分館\n時間：1
+ 0:00-11:00\n費用：不售票\n來源：全國藝文活動資訊系統網
+  https://event.moc.gov.tw/search-2891736.html\n全台親子活動地圖 ht
+ tps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2891736.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

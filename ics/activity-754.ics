@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-754@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:彰南國民運動中心2027冬令運動營暨冬季游泳密集班
+LOCATION:彰南國民運動中心，彰化縣員林市員林大道二段235
+ 號
+DESCRIPTION:主辦：彰南國民運動中心\n適合：國小一至六年
+ 級學童（7-12歲；游泳密集班另設幼兒班及成人班）\n時
+ 間：依梯次與班別\n費用：費用請參閱簡章或洽櫃檯\n報
+ 名：洽彰南國民運動中心一樓櫃檯\n來源：彰化縣社頭國
+ 小全球資訊網轉知 https://stps.chc.edu.tw/posts/6077\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://stps.chc.edu.tw/posts/6077
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

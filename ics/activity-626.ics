@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-626@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:海羊尋友任務（限定IP別針扭蛋）
+LOCATION:基隆微風東岸1F兌換，基隆市仁愛區仁二路236號
+DESCRIPTION:主辦：基隆市文化觀光局\n時間：週六、日14:00-2
+ 0:00\n報名：現場兌換\n來源：基隆市文化觀光局 https://klc
+ tb.klcg.gov.tw/News_Content.aspx?n=7488&s=19216\n全台親子活動地圖 
+ https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://klctb.klcg.gov.tw/News_Content.aspx?n=7488&s=19216
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

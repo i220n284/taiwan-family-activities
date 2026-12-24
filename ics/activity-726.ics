@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-726@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:2026勤美草悟聖誕村
+LOCATION:勤美術館、勤美誠品綠園道、PARK2草悟廣場、草悟
+ 道街區，臺中市西區（勤美術館、勤美誠品綠園道、PARK2
+ 草悟廣場、草悟道街區）
+DESCRIPTION:主辦：勤美草悟生活圈品牌（勤美集團）\n時間
+ ：戶外裝置每日17:00-22:30亮燈（依整理報導）\n費用：戶
+ 外裝置免費；部分展覽/活動另收費\n報名：自由參加，
+ 部分活動依官方公告\n來源：勤美草悟聖誕村官方活動頁
+  https://event.parklanebycmp.com/event/2026parklanechristmas\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.parklanebycmp.com/event/2026parklanechristmas
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

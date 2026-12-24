@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-712@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:2026阮劇團封箱感謝祭「花開的理由」
+LOCATION:嘉義文化創意產業園區 新嘉義座，嘉義市西區書
+ 院里中山路616號O棟2樓大禮堂
+DESCRIPTION:主辦：阮劇團、新嘉義座\n時間：多場次，含12/2
+ 5、12/26免費索票場，依售票頁\n費用：平日全票600元、假
+ 日全票800元，部分場次免費索票\n報名：KKTIX購票/索票\n
+ 來源：KKTIX阮劇團售票頁 https://ourtheatrenet.kktix.cc/events/6sf
+ e4w?utm_content=2026%E5%B0%81%E7%AE%B1%E6%84%9F%E8%AC%9D%E7%A5%AD%E8%B3%BC
+ %E7%A5%A8\n全台親子活動地圖 https://i220n284.github.io/taiwan-fami
+ ly-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://ourtheatrenet.kktix.cc/events/6sfe4w?utm_content=2026%E5%B0%81%
+ E7%AE%B1%E6%84%9F%E8%AC%9D%E7%A5%AD%E8%B3%BC%E7%A5%A8
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

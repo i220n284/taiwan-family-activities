@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-514@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:凝白之境──德化白瓷典藏展
+LOCATION:有章藝術博物館，新北市板橋區大觀路一段59號
+DESCRIPTION:時間：11:00起\n來源：文化部全國藝文活動資訊
+ 系統（社團法人中華八方文化交流協會）\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

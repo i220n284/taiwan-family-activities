@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-782@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:南紡購物中心TOMICA玩聚聖誕樹
+LOCATION:南紡購物中心A2館1F南紡廣場，臺南市東區中華東
+ 路一段366號
+DESCRIPTION:主辦：南紡購物中心\n時間：亮燈時間依商場公
+ 告\n費用：免費參觀\n報名：免報名\n來源：樂活站長 Face
+ book https://www.facebook.com/tainanlohas/posts/1685714636454500\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/tainanlohas/posts/1685714636454500
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-674@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270224
+TRANSP:TRANSPARENT
+SUMMARY:澎湖元宵乞龜趣／廟宇集章活動
+LOCATION:澎湖各參與廟宇（天后宮等），澎湖縣馬公市等各
+ 參與廟宇
+DESCRIPTION:主辦：交通部觀光署澎湖國家風景區管理處、澎
+ 湖縣政府文化局\n來源：自由時報 https://news.ltn.com.tw/news/
+ penghu/breakingnews/5677101\n全台親子活動地圖 https://i220n284.git
+ hub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://news.ltn.com.tw/news/penghu/breakingnews/5677101
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

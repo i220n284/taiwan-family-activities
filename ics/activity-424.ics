@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-424@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:彰化縣縣史常態特展
+LOCATION:彰化縣立圖書館，彰化縣彰化市中山路2段500號
+DESCRIPTION:主辦：彰化縣文化局\n時間：09:00起\n來源：文化
+ 部全國藝文活動資訊系統（全國藝文活動資訊系統） http
+ ://www.bocach.gov.tw/subject/history/index.asp?act_id=4\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:http://www.bocach.gov.tw/subject/history/index.asp?act_id=4
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

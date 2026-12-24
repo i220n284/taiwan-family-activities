@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-533@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:《時光的腳步》徐素霞教授畫展
+LOCATION:李澤藩美術館，新竹市東區林森路57號3樓
+DESCRIPTION:主辦：李澤藩美術館\n時間：10:00-18:00\n費用：不
+ 售票，免費參觀\n報名：免報名\n來源：文化部全國藝文
+ 活動資訊系統 https://event.moc.gov.tw/search-2888844.html\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2888844.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

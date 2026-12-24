@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-403@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:【新北市立圖書館淡水分館】《115年藝文展覽 : 歷
+ 史與文化交融的五樓特展區~大河東去：從滬尾到淡水》
+LOCATION:新北市立圖書館淡水分館，新北市淡水區文化路65
+ 號
+DESCRIPTION:主辦：新北市立圖書館總館\n時間：08:00起\n來源
+ ：文化部全國藝文活動資訊系統（全國藝文活動資訊系
+ 統）\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-
+ activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

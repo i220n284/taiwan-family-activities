@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-338@i220n284.github.io
-DTSTAMP:20261217T090253Z
+DTSTAMP:20261224T150828Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
@@ -17,9 +17,9 @@ DESCRIPTION:主辦：遠雄海洋公園\n適合：2026-11-01 至 12-31「
  待官方查核）\n時間：園區一般 09:30–17:00、15:00 停止售
  票入園（部落格來源，待官網確認）\n費用：購票入園，
  現場全票 990 元、線上全票 899 元等說法來自部落格\n來
- 源：https://evenwang.tw/farglory-ocean-park/\n全台親子活動地圖 h
- ttps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
- 主辦公告的時間、地點與報名狀態。
+ 源： https://evenwang.tw/farglory-ocean-park/\n全台親子活動地圖 
+ https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
 URL:https://evenwang.tw/farglory-ocean-park/
 STATUS:CONFIRMED
 END:VEVENT

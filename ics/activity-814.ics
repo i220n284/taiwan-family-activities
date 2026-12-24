@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-814@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:連江縣春節遊藝活動（大年初一）
+LOCATION:介壽廣場（雨備樂活體育館），連江縣南竿鄉介壽
+ 廣場
+DESCRIPTION:主辦：連江縣政府\n時間：10:00\n來源：馬祖日報
+  https://www.matsu-news.gov.tw/news/article/246786\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://www.matsu-news.gov.tw/news/article/246786
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

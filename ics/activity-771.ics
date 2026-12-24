@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-771@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:116年嘉義縣「嘉課有特色 教育FUN心玩」特色教育博
+ 覽會
+LOCATION:嘉義縣立永慶高級中學，嘉義縣太保市信義二路1
+ 號
+GEO:23.4655694;120.2952806
+DESCRIPTION:主辦：嘉義縣政府\n時間：2027-01-23，詳細時段依
+ 主辦公告\n費用：票價未公布，依主辦公告\n報名：報名
+ 方式依主辦公告\n來源：嘉義縣學校網站（縣府實施計畫
+ 轉知） https://www.lmes.cyc.edu.tw/modules/tadnews/index.php?ncsn=2&nsn
+ =2511\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-a
+ ctivities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.lmes.cyc.edu.tw/modules/tadnews/index.php?ncsn=2&nsn=2511
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

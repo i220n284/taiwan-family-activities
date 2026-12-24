@@ -1,12 +1,26 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//taiwan-family-activities//ZH
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-382@i220n284.github.io
-DTSTAMP:20261218T003000Z
+DTSTAMP:20261224T150828Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
 SUMMARY:115年親職教育聖誕親子嘉年華
-URL:https://i220n284.github.io/taiwan-family-activities/
+LOCATION:南屏國小，宜蘭縣宜蘭市泰山路98號
+GEO:24.75396;121.74264
+DESCRIPTION:主辦：宜蘭縣政府家庭教育中心\n適合：4–6歲
+ 幼兒及家長\n時間：10:00–13:00（09:30報到）\n費用：免費\
+ n報名：現場報名\n來源：南屏國小 Facebook https://www.faceboo
+ k.com/npesgood/posts/pfbid0ZT4DWW8Dhxk9gaorQWJ4EmgNwdS6p8TWsJxdMnENc8pEPa9
+ 4McLAaeqnXE7hmspl\n全台親子活動地圖 https://i220n284.github.io/tai
+ wan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.facebook.com/npesgood/posts/pfbid0ZT4DWW8Dhxk9gaorQWJ4EmgNw
+ dS6p8TWsJxdMnENc8pEPa94McLAaeqnXE7hmspl
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

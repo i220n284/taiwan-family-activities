@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-600@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:年末花流聖誕節
+LOCATION:花蓮文化創意產業園區第19棟，花蓮縣花蓮市中華
+ 路144號
+DESCRIPTION:主辦：花蓮流行音樂AI實驗基地\n時間：週二至
+ 週日10:00-17:00，週一休館；PARTY 12/25 13:30-15:00\n費用：官
+ 方未列票價\n來源：花蓮文化創意產業園區 https://hualien19
+ 13.nat.gov.tw/2026/12/12-19-12-27-%e5%b9%b4%e6%9c%ab%e8%8a%b1%e6%b5%81%e8%
+ 81%96%e8%aa%95%e7%af%80/\n全台親子活動地圖 https://i220n284.github
+ .io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://hualien1913.nat.gov.tw/2026/12/12-19-12-27-%e5%b9%b4%e6%9c%ab%e
+ 8%8a%b1%e6%b5%81%e8%81%96%e8%aa%95%e7%af%80/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

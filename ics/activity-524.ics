@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-524@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:115年12月桃園區童心故事派對
+LOCATION:桃園市立圖書館桃園區各分館，桃園市桃園區縣府
+ 路21號4樓（文化局分館）等
+DESCRIPTION:主辦：桃園市立圖書館\n時間：各分館場次依公
+ 告\n費用：免費\n報名：免報名\n來源：桃園市政府活動
+ 平台 https://typass.tycg.gov.tw/activity/view?uuid=f4fe5a25-d408-442d-92
+ a0-5bdffe528eb3&list=true\n全台親子活動地圖 https://i220n284.githu
+ b.io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://typass.tycg.gov.tw/activity/view?uuid=f4fe5a25-d408-442d-92a0-5
+ bdffe528eb3&list=true
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

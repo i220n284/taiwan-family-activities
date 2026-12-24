@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-650@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:成功親子館《聲音的記憶－音樂陪我們長大》成果
+ 展演
+LOCATION:成功親子館，臺東縣成功鎮周邊
+DESCRIPTION:主辦：臺東縣政府社會處\n適合：0至6歲幼兒家
+ 庭\n時間：依館方公告\n費用：依館方公告\n報名：見成
+ 功親子館粉專\n來源：更生新聞網彙整 https://www.ksnews.com.
+ tw/e/164997\n全台親子活動地圖 https://i220n284.github.io/taiwan-fa
+ mily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://www.ksnews.com.tw/e/164997
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

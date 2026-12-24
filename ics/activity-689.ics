@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-689@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:日月潭街頭藝人表演-車埕文化廣場（116年1月）
+LOCATION:車埕文化廣場，南投縣水里鄉車埕文化廣場
+DESCRIPTION:主辦：交通部觀光署日月潭國家風景區管理處\n
+ 時間：上午場09:00-12:00、下午場13:00-17:00，週三休\n費用
+ ：不售票\n報名：洽主辦單位\n來源：全國藝文活動資訊
+ 系統網 https://event.moc.gov.tw/search-2896162.html\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2896162.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

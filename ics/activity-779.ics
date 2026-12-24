@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-779@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:2027月津港燈節
+LOCATION:月津港親水公園及鹽水歷史街區，臺南市鹽水區橋
+ 南街4號
+DESCRIPTION:主辦：臺南市政府\n時間：預計每日17:30-23:00亮
+ 燈，船屋17:30-22:30\n報名：免報名\n來源：月之美術館2027
+ 月津超新星徵選簡章 https://service825.fcu.edu.tw/infofiles/F_ivqc
+ 5qd0bo169953254.pdf\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://service825.fcu.edu.tw/infofiles/F_ivqc5qd0bo169953254.pdf
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

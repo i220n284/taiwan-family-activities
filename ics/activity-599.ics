@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-599@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:2026花蓮國際石雕藝術季主題特展
+LOCATION:花蓮縣石雕博物館、花蓮美術館，花蓮縣花蓮市文
+ 復路8號、4號
+DESCRIPTION:主辦：花蓮縣文化局\n時間：09:00-17:00\n費用：全
+ 票20元、半票10元，買一館當天可看兩館\n來源：LINE GO彙
+ 整 https://www.linego.me/news/6800\n全台親子活動地圖 https://i220
+ n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6800
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

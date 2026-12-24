@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-590@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:NEW LOOK 2027羅東跨年晚會
+LOCATION:羅東中山公園，宜蘭縣羅東鎮公園路周邊
+DESCRIPTION:主辦：羅東鎮公所\n時間：12/31 21:00起\n費用：免
+ 費入場\n來源：TVBS新聞彙整 https://news.tvbs.com.tw/life/4065996
+ \n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activi
+ ties/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://news.tvbs.com.tw/life/4065996
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

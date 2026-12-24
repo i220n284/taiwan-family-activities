@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-561@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:這個世界有三角形、四邊形和圓形，還有……（內
+ 惟藝術中心親子展廳）
+LOCATION:內惟藝術中心親子展廳，高雄市鼓山區馬卡道路329
+ 號
+DESCRIPTION:主辦：高雄市立美術館\n時間：週二至週日11:00-2
+ 1:00（週一休館）\n費用：不售票\n來源：全國藝文活動資
+ 訊系統網 https://event.moc.gov.tw/search-2872958.html\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2872958.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

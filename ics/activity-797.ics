@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-797@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:SKM Park Outlets高雄草衙 冬日童話世界
+LOCATION:SKM Park Outlets 高雄草衙，高雄市前鎮區中安路1-1號
+DESCRIPTION:主辦：SKM Park Outlets 高雄草衙\n時間：雪花秀每
+ 日14:00-21:30，每30分鐘一場\n費用：免費參觀（樂園設施
+ 另計）\n來源：食尚玩家（彙整） https://supertaste.tvbs.com.t
+ w/travel/362511\n全台親子活動地圖 https://i220n284.github.io/taiwa
+ n-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://supertaste.tvbs.com.tw/travel/362511
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

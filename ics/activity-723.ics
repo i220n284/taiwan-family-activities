@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-723@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:故宮南院「織光顯影：亞洲織品的物質交流與故事
+ 流轉」
+LOCATION:國立故宮博物院南部院區 S304，嘉義縣太保市故宮
+ 大道888號
+GEO:23.473488;120.292452
+DESCRIPTION:主辦：國立故宮博物院南部院區\n時間：週二至
+ 週五09:00–17:00，週六、週日及國定假日09:00–18:00，週一
+ 休館（特殊開館另行公告）\n費用：一般參觀券NT$150；未
+ 滿18歲等符合資格者憑證免費\n報名：依館方參觀規定購
+ 票入館\n來源：國立故宮博物院南部院區 https://south.npm.go
+ v.tw/ExhibitionsDetailC003110.aspx?Cond=176c8367-b382-40d9-a462-412f512e97
+ cf&appname=Exhibition3112\n全台親子活動地圖 https://i220n284.githu
+ b.io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://south.npm.gov.tw/ExhibitionsDetailC003110.aspx?Cond=176c8367-b3
+ 82-40d9-a462-412f512e97cf&appname=Exhibition3112
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-568@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:2026-2027屏東四重溪溫泉季「湯境祈願之旅」
+LOCATION:四重溪溫泉公園，屏東縣車城鄉溫泉路玉泉巷30-10
+ 號
+DESCRIPTION:主辦：屏東縣政府\n時間：點燈每日17:30-22:30；
+ 泡腳池13:00-21:00\n費用：公園免費入園\n來源：Vivian Guide
+ （彙整） https://vivianguide.tw/sichongxi-hot-spring/\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://vivianguide.tw/sichongxi-hot-spring/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

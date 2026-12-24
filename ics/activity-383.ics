@@ -1,12 +1,26 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//taiwan-family-activities//ZH
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-383@i220n284.github.io
-DTSTAMP:20261218T003000Z
+DTSTAMP:20261224T150828Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
 SUMMARY:聖誕餅乾彩繪DIY
-URL:https://i220n284.github.io/taiwan-family-activities/
+LOCATION:綠舞國際觀光飯店蝶舞咖啡廳，宜蘭縣五結鄉五濱
+ 路二段459號
+GEO:24.70303;121.8206
+DESCRIPTION:主辦：綠舞國際觀光飯店\n時間：12/19、12/20、12/
+ 25、12/26、12/27 每日14:30–16:00\n費用：NT$399/組\n來源：綠
+ 舞國際觀光飯店 Facebook https://www.facebook.com/dwsresort/posts/pf
+ bid02XoN2b8eUQRZpVGD48K1FGN1Tk5yitjEscphmL2ph9HsTrhKWqvkCnfpCNDF5fUoKl\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/dwsresort/posts/pfbid02XoN2b8eUQRZpVGD48K1FGN1
+ Tk5yitjEscphmL2ph9HsTrhKWqvkCnfpCNDF5fUoKl
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-731@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:科博館41週年館慶元旦免費入館與《巧虎的宇宙音
+ 樂會》首映
+LOCATION:國立自然科學博物館本館、植物園、科學中心及三
+ 園區，臺中市北區館前路一號
+DESCRIPTION:主辦：國立自然科學博物館\n時間：2027-01-01當日
+ \n費用：入館免費；劇場另售票\n報名：現場入館，劇場
+ 依場次購票\n來源：國立自然科學博物館 https://www.nmns.edu
+ .tw/ch/information/news/News-002815/\n全台親子活動地圖 https://i22
+ 0n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.nmns.edu.tw/ch/information/news/News-002815/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

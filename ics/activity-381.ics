@@ -1,13 +1,25 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//taiwan-family-activities//ZH
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-381@i220n284.github.io
-DTSTAMP:20261218T003000Z
+DTSTAMP:20261224T150828Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
 SUMMARY:2026田裡有腳印－里山生活節（神農市集年末壓軸場
  ）
-URL:https://i220n284.github.io/taiwan-family-activities/
+LOCATION:凹子底森林公園，高雄市鼓山區凹子底森林公園
+GEO:22.6598;120.3002
+DESCRIPTION:主辦：高雄市政府農業局\n時間：15:00–21:00\n來
+ 源：主辦單位 Facebook https://www.facebook.com/KSSG12/posts/pfbid02r
+ qhCLLKzsuQGnru8J81eCbY6i4KUXDzPE9NbSKE66rAZ5ReKAmLrJzC5R5RU67F4l\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/KSSG12/posts/pfbid02rqhCLLKzsuQGnru8J81eCbY6i4
+ KUXDzPE9NbSKE66rAZ5ReKAmLrJzC5R5RU67F4l
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

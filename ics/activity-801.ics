@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-801@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:侏羅紀恐龍奇遇記 高雄站
+LOCATION:駁二藝術特區P2倉庫，高雄市鹽埕區大勇路1號
+DESCRIPTION:主辦：寬宏藝術\n時間：10:00-17:00（以售票公告
+ 為準）\n費用：單人票480元、優惠票450元、愛心票240元；
+ 早鳥400元至12/27\n報名：寬宏售票\n來源：食尚玩家（彙
+ 整寬宏資訊） https://supertaste.tvbs.com.tw/kids/362694\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://supertaste.tvbs.com.tw/kids/362694
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

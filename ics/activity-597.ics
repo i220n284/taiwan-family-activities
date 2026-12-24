@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-597@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:2026花蓮鯉魚潭水岸光影節「鯉想世界」
+LOCATION:鯉魚潭遊客中心水岸，花蓮縣壽豐鄉池南村環潭北
+ 路100號周邊
+DESCRIPTION:主辦：交通部觀光署花東縱谷國家風景區管理處
+ \n時間：每日18:00-22:00點燈\n費用：免門票賞燈\n來源：花
+ 東縱谷國家風景區 https://www.erv-nsa.gov.tw/zh-tw/event/news/7337\
+ n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activit
+ ies/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.erv-nsa.gov.tw/zh-tw/event/news/7337
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

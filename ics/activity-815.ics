@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-815@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:馬祖家扶「17號基地」週六開放
+LOCATION:馬祖家扶中心17號基地，連江縣南竿鄉164號
+GEO:26.163143;119.951546
+DESCRIPTION:主辦：馬祖家扶中心\n適合：青少年及家長\n時
+ 間：每週六10:00-16:00（國定假日除外）\n費用：免費\n來
+ 源：聯合新聞網 https://udn.com/news/story/7327/9901053?from=udn-rel
+ atednews_ch2\n全台親子活動地圖 https://i220n284.github.io/taiwan-f
+ amily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://udn.com/news/story/7327/9901053?from=udn-relatednews_ch2
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

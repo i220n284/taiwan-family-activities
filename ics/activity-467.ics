@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-467@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:金鷹歸來：隆興閣掌中武林特展
+LOCATION:新莊文化藝術中心，新北市新莊區中平路133號
+DESCRIPTION:時間：09:00起\n來源：文化部全國藝文活動資訊
+ 系統（全國藝文活動資訊系統） https://www.xzcac.ntpc.gov.tw/x
+ mdoc/cont?xsmsid=0G286658855814597144&sid=0Q104505578179667774\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.xzcac.ntpc.gov.tw/xmdoc/cont?xsmsid=0G286658855814597144&si
+ d=0Q104505578179667774
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

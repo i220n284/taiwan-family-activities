@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-648@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:臺東親子館12月主題活動（聖誕手作・冬至搓湯圓
+ ）
+LOCATION:臺東親子館，臺東縣臺東市更生北路69號3樓
+DESCRIPTION:主辦：臺東縣政府社會處\n適合：0至6歲幼兒家
+ 庭\n時間：依館方公告場次\n費用：依館方公告\n報名：
+ 部分活動須事先報名，見TT BABY育兒平台\n來源：更生新
+ 聞網彙整 https://www.ksnews.com.tw/e/164997\n全台親子活動地圖 
+ https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://www.ksnews.com.tw/e/164997
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

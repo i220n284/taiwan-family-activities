@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-741@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:2027中臺灣燈會
+LOCATION:臺中中央公園，臺中市西屯區（臺中中央公園）
+DESCRIPTION:主辦：臺中市政府\n時間：亮燈時間待公告\n費
+ 用：未明載\n報名：未明載\n來源：臺中觀光旅遊網2027活
+ 動年曆 https://taichung.travel/zh-tw/event/downloadcalendar/2027\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://taichung.travel/zh-tw/event/downloadcalendar/2027
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

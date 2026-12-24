@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-402@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:115年前鎮分館墨香書法班
+LOCATION:高雄市立圖書館前鎮分館，高雄市前鎮區保泰路303
+ 號4樓
+GEO:22.602476;120.333005
+DESCRIPTION:主辦：高雄市立圖書館總館\n時間：19:00起\n來源
+ ：文化部全國藝文活動資訊系統（全國藝文活動資訊系
+ 統）\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-
+ activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

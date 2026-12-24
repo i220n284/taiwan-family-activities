@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-751@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:「彰化公園好玩美」數位集章活動
+LOCATION:10處特色公園及3處景點，彰化縣全縣多處（10處特
+ 色公園及3處景點）
+DESCRIPTION:主辦：彰化縣政府城市暨觀光發展處\n時間：各
+ 公園開放時間；贈品兌換至2027-01-31\n費用：官方未列收
+ 費\n報名：愛玩彰化LINE官方帳號數位集章\n來源：彰化縣
+ 政府全球資訊網 https://www.chcg.gov.tw/ch2/newsdetail.aspx?bull_id=
+ 440679\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-
+ activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.chcg.gov.tw/ch2/newsdetail.aspx?bull_id=440679
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

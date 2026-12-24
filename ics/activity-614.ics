@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-614@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:2026新北歡樂耶誕城
+LOCATION:新北市民廣場、板橋車站站前廣場、萬坪公園、府
+ 中廣場，新北市板橋區中山路一段161號周邊
+DESCRIPTION:主辦：新北市政府觀光旅遊局\n時間：每日17:30-2
+ 3:00亮燈\n費用：燈區免費，市集消費另計\n來源：商周 ht
+ tps://www.businessweekly.com.tw/style/blog/3023570\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://www.businessweekly.com.tw/style/blog/3023570
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

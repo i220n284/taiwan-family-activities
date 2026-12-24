@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-632@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20300101
+TRANSP:TRANSPARENT
+SUMMARY:國家科技寶藏－科學家的秘密基地2.0特展
+LOCATION:國立海洋科技博物館主題館1樓第一特展廳，基隆
+ 市中正區北寧路367號
+DESCRIPTION:主辦：國立海洋科技博物館、國家實驗研究院、
+ 國家太空中心\n適合：費用洽主辦\n來源：KidsGoFun https://k
+ idsgofun.com/guide/kids-events-2027-01\n全台親子活動地圖 https://i
+ 220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://kidsgofun.com/guide/kids-events-2027-01
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

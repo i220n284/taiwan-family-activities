@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-415@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:木雕修護101
+LOCATION:朱銘美術館，新北市金山區西勢湖2號
+DESCRIPTION:主辦：朱銘美術館\n時間：11:00起\n費用：殘障優
+ 待票+160\;15人以上團體票+280\;優待票+320\;全票+350\;美術相
+ 關科系學生+280\n來源：文化部全國藝文活動資訊系統（
+ 全國藝文活動資訊系統） https://www.juming.org.tw/mainssl/module
+ s/MySpace/BlogInfo.php?xmlid=375846\n全台親子活動地圖 https://i220
+ n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.juming.org.tw/mainssl/modules/MySpace/BlogInfo.php?xmlid=37
+ 5846
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

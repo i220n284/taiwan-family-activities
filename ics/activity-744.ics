@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-744@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:繪色流光－2026彰化縣立美術館典藏展
+LOCATION:彰化縣立美術館5樓展示室A，彰化縣彰化市卦山路3
+ 號
+DESCRIPTION:主辦：彰化縣文化局\n時間：週二至週日09:00-17:0
+ 0\n費用：官方未列票價\n報名：自由參觀\n來源：彰化縣
+ 文化局 https://www.bocach.gov.tw/News_Content.aspx?n=92&s=55291\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.bocach.gov.tw/News_Content.aspx?n=92&s=55291
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

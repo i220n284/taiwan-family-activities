@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-770@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027阿里山日出印象音樂會
+LOCATION:阿里山國家森林遊樂區祝山觀日平台（停機坪），
+ 嘉義縣阿里山鄉阿里山國家森林遊樂區
+DESCRIPTION:主辦：嘉義縣政府／嘉義縣文化觀光局\n時間：0
+ 5:30–07:30\n費用：音樂會免費；阿里山國家森林遊樂區入
+ 園及交通費用另計\n報名：依園區入園及交通規定前往現
+ 場\n來源：中央社訊息平台（主辦單位新聞稿） https://www
+ .cna.com.tw/postwrite/chi/451568\n全台親子活動地圖 https://i220n28
+ 4.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://www.cna.com.tw/postwrite/chi/451568
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

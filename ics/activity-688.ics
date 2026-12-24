@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-688@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:115年度終身學習暨學習型城市成果博覽會（里山共
+ 學園遊會）
+LOCATION:九九峰動物樂園，南投縣草屯鎮九九峰動物樂園
+DESCRIPTION:主辦：南投縣政府\n時間：2027年1月9日上午起\n
+ 費用：洽主辦單位\n報名：洽主辦單位\n來源：南投縣政
+ 府 https://www.nantou.gov.tw/big5/news_content.php?dptid=376480000&cid=75
+ &id=169930\n全台親子活動地圖 https://i220n284.github.io/taiwan-fam
+ ily-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.nantou.gov.tw/big5/news_content.php?dptid=376480000&cid=75&
+ id=169930
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-540@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:東興圳光藝節光影聖誕市集
+LOCATION:東興圳公園，新竹縣竹北市文興路
+DESCRIPTION:主辦：新竹縣政府文化局、好好手感微笑市集\n
+ 時間：12/25-26 15:00-20:00；12/27 13:00-18:00\n費用：免費入場
+ ，消費自理\n報名：免報名\n來源：東興圳光藝節官網 htt
+ ps://dongxinglight.hchcc.gov.tw/\n全台親子活動地圖 https://i220n28
+ 4.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://dongxinglight.hchcc.gov.tw/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-539@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:2026東興圳光藝節《夜巡．探水光》
+LOCATION:東興圳公園，新竹縣竹北市文興路
+DESCRIPTION:主辦：新竹縣政府（新竹縣政府文化局承辦）\n
+ 時間：每日17:30-21:30亮燈\n費用：免費\n報名：免報名\n來
+ 源：東興圳光藝節官網 https://dongxinglight.hchcc.gov.tw/\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://dongxinglight.hchcc.gov.tw/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

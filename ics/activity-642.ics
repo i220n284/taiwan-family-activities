@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-642@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:桃園市兒童美術館特展《巴魯巴的謎題》
+LOCATION:桃園市兒童美術館，桃園市中壢區高鐵南路二段90
+ 號
+DESCRIPTION:主辦：桃園市立美術館\n時間：依館方開放時間\
+ n費用：全票100元，18歲以下免費\n報名：購票入場\n來源
+ ：桃園市立美術館售票頁 https://tmofa.fonticket.com/ticket/NJmK6
+ ZWmLpXD58VG\n全台親子活動地圖 https://i220n284.github.io/taiwan-fa
+ mily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://tmofa.fonticket.com/ticket/NJmK6ZWmLpXD58VG
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

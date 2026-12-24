@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-746@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:林老師快樂說故事《請幫我撿球》
+LOCATION:彰化縣立圖書館2樓兒童說故事區，彰化縣彰化市
+ 中山路二段500號
+DESCRIPTION:主辦：彰化縣立圖書館\n時間：10:00-10:30，活動
+ 前30分鐘自由入座\n費用：官方未列票價\n報名：自由入
+ 座，額滿為止\n來源：彰化縣立圖書館 https://lib.bocach.gov.
+ tw/News_Content.aspx?n=886&sms=10436&s=55294\n全台親子活動地圖 htt
+ ps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://lib.bocach.gov.tw/News_Content.aspx?n=886&sms=10436&s=55294
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

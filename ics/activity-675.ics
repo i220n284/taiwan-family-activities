@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-675@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:冬至暖心搓湯圓迎好運DIY
+LOCATION:金門縣烈嶼托育資源中心（生態館），金門縣烈嶼
+ 鄉西口村西方76號2樓
+DESCRIPTION:主辦：金門縣政府\n適合：1.5至6歲幼兒\n時間：1
+ 2/22、12/24 10:00-10:30\n報名：預約入館（粉專私訊、社群或
+ 電話082-362172），每場5組\n來源：金門縣烈嶼托育資源中
+ 心生態館 https://www.facebook.com/permalink.php?story_fbid=pfbid0VgB3x
+ 3HZ7ddCQD557QtHZeadn9WJJBRzWv3snH1mWY8K3Kn3mHN4RkXtCH3YRK9el&id=1000871607
+ 95659\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-a
+ ctivities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid0VgB3x3HZ7ddCQD5
+ 57QtHZeadn9WJJBRzWv3snH1mWY8K3Kn3mHN4RkXtCH3YRK9el&id=100087160795659
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

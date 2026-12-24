@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-825@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:屏花漾歲末冬季市集
+LOCATION:屏東市萬倉街旁鐵路橋下廊道，屏東縣屏東市萬倉
+ 街旁鐵路橋下廊道
+DESCRIPTION:主辦：屏東縣政府\n時間：16:00-21:00\n來源：i屏
+ 東～愛屏東 https://www.facebook.com/ipingtung/posts/pfbid02ZN1W4HdpJr
+ 5VKroo7kFFDSspPh1Zei7UdQS6r4BdzAcSzrnxaRFkj16ZsQNy8KEvl\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/ipingtung/posts/pfbid02ZN1W4HdpJr5VKroo7kFFDSs
+ pPh1Zei7UdQS6r4BdzAcSzrnxaRFkj16ZsQNy8KEvl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

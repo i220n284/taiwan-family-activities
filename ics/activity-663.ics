@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-663@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:綠島海陸跨年陸上演唱會
+LOCATION:南寮免稅商店前廣場，臺東縣綠島鄉南寮周邊
+DESCRIPTION:主辦：綠島鄉公所\n時間：依鄉公所公告\n費用
+ ：依主辦公告\n來源：ajunfun彙整 https://ajunfun.tw/2027-taiwan-
+ new-year-eve/\n全台親子活動地圖 https://i220n284.github.io/taiwan-
+ family-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://ajunfun.tw/2027-taiwan-new-year-eve/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

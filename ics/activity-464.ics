@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-464@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:纖維.種子花藝術裝置
+LOCATION:臺中市纖維工藝博物館，臺中市大里區勝利二路1
+ 號
+DESCRIPTION:主辦：臺中市纖維工藝博物館\n時間：09:00起\n來
+ 源：文化部全國藝文活動資訊系統（全國藝文活動資訊
+ 系統） https://reurl.cc/NN3MQk\n全台親子活動地圖 https://i220n2
+ 84.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://reurl.cc/NN3MQk
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

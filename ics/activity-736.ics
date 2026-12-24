@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-736@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:親子共讀創意說故事《窗外送來的禮物》
+LOCATION:臺中市立圖書館大雅分館3樓多功能活動室，臺中
+ 市大雅區（臺中市立圖書館大雅分館3樓多功能活動室）
+DESCRIPTION:主辦：臺中市立圖書館大雅分館\n適合：0-6歲親
+ 子\n時間：10:00-11:00\n費用：免費報名（需借閱10本大雅分
+ 館圖書）\n報名：臨櫃或電話免費報名\n來源：臺中市政
+ 府文化局藝文活動查詢 https://activity.culture.taichung.gov.tw/ac
+ tivites/index-1.asp?id=143498\n全台親子活動地圖 https://i220n284.g
+ ithub.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://activity.culture.taichung.gov.tw/activites/index-1.asp?id=14349
+ 8
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

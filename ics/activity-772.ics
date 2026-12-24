@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-772@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:三昧堂精工布袋戲展「游於偶藝」
+LOCATION:嘉義縣表演藝術中心展覽廳，嘉義縣民雄鄉建國路
+ 二段265號
+DESCRIPTION:主辦：嘉義縣表演藝術中心（展演：三昧堂創意
+ 木偶團隊）\n時間：2027-01-01 10:00至2027-01-31 17:00，依場館
+ 開放時間\n費用：不售票／免費參觀\n報名：現場參觀\n
+ 來源：文化部全國藝文活動資訊系統 https://event.moc.gov.tw/
+ search-2856252.html\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://event.moc.gov.tw/search-2856252.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

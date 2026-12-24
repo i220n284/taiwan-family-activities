@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-645@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20271224
+TRANSP:TRANSPARENT
+SUMMARY:富里稻草藝術季「富里喵樂園」
+LOCATION:富里鄉稻田展區，花蓮縣富里鄉周邊
+DESCRIPTION:主辦：花蓮縣政府\n時間：全日戶外展出\n費用
+ ：免費參觀\n來源：東區觀光圈 https://east.taiwan.net.tw/zh-tw
+ /new/6968\n全台親子活動地圖 https://i220n284.github.io/taiwan-fami
+ ly-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://east.taiwan.net.tw/zh-tw/new/6968
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

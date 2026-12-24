@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-549@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:苗栗耶誕城「CHILL & FUN」親子同樂
+LOCATION:竹南運動公園，苗栗縣竹南鎮公園路竹南運動公園
+DESCRIPTION:主辦：苗栗縣政府\n時間：13:00-18:00\n費用：免費
+ 參加，手作名額依現場公告\n報名：手作依現場公告\n來
+ 源：商業周刊（縣府活動資訊整理） https://app.businessweekl
+ y.com.tw/style/blog/3023622\n全台親子活動地圖 https://i220n284.git
+ hub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://app.businessweekly.com.tw/style/blog/3023622
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-564@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:2026屏東聖誕節 慈鳳宮周邊燈區
+LOCATION:屏東慈鳳宮及周邊街區，屏東縣屏東市慈鳳宮周邊
+ （永福路、逢甲路一帶）
+DESCRIPTION:主辦：屏東縣政府、屏東市慈鳳宮\n時間：每日1
+ 7:30-22:00\n費用：免費\n來源：聯合新聞網（彙整縣府資訊
+ ） https://udn.com/news/story/7327/9949354?from=udn-ch1_breaknews-1-0-new
+ s\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activ
+ ities/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://udn.com/news/story/7327/9949354?from=udn-ch1_breaknews-1-0-news
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

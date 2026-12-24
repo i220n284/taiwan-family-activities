@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-400@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:英語讀書會(27場)
+LOCATION:臺中市立圖書館梧棲分館，臺中市梧棲區雲集街72
+ 號
+DESCRIPTION:時間：19:00起\n來源：文化部全國藝文活動資訊
+ 系統（全國藝文活動資訊系統） https://reurl.cc/K2xvmM\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://reurl.cc/K2xvmM
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-697@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:2027雲科大推廣教育中心寒假營隊
+LOCATION:國立雲林科技大學，雲林縣斗六市大學路三段123號
+DESCRIPTION:主辦：國立雲林科技大學推廣教育中心\n適合：
+ 國小、國中學生（依各營隊招生年級）\n時間：2027-01-21
+ 至02-03，依各營隊時間\n費用：依各營隊收費\n報名：線
+ 上報名\n來源：國立雲林科技大學 https://webapp.yuntech.edu.tw
+ /YuntechSSO/IdssBulletin/Detail?formId=0000000002386387\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://webapp.yuntech.edu.tw/YuntechSSO/IdssBulletin/Detail?formId=000
+ 0000002386387
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

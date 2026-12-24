@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-774@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:2027嘉義新年音樂會「從彼岸到希望」
+LOCATION:嘉義縣表演藝術中心演藝廳，嘉義縣民雄鄉建國路
+ 二段265號
+DESCRIPTION:主辦：嘉義愛樂管弦樂團\n時間：19:30–21:30，含
+ 中場休息\n費用：NT$300–1\,000\n報名：OPENTIX購票\n來源：O
+ PENTIX兩廳院文化生活 https://www.opentix.life/event/211500607889847
+ 9104\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://www.opentix.life/event/2115006078898479104
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

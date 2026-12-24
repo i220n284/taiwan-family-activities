@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-680@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:2027金門馬拉松（第20屆）
+LOCATION:1/16金城田徑場；1/17金馬聯合服務中心前廣場，金
+ 門縣金城鎮金城田徑場、金馬聯合服務中心前廣場
+DESCRIPTION:主辦：金門縣政府\n時間：1/16休閒組、1/17競賽
+ 組\n報名：報名已於2026/10/30截止\n來源：金門觀光旅遊網
+  https://www.kinmen.travel/zh-tw/event-calendar/download?id=2027\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.kinmen.travel/zh-tw/event-calendar/download?id=2027
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

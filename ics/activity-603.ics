@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-603@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:2026繽紛耶誕玩台北
+LOCATION:臺北市政府東門廣場及各大百貨，臺北市信義區市
+ 府路1號周邊
+DESCRIPTION:主辦：臺北市商業處\n適合：燈飾免費觀賞\n來
+ 源：臺北旅遊網 https://www.travel.taipei/zh-tw/news/details/68494\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.travel.taipei/zh-tw/news/details/68494
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

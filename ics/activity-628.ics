@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-628@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:海科館遙控帆船水上試航體驗
+LOCATION:國立海洋科技博物館教育中心，基隆市中正區北寧
+ 路367號
+DESCRIPTION:主辦：國立海洋科技博物館\n適合：免費\n費用
+ ：True\n來源：聯合新聞網 https://udn.com/news/story/7328/9940881\
+ n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activit
+ ies/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://udn.com/news/story/7328/9940881
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

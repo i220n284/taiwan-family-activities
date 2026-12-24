@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-734@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:真鍋大度個展「關係時態」—超越模擬的生命形式
+LOCATION:臺中市立美術館（臺中綠美圖）展覽室A、B、C，臺
+ 中市西屯區中科路2201號
+DESCRIPTION:主辦：臺中市立美術館\n時間：週二至五、日09:0
+ 0-17:00，週六09:00-20:00，週一休館（依售票資訊）\n費用：
+ 全票100元；臺中市民50元；未滿6歲免費（依售票資訊）\n
+ 報名：購票入場\n來源：臺中市立美術館 https://www.tcam.mus
+ eum/en/news/10286-2\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.tcam.museum/en/news/10286-2
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-755@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+SUMMARY:2027北斗國小冬令營「阿寶＆老皮：哇噻秘境的冰霜
+ 大作戰」
+LOCATION:彰化縣北斗鎮北斗國民小學，彰化縣北斗鎮（彰化
+ 縣北斗鎮北斗國民小學）
+DESCRIPTION:主辦：國立臺北教育大學康樂研習社\n適合：國
+ 小一至六年級學生\n時間：每日07:30到校，放學時間依日
+ 期\n費用：每人600元，含午餐、點心、保險及材料費\n報
+ 名：已額滿截止報名\n來源：彰化縣北斗國小全球資訊網
+  https://bdes.chc.edu.tw/posts/2939\n全台親子活動地圖 https://i220
+ n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://bdes.chc.edu.tw/posts/2939
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

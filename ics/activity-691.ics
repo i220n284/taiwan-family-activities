@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-691@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:歡樂故事列車（115年12月-4場次）
+LOCATION:南投縣政府文化局圖書館，南投縣南投市中興路669
+ 號
+DESCRIPTION:主辦：南投縣政府文化局\n時間：12/5、12/12、12/1
+ 9、12/26週六10:00-11:00\n費用：不售票\n報名：英語故事屋
+ 需事先報名，其餘場次自由入場\n來源：全國藝文活動資
+ 訊系統網 https://event.moc.gov.tw/search-2892714.html\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2892714.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

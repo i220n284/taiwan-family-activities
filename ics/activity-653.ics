@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-653@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027臺東跨年晚會「東漂去旅行」
+LOCATION:臺東市國際地標（海濱公園），臺東縣臺東市大同
+ 路周邊海濱公園
+DESCRIPTION:主辦：臺東縣政府\n時間：12/31 17:30-01/01 01:00\n費
+ 用：免費入場\n來源：城市學彙整 https://city.gvm.com.tw/artic
+ le/135089\n全台親子活動地圖 https://i220n284.github.io/taiwan-fami
+ ly-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://city.gvm.com.tw/article/135089
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

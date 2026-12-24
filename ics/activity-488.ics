@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-488@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:《謎知的冒險─開箱百年前的量水黑科技》量水器
+ 室特展
+LOCATION:鼓山區（高雄市）=，高雄市鼓山區
+DESCRIPTION:主辦：高雄市政府文化局\n時間：10:00起\n來源：
+ 文化部全國藝文活動資訊系統（全國藝文活動資訊系統
+ ） https://heritage.kcg.gov.tw/KhccHeritageWebSite/ArticleManager/AssetsS
+ howDetail/85380aba-040a-41b2-b\n全台親子活動地圖 https://i220n284.
+ github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://heritage.kcg.gov.tw/KhccHeritageWebSite/ArticleManager/AssetsSh
+ owDetail/85380aba-040a-41b2-b
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

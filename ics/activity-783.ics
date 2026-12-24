@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-783@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:MITSUI OUTLET PARK台南芥末熊的冬日之旅
+LOCATION:MITSUI OUTLET PARK台南西側廣場，臺南市歸仁區歸仁大
+ 道101號
+DESCRIPTION:主辦：MITSUI OUTLET PARK台南\n時間：每日17:00-21:00
+ 每30分鐘燈光秀\n費用：免費入場\n報名：免報名\n來源：
+ 樂活站長 Facebook https://www.facebook.com/tainanlohas/posts/169733598
+ 8625698\n全台親子活動地圖 https://i220n284.github.io/taiwan-family
+ -activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.facebook.com/tainanlohas/posts/1697335988625698
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

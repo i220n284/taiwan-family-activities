@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-656@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20270407
+TRANSP:TRANSPARENT
+SUMMARY:《刺一條回家的路》臺灣原住民族紋身文化再生特
+ 展
+LOCATION:國立臺灣史前文化博物館第二特展室，臺東縣臺東
+ 市博物館路1號
+DESCRIPTION:主辦：國立臺灣史前文化博物館\n時間：週二至
+ 週日09:00-17:00，週一休館\n費用：康樂本館全票100元、優
+ 待票60元\n來源：LINE GO彙整 https://www.linego.me/news/6788\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6788
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

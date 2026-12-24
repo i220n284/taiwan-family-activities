@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-654@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:2027關山千人蘿蔔季
+LOCATION:米國學校集合、台九線315.5處蘿蔔田，臺東縣關山
+ 鎮台九線315.5處
+DESCRIPTION:主辦：關山鎮公所\n時間：依報名場次\n費用：25
+ 0元/人\n報名：BeClass線上報名\n來源：農業易遊網 https://e
+ zgo.ardswc.gov.tw/zh-tw/event/5616/\n全台親子活動地圖 https://i220
+ n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://ezgo.ardswc.gov.tw/zh-tw/event/5616/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

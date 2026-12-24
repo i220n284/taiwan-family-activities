@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-833@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:黃埔新村聖誕電影特企：村裡的秘密基地
+LOCATION:鳳山黃埔新村，高雄市鳳山區黃埔新村東一側草坪
+ 、西四巷草坪
+DESCRIPTION:主辦：高雄市政府文化局\n適合：親子家庭\n時
+ 間：17:00-22:00\n費用：免費\n報名：免報名\n來源：高雄市
+ 政府文化局 Facebook https://www.facebook.com/khcculture/posts/pfbid0t
+ HaLCCjnaBWPWuc89Wpmo4DkF7BqyocAB8A2bvmx9s4ffSU1yQ9Rc9WBjQn6aoKEl\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/khcculture/posts/pfbid0tHaLCCjnaBWPWuc89Wpmo4D
+ kF7BqyocAB8A2bvmx9s4ffSU1yQ9Rc9WBjQn6aoKEl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-552@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20280201
+TRANSP:TRANSPARENT
+SUMMARY:臺灣客家文化館《眾神降臨－敬天惜地的客家人》
+ 特展
+LOCATION:臺灣客家文化館第四特展室，苗栗縣銅鑼鄉銅科南
+ 路6號
+DESCRIPTION:主辦：客家委員會客家文化發展中心、國立故宮
+ 博物院\n時間：依館方開放時間，週二休館\n費用：依館
+ 方公告\n報名：免報名\n來源：客家委員會客家文化發展
+ 中心 https://thcdc.hakka.gov.tw/12205/12214/12215/170555/\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://thcdc.hakka.gov.tw/12205/12214/12215/170555/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-551@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:2027台灣燈會在苗栗
+LOCATION:苗栗高鐵特區（高鐵苗栗站周邊），苗栗縣後龍鎮
+ 苗栗高鐵特區
+DESCRIPTION:主辦：交通部觀光署、苗栗縣政府\n時間：依官
+ 方公告\n費用：免費賞燈\n報名：免報名\n來源：中國時
+ 報（官方新聞稿） https://www.chinatimes.com/cn/realtimenews/202612
+ 08002819-260405\n全台親子活動地圖 https://i220n284.github.io/taiwa
+ n-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://www.chinatimes.com/cn/realtimenews/20261208002819-260405
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-450@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:「六廿四故事館」常設展
+LOCATION:桃園市立大溪木藝生態博物館-六廿四故事館，桃
+ 園市大溪區普濟路48號
+DESCRIPTION:主辦：桃園市立大溪木藝生態博物館\n時間：09:3
+ 0起\n來源：文化部全國藝文活動資訊系統（全國藝文活
+ 動資訊系統）\n全台親子活動地圖 https://i220n284.github.io/ta
+ iwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

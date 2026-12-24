@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-605@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:2026公館聖誕季─誕願與你 奇遇水博
+LOCATION:臺北自來水園區，臺北市中正區思源街1號
+DESCRIPTION:主辦：臺北自來水事業處\n時間：週二至四09:00-2
+ 0:00；週五至日09:00-21:00\n費用：購票入園，12/25免費入園\
+ n來源：臺北市政府 https://www.gov.taipei/News_Content.aspx?n=D0042
+ A87C2F0270A&s=AFACD3A2E110159B\n全台親子活動地圖 https://i220n284.
+ github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=AFACD3A2E
+ 110159B
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

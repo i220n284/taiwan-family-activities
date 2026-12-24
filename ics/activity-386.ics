@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-386@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260122
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:生活美學讀書會
+LOCATION:欣榮紀念圖書館暨玉蘭文化會館，南投縣竹山鎮大
+ 勇路 26 號
+GEO:23.7569747;120.6749408
+DESCRIPTION:主辦：財團法人福田文教基金會\n時間：14:00起\n
+ 來源：文化部全國藝文活動資訊系統（全國藝文活動資
+ 訊系統） http://www.hsinrong.org/\n全台親子活動地圖 https://i2
+ 20n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:http://www.hsinrong.org/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

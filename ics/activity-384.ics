@@ -1,12 +1,23 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//taiwan-family-activities//ZH
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-384@i220n284.github.io
-DTSTAMP:20261218T003000Z
+DTSTAMP:20261224T150828Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
 SUMMARY:Funny拾光 元旦連假三大沉浸式Messy Play主題
-URL:https://i220n284.github.io/taiwan-family-activities/
+LOCATION:Funny拾光，臺北市內湖區瑞光路358巷30弄8號1樓
+GEO:25.07623;121.57271
+DESCRIPTION:主辦：Funny拾光\n時間：每日09:00–19:30，五場次\
+ n報名：需線上預約\n來源：Funny拾光官網 https://funnyinlight
+ .com.tw/951/\n全台親子活動地圖 https://i220n284.github.io/taiwan-f
+ amily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://funnyinlight.com.tw/951/
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

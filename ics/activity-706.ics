@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-706@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:雲林自然探險護照・四季食農體驗
+LOCATION:古坑、斗南、麥寮、口湖等食農體驗店家，雲林縣
+ 各鄉鎮市
+DESCRIPTION:主辦：雲林縣政府\n時間：依各店家預約時間\n
+ 費用：依各體驗店家收費\n報名：食農體驗需提前預約\n
+ 來源：雲林縣政府 https://www.yunlin.gov.tw/News_Content.aspx?n=124
+ 4&s=617365\n全台親子活動地圖 https://i220n284.github.io/taiwan-fam
+ ily-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=617365
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-136@i220n284.github.io
-DTSTAMP:20261217T090253Z
+DTSTAMP:20261224T150828Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -13,12 +13,12 @@ SUMMARY:萬相天后：臺灣媽祖信仰文化特展
 LOCATION:國立臺灣歷史博物館展示教育大樓4樓第1特展室，
  臺南市安南區長和路一段250號
 GEO:23.05865;120.23313
-DESCRIPTION:主辦：國立臺灣歷史博物館\n來源：琅琅悅讀（
- 國立臺灣歷史博物館供稿） https://reading.udn.com/read/story/12
- 2858/9939781\n全台親子活動地圖 https://i220n284.github.io/taiwan-f
- amily-activities/\n出發前請再確認主辦公告的時間、地點與
- 報名狀態。
-URL:https://reading.udn.com/read/story/122858/9939781
+DESCRIPTION:主辦：國立臺灣歷史博物館\n時間：週二至週日0
+ 9:00-17:00，週一公休\n報名：依館方參觀規定\n來源：文化
+ 部 https://www.moc.gov.tw/News_Content2.aspx?n=105&s=263380\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.moc.gov.tw/News_Content2.aspx?n=105&s=263380
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

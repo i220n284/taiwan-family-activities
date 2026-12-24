@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-397@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:草圖—林明弘特展
+LOCATION:苗北藝文中心，350苗栗縣竹南鎮公園路206號
+DESCRIPTION:主辦：苗栗縣苗北藝文中心\n時間：09:00起\n來源
+ ：文化部全國藝文活動資訊系統（苗栗縣苗北藝文中心
+ ） https://www.miaobeiac.org/mod/course/index.php?REQUEST_ID=SAJTHC1UVXxK
+ WXA2XS9BWQ1TBUo\n全台親子活動地圖 https://i220n284.github.io/taiwa
+ n-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://www.miaobeiac.org/mod/course/index.php?REQUEST_ID=SAJTHC1UVXxKW
+ XA2XS9BWQ1TBUo
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

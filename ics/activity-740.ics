@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-740@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:東東兒文創中心《蜥蜴研究所》生態活動
+LOCATION:東東兒文創中心，臺中市大里區新南路102號1樓
+DESCRIPTION:主辦：東東兒文創中心\n適合：建議2歲半以上，
+ 4歲以下建議家長陪同\n時間：大里場10:00-11:00\n費用：每
+ 組500元（含一位家長與一位小朋友）\n報名：LINE或表單
+ 報名，匯款完成才算登記成功\n來源：東東兒文創中心 ht
+ tps://dongdonger-art.blogspot.com/2026/12/\n全台親子活動地圖 https
+ ://i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://dongdonger-art.blogspot.com/2026/12/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

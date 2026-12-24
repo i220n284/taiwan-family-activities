@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-640@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027桃園跨年晚會「SMART ON 啟航未來」
+LOCATION:機捷A16橫山站旁航青路與群英大道口廣場，桃園市
+ 大園區航青路與群英大道口
+DESCRIPTION:主辦：桃園市政府觀光旅遊局\n時間：12/31 19:00
+ 起至跨年\n費用：免費入場\n報名：免報名\n來源：Taiwan N
+ ews（市府新聞稿） https://www.taiwannews.com.tw/zh/news/6483291\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.taiwannews.com.tw/zh/news/6483291
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

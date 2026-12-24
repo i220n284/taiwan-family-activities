@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-559@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:2027苗栗原鄉－南庄文化生態輕旅行
+LOCATION:南庄鄉向天湖等部落（苗栗/竹南火車站集合），
+ 苗栗縣南庄鄉向天湖、嘎嘎歐岸、風美、蓬萊、石壁等
+ 部落
+DESCRIPTION:主辦：苗栗縣政府原住民族及族群發展處\n時間
+ ：依梯次公告\n費用：800元/人\n報名：BeClass線上報名\n來
+ 源：BeClass報名頁 https://www.beclass.com/m/rid=31529596b18a8f450c5b\
+ n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activit
+ ies/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.beclass.com/m/rid=31529596b18a8f450c5b
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

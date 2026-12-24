@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-431@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:主題特展-環保派對創藝綜合媒材特展
+LOCATION:高雄市立圖書館鼓山分館，高雄市鼓山區4鄰鼓山
+ 三路19-3號
+GEO:22.6544722;120.275386
+DESCRIPTION:主辦：高雄市立圖書館總館\n時間：09:00起\n來源
+ ：文化部全國藝文活動資訊系統（全國藝文活動資訊系
+ 統）\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-
+ activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

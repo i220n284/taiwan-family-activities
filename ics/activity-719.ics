@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-719@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:嘉大有機農產品市集（每週六）
+LOCATION:國立嘉義大學新民校區運動場旁，嘉義市西區新民
+ 路580號
+DESCRIPTION:主辦：國立嘉義大學\n時間：每週六08:00-12:00\n費
+ 用：商品消費另計\n來源：農民學院市集活動資訊 https://
+ academy.moa.gov.tw/theme.php?theme=market_event&id=1372069687\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://academy.moa.gov.tw/theme.php?theme=market_event&id=1372069687
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

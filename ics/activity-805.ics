@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-805@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:115年前鎮分館Fun心聽故事活動（12月）
+LOCATION:高雄市立圖書館前鎮分館5樓說故事區，高雄市前
+ 鎮區保泰路303號
+DESCRIPTION:主辦：高雄市立圖書館總館／前鎮分館\n時間：
+ 週六10:00-11:00；週日15:00-16:00\n費用：不售票\n來源：全國
+ 藝文活動資訊系統網 https://event.moc.gov.tw/search-2894743.html\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2894743.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

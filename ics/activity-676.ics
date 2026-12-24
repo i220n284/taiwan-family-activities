@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-676@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:冬遊雙鯉、慈湖濕地親子賞鳥趣
+LOCATION:雙鯉湖、慈湖濕地，金門縣金寧鄉慈湖與雙鯉湖周
+ 邊
+DESCRIPTION:主辦：金門縣議員董森堡服務處（與金門國家公
+ 園合作）\n適合：年齡不拘，歡迎親子同行\n時間：14:00-1
+ 7:00\n報名：電話082-312468或掃碼報名，限30人\n來源：金門
+ 日報 http://www.kmdn.gov.tw/1117/1271/1272/592549\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:http://www.kmdn.gov.tw/1117/1271/1272/592549
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

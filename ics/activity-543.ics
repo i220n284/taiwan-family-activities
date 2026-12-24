@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-543@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:第四屆「匠心之夢－全國文創工藝競賽」得獎作品
+ 展
+LOCATION:新竹縣政府文化局美術館103-104展廳，新竹縣竹北
+ 市縣政九路146號
+DESCRIPTION:主辦：新竹縣政府文化局\n時間：09:00-17:00\n費用
+ ：自由入場，免費參觀\n報名：免報名\n來源：新竹縣政
+ 府文化局 https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=024007
+ CA-038E-4EF9-8934-094D3EC64FA9&id=b2ef3cd2-8155-43b4-b763-4234bd4f4364\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=024007CA-038E-4E
+ F9-8934-094D3EC64FA9&id=b2ef3cd2-8155-43b4-b763-4234bd4f4364
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

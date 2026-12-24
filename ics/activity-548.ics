@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-548@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:學生書法、畫作及常設展（五峰鄉）
+LOCATION:五峰鄉清泉展覽空間，新竹縣五峰鄉清泉227號
+DESCRIPTION:主辦：五峰鄉公所\n時間：08:00-17:00\n費用：依現
+ 場公告\n報名：免報名\n來源：文化部全國藝文活動資訊
+ 系統 https://event.moc.gov.tw/search-2864929.html\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2864929.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

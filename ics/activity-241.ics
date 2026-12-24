@@ -5,20 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-241@i220n284.github.io
-DTSTAMP:20261217T090253Z
+DTSTAMP:20261224T150828Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
 SUMMARY:2027九族櫻花祭
-LOCATION:九族文化村，南投縣魚池鄉金天巷45號
+LOCATION:九族文化村，南投縣魚池鄉大林村金天巷45號
 GEO:23.87313;120.9403
-DESCRIPTION:主辦：九族文化村\n時間：夜櫻\n費用：原價1\,10
- 0元，早鳥票880元（預售至2027-01-15，含日月潭纜車來回）
- \n來源：活動資訊 https://orangetalksome.com/blog/taiwan-cherry-blos
- som-2027/\n全台親子活動地圖 https://i220n284.github.io/taiwan-fami
- ly-activities/\n出發前請再確認主辦公告的時間、地點與報
- 名狀態。
-URL:https://orangetalksome.com/blog/taiwan-cherry-blossom-2027/
+DESCRIPTION:主辦：九族文化村\n時間：櫻花祭2027年1月30日至
+ 3月7日；夜櫻2月6日至3月1日\n費用：早鳥票880元（原價110
+ 0元，售至2027年1月15日）\n報名：線上購票\n來源：九族
+ 文化村線上售票網站 https://nine.fonticket.com/ticket/xNbKgZ7BJQR0
+ MEAk\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://nine.fonticket.com/ticket/xNbKgZ7BJQR0MEAk
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

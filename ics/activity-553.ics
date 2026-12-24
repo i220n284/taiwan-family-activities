@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-553@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:臺灣客家文化館「山鳴谷應─公路上的客家凝視」
+ 特展
+LOCATION:臺灣客家文化館第五特展室，苗栗縣銅鑼鄉銅科南
+ 路6號
+DESCRIPTION:主辦：客家委員會客家文化發展中心\n時間：依
+ 館方開放時間，週二休館\n費用：依館方公告\n報名：免
+ 報名\n來源：文化部全國藝文活動資訊系統 https://event.moc
+ .gov.tw/search-2884445.html\n全台親子活動地圖 https://i220n284.git
+ hub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2884445.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

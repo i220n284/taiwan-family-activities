@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-681@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:蘭湖親子館116年第一季親子活動「來去古龍頭」
+LOCATION:金門縣托育資源中心蘭湖館（金門縣社會福利館）
+ ，金門縣金寧鄉蘭湖親子館
+DESCRIPTION:主辦：金門縣政府社會處\n適合：親子活動室限0
+ -6歲幼兒\n時間：116年1-3月各場次\n報名：親子活動/講座
+ 於活動前一週週二09:00開放報名，外展前一週週三09:00\n
+ 來源：金門縣托育資源中心蘭湖館 https://www.facebook.com/per
+ malink.php?story_fbid=pfbid02rJuCjXtZURWLgZ66XYjRNHzWKyV5r2taQQS4QcHL4Jar4
+ FpmLU68ZZ6MQ2Vhwo6rl&id=61581150400481\n全台親子活動地圖 https://i
+ 220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid02rJuCjXtZURWLgZ
+ 66XYjRNHzWKyV5r2taQQS4QcHL4Jar4FpmLU68ZZ6MQ2Vhwo6rl&id=61581150400481
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

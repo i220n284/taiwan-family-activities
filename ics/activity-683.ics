@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-683@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270209
+TRANSP:TRANSPARENT
+SUMMARY:金門縣農業試驗所春節快樂饗食農特產展售暨健康
+ 美食園遊會
+LOCATION:金門縣農業試驗所園遊會區，金門縣金沙鎮金門縣
+ 農業試驗所
+DESCRIPTION:主辦：金門縣農業試驗所\n時間：09:00-16:00\n來源
+ ：蕃新聞（說新聞） https://n.yam.com/Article/20261123731739\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://n.yam.com/Article/20261123731739
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

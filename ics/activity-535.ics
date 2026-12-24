@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-535@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:風城游汐谷「1月好好親子課程」
+LOCATION:風城游汐谷，新竹市東區公道五路二段457號
+DESCRIPTION:主辦：風城游汐谷（好好親子）\n適合：6個月至
+ 12歲（依課程分齡）\n時間：各課程日期時間見官網課表
+ 圖\n費用：依課程公告\n報名：透過官方LINE洽詢報名\n來
+ 源：風城游汐谷官網 https://playandswim-hsz.com/archives/3367\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://playandswim-hsz.com/archives/3367
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

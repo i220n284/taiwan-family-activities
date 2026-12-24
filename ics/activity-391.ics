@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-391@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:星空音樂會-西伯米達部落樂團（5場）
+LOCATION:仁愛鄉（南投縣）=，南投縣仁愛鄉
+DESCRIPTION:主辦：國立中興大學實驗林管理處\n時間：20:00
+ 起\n來源：文化部全國藝文活動資訊系統（全國藝文活動
+ 資訊系統） https://reurl.cc/M3QzNL\n全台親子活動地圖 https://
+ i220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://reurl.cc/M3QzNL
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

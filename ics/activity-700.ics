@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-700@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270211
+TRANSP:TRANSPARENT
+SUMMARY:糖都嘉年華・春節滿滿市集
+LOCATION:虎尾建國眷村文化園區，雲林縣虎尾鎮建國一村55
+ 號
+DESCRIPTION:主辦：雲林縣政府文化觀光處\n時間：2027-02-06至
+ 02-10，時間依官方公告\n費用：未公告\n報名：依官方公
+ 告\n來源：慢遊雲林 https://tour.yunlin.gov.tw/main/modules/MySpace
+ /BlogList.php?sn=yunlin&cn=ZC10366913\n全台親子活動地圖 https://i2
+ 20n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://tour.yunlin.gov.tw/main/modules/MySpace/BlogList.php?sn=yunlin&
+ cn=ZC10366913
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

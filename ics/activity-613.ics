@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-613@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Pinkoi × 新光三越「星願奇蹟之森耶誕市集」
+LOCATION:台北車站1樓大廳，臺北市中正區北平西路3號
+DESCRIPTION:主辦：Pinkoi、新光三越\n時間：12/24-26 10:00-22:00
+ ；12/27 10:00-20:00\n來源：@skyedit.taiwansky.social（Bluesky） http
+ s://bsky.app/profile/skyedit.taiwansky.social/post/3n4qs5o2zmc22\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://bsky.app/profile/skyedit.taiwansky.social/post/3n4qs5o2zmc22
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

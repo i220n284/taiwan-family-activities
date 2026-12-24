@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-694@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027年元旦升旗暨健行活動
+LOCATION:雲林縣立田徑場（虎尾高鐵運動園區），雲林縣虎
+ 尾鎮高鐵運動園區
+DESCRIPTION:主辦：雲林縣政府\n時間：07:00起\n費用：未公告
+ \n報名：依官方公告\n來源：雲林縣政府 https://www.yunlin.go
+ v.tw/News_Content.aspx?n=1244&s=617180\n全台親子活動地圖 https://i
+ 220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=617180
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

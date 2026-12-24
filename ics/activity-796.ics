@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-796@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:愛・Sharing 奇幻布拉格（高雄夢時代）
+LOCATION:統一夢時代購物中心，高雄市前鎮區中華五路789號
+DESCRIPTION:主辦：統一集團／夢時代購物中心\n時間：燈光
+ 秀每日18:00-21:00整點\n費用：免費參觀（部分體驗依公告
+ ）\n來源：Aotter電獺（彙整） https://agirls.aotter.net/post/6540
+ 8\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activ
+ ities/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://agirls.aotter.net/post/65408
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

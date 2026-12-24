@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-534@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270115
+TRANSP:TRANSPARENT
+SUMMARY:寶可夢30週年快閃店新竹SOGO站
+LOCATION:新竹SOGO 3樓活動會館，新竹市東區中央路239號
+DESCRIPTION:主辦：新竹SOGO\n時間：依百貨營業時間\n費用：
+ 免費入場，消費自理\n報名：免報名\n來源：中國時報（
+ 商場新聞稿） https://www.chinatimes.com/cn/realtimenews/202612170031
+ 70-260421\n全台親子活動地圖 https://i220n284.github.io/taiwan-fami
+ ly-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.chinatimes.com/cn/realtimenews/20261217003170-260421
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

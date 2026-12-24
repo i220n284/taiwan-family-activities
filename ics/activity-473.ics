@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-473@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:哈囉，大笨鐘！
+LOCATION:高雄市立美術館，高雄市鼓山區6鄰美術館路80號
+GEO:22.6566968;120.2865511
+DESCRIPTION:主辦：高雄市立美術館\n時間：09:30起\n來源：文
+ 化部全國藝文活動資訊系統（全國藝文活動資訊系統） h
+ ttps://www.kmfa.gov.tw/ExhibitionDetailC001100.aspx?Cond=d9e7d79d-4754-406
+ c-b899-94fe5ad04419\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.kmfa.gov.tw/ExhibitionDetailC001100.aspx?Cond=d9e7d79d-4754
+ -406c-b899-94fe5ad04419
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

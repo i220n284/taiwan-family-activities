@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-670@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:天人菊說故事劇坊（116.1）
+LOCATION:澎湖縣圖書館一樓兒童室，澎湖縣馬公市中華路236
+ -1號
+DESCRIPTION:主辦：澎湖縣圖書館\n時間：1月週日10:00-11:00\n
+ 來源：澎湖縣圖書館 https://www.phlib.nat.gov.tw/wSite/ct?xItem=11
+ 415&ctNode=5231&mp=1\n全台親子活動地圖 https://i220n284.github.io/
+ taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://www.phlib.nat.gov.tw/wSite/ct?xItem=11415&ctNode=5231&mp=1
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

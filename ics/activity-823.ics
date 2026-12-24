@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-823@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:日王市集（屏東縣王船文化館）
+LOCATION:屏東縣王船文化館，屏東縣東港鎮（屏東縣王船文
+ 化館）
+DESCRIPTION:主辦：主辦未確認\n時間：11:00-18:00\n來源：帆帆
+ 貓a幸福旅行台 https://www.facebook.com/fanfancat99/posts/pfbid0DvR7W
+ CY4ARzv1xuKES8JmsCfRF758ek71k8FCmSqcp7ZK18YSJSaELSW1kgKvdcUl\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/fanfancat99/posts/pfbid0DvR7WCY4ARzv1xuKES8Jms
+ CfRF758ek71k8FCmSqcp7ZK18YSJSaELSW1kgKvdcUl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

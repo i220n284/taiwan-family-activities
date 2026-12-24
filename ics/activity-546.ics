@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-546@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:新瓦屋觀關相護 X 三竹頂麗 工藝聯展
+LOCATION:新瓦屋客家文化保存區新瓦屋8號，新竹縣竹北市
+ 文興路一段123號
+DESCRIPTION:主辦：新瓦屋客家文化保存區\n時間：12:00-18:00\n
+ 費用：依現場公告\n報名：免報名\n來源：文化部全國藝
+ 文活動資訊系統 https://event.moc.gov.tw/search-2887643.html\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2887643.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

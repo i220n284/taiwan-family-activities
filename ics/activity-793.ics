@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-793@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:走馬瀨農場聖誕踩街派對
+LOCATION:走馬瀨農場，臺南市大內區二溪里唭子瓦60號
+DESCRIPTION:主辦：臺南市農會走馬瀨農場\n時間：每日13:30-1
+ 4:00\n費用：依農場門票及住宿方案\n報名：依農場規定購
+ 票入園\n來源：走馬瀨農場（經彙整頁查核，原始頁未取
+ 得） https://www.gliserland.com/12-25%E3%80%8112-26%E3%80%8112-27-%E5%8F
+ %B0%E5%8D%97%E9%80%B1%E6%9C%AB%E6%B4%BB%E5%8B%95%EF%BD%9C2026%E8%81%96%E8%
+ AA%95%E9%80%A3%E5%81%87%E3%80%81%E6%A3%AE%E4%B9%8B%E5%B8%82%E8%81%96%E8%AA
+ %95%E6%9D%91/\n全台親子活動地圖 https://i220n284.github.io/taiwan-
+ family-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://www.gliserland.com/12-25%E3%80%8112-26%E3%80%8112-27-%E5%8F%B0%
+ E5%8D%97%E9%80%B1%E6%9C%AB%E6%B4%BB%E5%8B%95%EF%BD%9C2026%E8%81%96%E8%AA%9
+ 5%E9%80%A3%E5%81%87%E3%80%81%E6%A3%AE%E4%B9%8B%E5%B8%82%E8%81%96%E8%AA%95%
+ E6%9D%91/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-577@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:2026屏東風域祭（牡丹遊客中心）
+LOCATION:牡丹遊客中心，屏東縣牡丹鄉牡丹遊客中心
+DESCRIPTION:主辦：屏東風域祭主辦單位\n時間：依單場公告\
+ n費用：未載明\n來源：集時通（市集彙整） https://jstmarke
+ t.tw/news/weekly-markets-20261221\n全台親子活動地圖 https://i220n2
+ 84.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://jstmarket.tw/news/weekly-markets-20261221
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

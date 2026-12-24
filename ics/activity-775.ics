@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-775@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:2026臺南聖誕燈節「雙生聖誕樹」
+LOCATION:河樂廣場及新營文化中心，臺南市中西區（河樂廣
+ 場及新營文化中心）
+DESCRIPTION:主辦：臺南市政府觀光旅遊局\n時間：每日17:30-2
+ 2:30亮燈\n報名：免報名\n來源：臺南市政府全球資訊網 ht
+ tps://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849066\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8849066
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

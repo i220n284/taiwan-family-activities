@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-809@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:下一站天后｜跟著媽祖遊馬祖—島嶼共響集章活動
+LOCATION:馬祖各島集章點，兌換於福澳碼頭旅運大樓活動服
+ 務台，連江縣南竿鄉福澳碼頭旅運大樓
+DESCRIPTION:主辦：連江縣交通旅遊局\n來源：馬祖卡蹓趣 htt
+ ps://www.facebook.com/go.to.matsu/posts/pfbid0d7ZALHQdhBRxHCWhZhjGtcm6PxmB
+ tDswtYnvjyDR3pEiJ2s1XVD6qX15VyGWCMafl\n全台親子活動地圖 https://i2
+ 20n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.facebook.com/go.to.matsu/posts/pfbid0d7ZALHQdhBRxHCWhZhjGtc
+ m6PxmBtDswtYnvjyDR3pEiJ2s1XVD6qX15VyGWCMafl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

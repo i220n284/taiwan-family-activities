@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-523@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:桃園週日兒童電影院（115年12月）
+LOCATION:桃園市立圖書館文化局分館4樓兒童室，桃園市桃
+ 園區縣府路21號4樓
+DESCRIPTION:主辦：桃園市立圖書館\n時間：週日14:00-16:00\n費
+ 用：免費\n報名：免報名\n來源：桃園市政府活動平台 htt
+ ps://typass.tycg.gov.tw/activity/view?uuid=a1109f44-d69e-4bab-8eed-02a8241
+ dbbeb\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-a
+ ctivities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://typass.tycg.gov.tw/activity/view?uuid=a1109f44-d69e-4bab-8eed-0
+ 2a8241dbbeb
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

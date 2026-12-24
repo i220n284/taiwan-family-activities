@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-777@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:2027台南好Young跨年晚會
+LOCATION:永華市政中心西側廣場，臺南市安平區永華路二段
+ 6號
+DESCRIPTION:主辦：臺南市政府\n時間：18:00-24:30\n費用：免費
+ \n報名：免報名\n來源：臺南市政府全球資訊網 https://www.
+ tainan.gov.tw/News_Content.aspx?n=--sanitized--&s=8852478&Create=1\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.tainan.gov.tw/News_Content.aspx?n=--sanitized--&s=8852478&C
+ reate=1
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

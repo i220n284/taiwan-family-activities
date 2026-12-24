@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-667@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:澎湖時光大冒險—尋找岩石與化石的秘密
+LOCATION:澎湖生活博物館、澎湖化石館，澎湖縣馬公市中華
+ 路236號（澎湖化石館）
+DESCRIPTION:主辦：澎湖縣政府文化局\n適合：國小三至六年
+ 級\n時間：09:00-16:30（08:30報到）\n費用：每人NT$200\n報名
+ ：文化局網站報名，12/20 16:30截止\n來源：澎湖縣政府文
+ 化局 https://www.facebook.com/phhcc.gov/posts/pfbid0Uez55c4Jyh9cg7gWRpVy
+ ggY9w8mmitffk4SX5XURwrLJdkFFeLi7u3p6S9tT4VhXl\n全台親子活動地圖 ht
+ tps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/phhcc.gov/posts/pfbid0Uez55c4Jyh9cg7gWRpVyggY9
+ w8mmitffk4SX5XURwrLJdkFFeLi7u3p6S9tT4VhXl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

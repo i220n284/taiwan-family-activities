@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-490@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:2026年1月【雲林布袋戲館-《傳藝之魂‧黃海岱與戲
+ 偶之道》特展】
+LOCATION:雲林布袋戲館，雲林縣虎尾鎮林森路一段498號
+DESCRIPTION:主辦：雲林縣政府文化觀光處\n時間：10:00起\n來
+ 源：文化部全國藝文活動資訊系統（全國藝文活動資訊
+ 系統） https://www.facebook.com/yunlin.puppet\n全台親子活動地圖
+  https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/yunlin.puppet
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

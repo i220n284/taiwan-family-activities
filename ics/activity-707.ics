@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-707@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2026嘉義市國際管樂節
+LOCATION:文化公園、中正公園、嘉義市政府文化局音樂廳，
+ 嘉義市文化公園及中正公園
+DESCRIPTION:主辦：嘉義市政府文化局\n時間：戶外音樂會2026
+ /12/20-2027/1/1，場次依官網\n費用：戶外音樂會免費；室內
+ 場部分售票、部分免費索票\n報名：室內售票/索票依官
+ 網公告\n來源：嘉義市觀光旅遊網 https://travel.chiayi.gov.tw/
+ ActivityInfo/C000001?ID=1460f34e-af3f-4b47-8c08-21c59f54332b&PageIndex=1&P
+ ageType=1\n全台親子活動地圖 https://i220n284.github.io/taiwan-fami
+ ly-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=1460f34e-af3f-4b47
+ -8c08-21c59f54332b&PageIndex=1&PageType=1
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

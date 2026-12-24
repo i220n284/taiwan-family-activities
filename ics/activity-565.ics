@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-565@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:FOCASA《屏東野馬戲》
+LOCATION:屏東縣民公園，屏東縣屏東市屏東縣民公園
+DESCRIPTION:主辦：屏東縣政府文化處、FOCASA馬戲團\n時間：
+ 依現場公告\n費用：戶外體驗免費；主秀售票已完售\n來
+ 源：中央社（彙整縣府新聞稿） https://www.cna.com.tw/news/alo
+ c/202612160225.aspx\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.cna.com.tw/news/aloc/202612160225.aspx
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

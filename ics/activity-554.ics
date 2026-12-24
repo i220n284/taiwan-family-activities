@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-554@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:2026三義茶花節慶
+LOCATION:三義木雕博物館前廣場，苗栗縣三義鄉廣聲新城88
+ 號（三義木雕博物館前廣場）
+DESCRIPTION:主辦：三義鄉農會\n時間：依活動公告\n費用：
+ 免費入場，消費自理\n報名：免報名\n來源：行銷人（苗
+ 栗縣政府新聞稿） https://www.marketersgo.com/%e5%aa%92%e9%ab%94%e6
+ %96%b0%e8%81%9e/202612/2026%e4%b8%89%e7%be%a9%e8%8c%b6%e8%8a%b1%e7%af%80%e
+ 6%85%b612%e6%9c%8819%e6%97%a5%e9%96%8b%e5%b9%95%e3%80%80%e6%9c%a8%e9%9b%95
+ %e5%8d%9a%e7%89%a9%e9%a4%a8%e6%8e%a8%e5%85%a9%e5%a4%a7%e7%89%b9%e5%b1%95/\
+ n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activit
+ ies/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.marketersgo.com/%e5%aa%92%e9%ab%94%e6%96%b0%e8%81%9e/202612
+ /2026%e4%b8%89%e7%be%a9%e8%8c%b6%e8%8a%b1%e7%af%80%e6%85%b612%e6%9c%8819%e
+ 6%97%a5%e9%96%8b%e5%b9%95%e3%80%80%e6%9c%a8%e9%9b%95%e5%8d%9a%e7%89%a9%e9%
+ a4%a8%e6%8e%a8%e5%85%a9%e5%a4%a7%e7%89%b9%e5%b1%95/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

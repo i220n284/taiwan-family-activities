@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-560@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:臺灣新年數鳥嘉年華 NYBC Taiwan－2027觀霧樣區
+LOCATION:觀霧國家森林遊樂區遊客中心，苗栗縣泰安鄉梅園
+ 村8鄰觀霧1-3號
+DESCRIPTION:主辦：農業部林業及自然保育署新竹分署\n適合
+ ：未成年須成人陪同\n時間：12/31 14:00至1/1 12:00\n費用：
+ 免費\n報名：ACCUPASS報名\n來源：ACCUPASS https://www.accupass.co
+ m/go/2026-05-Guanwu\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.accupass.com/go/2026-05-Guanwu
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

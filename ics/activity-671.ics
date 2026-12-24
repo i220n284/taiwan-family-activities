@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-671@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027澎湖縣跨年晚會
+LOCATION:澎湖縣政府廣場，澎湖縣馬公市治平路32號（縣政
+ 府廣場）
+DESCRIPTION:主辦：澎湖縣政府\n時間：12/31 19:00-1/1 00:10\n來
+ 源：幸福貝兒民宿 https://www.facebook.com/permalink.php?story_fbid
+ =pfbid0cMyyCq7AKCFcFaJ9KB7Azn1rR51sXA3i2EcfngaUNysWFo29nJ7cnhL9x12PKC2Ql&i
+ d=100063922485709\n全台親子活動地圖 https://i220n284.github.io/tai
+ wan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid0cMyyCq7AKCFcFaJ
+ 9KB7Azn1rR51sXA3i2EcfngaUNysWFo29nJ7cnhL9x12PKC2Ql&id=100063922485709
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-571@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:海生館聖誕蝦趴
+LOCATION:國立海洋生物博物館，屏東縣車城鄉後灣（國立海
+ 洋生物博物館）
+DESCRIPTION:主辦：國立海洋生物博物館\n時間：依館方公告\
+ n費用：依館方公告（入館門票另計）\n來源：DishTsai（彙
+ 整海生館資訊） https://dishtsai.com/nmmba-aquarium/\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://dishtsai.com/nmmba-aquarium/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-765@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20270510
+TRANSP:TRANSPARENT
+SUMMARY:2026-2027工藝遶境系列《不只是工藝｜尋找土地行蹤
+ 》
+LOCATION:國立臺灣工藝研究發展中心工藝文化館1-3樓，南投
+ 縣草屯鎮中正路573號
+DESCRIPTION:主辦：國立臺灣工藝研究發展中心\n時間：展期2
+ 026年6月5日至2027年5月9日\n費用：不售票\n報名：洽主辦
+ 單位\n來源：國立臺灣工藝研究發展中心工藝遶境展覽網
+ 站 https://expo.ntcri.gov.tw/home/zh-tw/activitylist/7510631\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://expo.ntcri.gov.tw/home/zh-tw/activitylist/7510631
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

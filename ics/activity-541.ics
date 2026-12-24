@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-541@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:台語親子海翁自然故事課
+LOCATION:新竹縣立總圖書館3F綻光講堂，新竹縣竹北市自強
+ 三路155號
+DESCRIPTION:主辦：新竹縣立總圖書館\n適合：2-8歲親子\n時
+ 間：10:00-12:00\n費用：免費\n報名：事先報名，限15組\n來
+ 源：WeKenGo活動頁（主辦資訊轉載） https://www.wekengo.tw/even
+ t/xjhYoC/tai-yu-chang-er-tong-yu-qin-zi-xi-lie-ni-zhi-dao-jing-yu-de\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.wekengo.tw/event/xjhYoC/tai-yu-chang-er-tong-yu-qin-zi-xi-l
+ ie-ni-zhi-dao-jing-yu-de
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

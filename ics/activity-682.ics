@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-682@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270209
+TRANSP:TRANSPARENT
+SUMMARY:金門縣林務所迎新春農業展系列活動—春節園遊會
+LOCATION:林務所森林公園入口處停車場，金門縣金沙鎮林務
+ 所森林公園
+DESCRIPTION:主辦：金門縣林務所\n時間：09:00-16:00\n來源：金
+ 門日報 http://www.kmdn.gov.tw/1117/1271/1272/592657\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:http://www.kmdn.gov.tw/1117/1271/1272/592657
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

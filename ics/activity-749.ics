@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-749@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:書頁裡的手作風景（卦山植物藍曬明信片／創意藏
+ 書票熱縮片）
+LOCATION:彰化縣立圖書館2樓兒童說故事區，彰化縣彰化市
+ 中山路二段500號
+DESCRIPTION:主辦：彰化縣文化局\n適合：建議國小中年級以
+ 上，國小學童須家長陪同\n時間：1/9、1/16 14:00-15:30\n費用
+ ：官方未列費用\n報名：13:40起排隊領號碼牌，額滿為止\
+ n來源：彰化縣文化局 https://www.bocach.gov.tw/News_Content.aspx?n
+ =19&sms=9967&s=54702\n全台親子活動地圖 https://i220n284.github.io/
+ taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://www.bocach.gov.tw/News_Content.aspx?n=19&sms=9967&s=54702
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

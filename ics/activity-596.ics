@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-596@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:花蓮幸福聖誕城「OPEN TABLE愛的辦桌」與聖誕胖卡市
+ 集
+LOCATION:花蓮縣政府前石雕公園，花蓮縣花蓮市府前路17號
+ 周邊
+DESCRIPTION:主辦：花蓮縣政府\n時間：市集12/23-27每日15:00-21
+ :00\n費用：免費參觀，市集消費另計\n來源：民視新聞（
+ 縣府廣告） https://www.ftvnews.com.tw/news/detail/2026C16W0419\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.ftvnews.com.tw/news/detail/2026C16W0419
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-758@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:2026草屯聖誕煙火嘉年華
+LOCATION:草屯鎮演藝中心天幕（12/24）、草屯酷比樂園旁運
+ 動公園（12/25-26），南投縣草屯鎮
+DESCRIPTION:主辦：南投縣草屯鎮公所\n時間：12/24 19:00-21:00
+ ；12/25-26 15:00-21:00\n費用：洽主辦單位\n報名：洽主辦單
+ 位\n來源：蘇澳鎮公所轉知南投縣草屯鎮公所活動訊息 ht
+ tps://www.suao.gov.tw/News_Content.aspx?n=8897&s=414356\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.suao.gov.tw/News_Content.aspx?n=8897&s=414356
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

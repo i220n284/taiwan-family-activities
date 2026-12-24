@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-404@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:英文演講會
+LOCATION:國立公共資訊圖書館中興分館，南投縣南投市中興
+ 新村光華路 123 號
+GEO:23.949518;120.694397
+DESCRIPTION:主辦：國際演講會第67地區\n時間：19:00起\n費用
+ ：保證金+2000\n來源：文化部全國藝文活動資訊系統（全
+ 國藝文活動資訊系統） https://www.facebook.com/NLPICH\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/NLPICH
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

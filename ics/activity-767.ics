@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-767@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270211
+TRANSP:TRANSPARENT
+SUMMARY:故宮南院2027農曆春節開放參觀／兒童創意中心
+LOCATION:國立故宮博物院南部院區，嘉義縣太保市故宮大道
+ 888號
+GEO:23.473488;120.292452
+DESCRIPTION:主辦：國立故宮博物院南部院區\n時間：展廳及
+ 兒童創意中心09:00–18:00；2027-02-05除夕提早至16:00閉館；
+ 園區05:00–22:00\n費用：一般參觀券NT$150；符合資格者憑
+ 證免費\n報名：依館方參觀規定購票入館\n來源：國立故
+ 宮博物院 https://www.npm.edu.tw/News-Content.aspx?sno=03014736&l=1&ids
+ tr=MDEwMDAwMDE=\n全台親子活動地圖 https://i220n284.github.io/taiwa
+ n-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://www.npm.edu.tw/News-Content.aspx?sno=03014736&l=1&idstr=MDEwMDA
+ wMDE=
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

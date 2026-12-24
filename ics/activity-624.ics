@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-624@i220n284.github.io
+DTSTAMP:20261224T150828Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+SUMMARY:2027加點魔法寒假營「魔科怪奇博物館」（板橋場）
+LOCATION:板橋民權202共享空間，新北市板橋區民權路202巷7
+ 弄2號B1
+DESCRIPTION:主辦：加點魔法\n適合：國小1-6年級\n時間：每
+ 日09:00-16:30\n費用：原價10\,888元，團報優惠另計\n報名：
+ 線上報名\n來源：加點魔法 https://www.plus-magic.com/post/2027-w
+ inter-camp\n全台親子活動地圖 https://i220n284.github.io/taiwan-fam
+ ily-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.plus-magic.com/post/2027-winter-camp
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
