@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1137@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:《我們 台灣》攝影特展
+LOCATION:池上穀倉藝術館，臺東縣池上鄉池上穀倉藝術館
+DESCRIPTION:主辦：池上穀倉藝術館\n費用：全票50元、半票20
+ 元\n來源：linego.me https://www.linego.me/news/6788\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6788
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

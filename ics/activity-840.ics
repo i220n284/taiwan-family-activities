@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-840@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:老歌神韻風華再現音樂會
+LOCATION:衛武營國家藝術文化中心表演廳，高雄市鳳山區三
+ 多一路1號
+GEO:22.6230179238508;120.342434118507
+DESCRIPTION:時間：19:30起\n來源：文化部全國藝文活動資訊
+ 系統（OPENTIX兩廳院文化生活） https://www.opentix.life/program/
+ 2105958106013474816\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.opentix.life/program/2105958106013474816
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

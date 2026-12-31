@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1212@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:森㗊市・迎春公益市集
+LOCATION:檜意森活村，嘉義市東區共和路356巷3號
+GEO:23.48658;120.45397
+DESCRIPTION:主辦：森㗊市\n費用：免費入場\n來源：集時通20
+ 27年1月市集懶人包 https://jstmarket.tw/news/monthly-markets-202701\
+ n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activit
+ ies/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://jstmarket.tw/news/monthly-markets-202701
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

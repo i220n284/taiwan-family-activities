@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1237@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:國立體育大學2027寒假全美營
+LOCATION:國立體育大學，桃園市龜山區文化一路250號
+DESCRIPTION:主辦：國立體育大學\n適合：幼兒園大班～國小
+ 五年級\n時間：全期1/21-2/3共10天（不含假日），可選梯
+ 次\n費用：全期共32\,600元；第三梯次共9\,800元（其餘梯
+ 次見簡章）\n報名：即日起至額滿為止\n來源：國立體育
+ 大學2027寒假全美營簡章 https://www.wcjps.tyc.edu.tw/uploads/17972
+ 13385027NhsMH8h8.pdf\n全台親子活動地圖 https://i220n284.github.io/
+ taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://www.wcjps.tyc.edu.tw/uploads/1797213385027NhsMH8h8.pdf
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

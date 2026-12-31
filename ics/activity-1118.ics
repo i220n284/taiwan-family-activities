@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1118@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:【新北市立圖書館青少年圖書館】116年1月彩虹故事
+ 屋
+LOCATION:新北市青少年圖書館4樓兒童室親子共讀區，新北
+ 市新店區安康路2段151號
+DESCRIPTION:主辦：新北市立圖書館\n適合：學齡前及國小兒
+ 童\n時間：1/9、1/17、1/23、1/30 15:00–16:00\n費用：免費\n報
+ 名：無需報名\n來源：新北市政府 https://www.ntpc.gov.tw/ch/ho
+ me.jsp?id=31&dataserno=9af9c9c0e33e1773cc5b72815105939e\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.ntpc.gov.tw/ch/home.jsp?id=31&dataserno=9af9c9c0e33e1773cc5
+ b72815105939e
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

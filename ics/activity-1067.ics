@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1067@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:花蓮婦幼親創園區・新年祈福萬字結掛飾親子手作
+LOCATION:夢想50+咖啡館，花蓮縣新城鄉夢想50+咖啡館
+DESCRIPTION:主辦：花蓮縣政府婦幼親創園區\n適合：7-12歲\n
+ 時間：14:00-16:00\n費用：100元/組\n報名：線上報名\n來源
+ ：花蓮縣政府 https://www.facebook.com/hlgov/posts/pfbid027GnvBBUBToF
+ xe29tjNwufcTGtB91ES5Wiyig6eoCzXrZBP2HQXbVQnN2ArKFco6xl\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/hlgov/posts/pfbid027GnvBBUBToFxe29tjNwufcTGtB9
+ 1ES5Wiyig6eoCzXrZBP2HQXbVQnN2ArKFco6xl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1251@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:漁樂圖－知漁之樂特展
+LOCATION:國立故宮博物院南部院區2樓S203，嘉義縣太保市故
+ 宮大道888號
+DESCRIPTION:主辦：國立故宮博物院南部院區\n時間：開館時
+ 間內（週一休館，免費日除外）\n費用：依故宮南院門票
+ 規定\n來源：國立故宮博物院 https://www.npm.gov.tw/Exhibition-C
+ ontent.aspx?sno=04014703&l=1\n全台親子活動地圖 https://i220n284.gi
+ thub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://www.npm.gov.tw/Exhibition-Content.aspx?sno=04014703&l=1
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

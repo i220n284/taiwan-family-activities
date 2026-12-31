@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1105@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:麥可．克雷格-馬丁特展｜World in Color
+LOCATION:高雄市立美術館101-103展覽室，高雄市鼓山區美術
+ 館路80號
+GEO:22.6566968;120.2865511
+DESCRIPTION:主辦：高雄市立美術館\n時間：週二至週日09:30-1
+ 7:30，週一休館\n費用：依高美館售票公告\n報名：購票入
+ 場\n來源：高雄市立美術館 https://www.kmfa.gov.tw/ActivitiesDeta
+ ilC005100.aspx?Cond=4e73757d-ec1a-4a30-bcf8-30deb6ca3f3c\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.kmfa.gov.tw/ActivitiesDetailC005100.aspx?Cond=4e73757d-ec1a
+ -4a30-bcf8-30deb6ca3f3c
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

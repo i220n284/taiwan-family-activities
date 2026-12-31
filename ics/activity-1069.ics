@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1069@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:遠百花蓮童樂園・達摩存錢筒彩繪
+LOCATION:遠東百貨花蓮店2樓童裝區，花蓮縣花蓮市遠東百
+ 貨花蓮店
+DESCRIPTION:主辦：遠東百貨花蓮店\n時間：14:00\n費用：會員
+ 100元、非會員150元\n報名：線上報名\n來源：遠東百貨 花
+ 蓮店 https://www.facebook.com/groups/fedshualien.kids/permalink/45785302
+ 05748649/\n全台親子活動地圖 https://i220n284.github.io/taiwan-fami
+ ly-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.facebook.com/groups/fedshualien.kids/permalink/457853020574
+ 8649/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1076@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:獨角獸的奇幻花園《冰與沙的魔法冒險》
+LOCATION:樹德半山夢工廠1F，南投縣南投市工業南六路6號
+DESCRIPTION:主辦：半山夢工廠／夏朵文創\n時間：依半山夢
+ 工廠營業時間\n費用：未公布（手作與商品另計）\n來源
+ ：半山夢工廠 Babbuza Dreamfactory Facebook https://www.facebook.com/
+ reel/40803250399318631/\n全台親子活動地圖 https://i220n284.github.
+ io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.facebook.com/reel/40803250399318631/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

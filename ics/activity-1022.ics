@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1022@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:田中斑馬熊讚！購物節
+LOCATION:彰化高鐵站廣場（彰高三號廣場公園）
+DESCRIPTION:主辦：彰化縣田中鎮公所\n時間：2027-01-01至01-03
+ 每日10:00-20:00；12/31跨年晚會\n報名：自由參加（輕旅行/
+ 消費券依現場公告）\n來源：理財周刊報導 https://www.money
+ weekly.com.tw/ArticleData/Info/Article/272801\n全台親子活動地圖 ht
+ tps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://www.moneyweekly.com.tw/ArticleData/Info/Article/272801
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

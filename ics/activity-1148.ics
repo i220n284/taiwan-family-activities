@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1148@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:苗栗縣立圖書館「故事迎新春，閱讀好時光」志工
+ 說故事
+LOCATION:苗栗縣立圖書館1樓兒童閱覽區，苗栗縣苗栗市自
+ 治路50號
+GEO:24.566;120.8204
+DESCRIPTION:主辦：苗栗縣立圖書館\n適合：0至5歲嬰幼兒、
+ 幼兒園及國小低中年級與家長\n時間：週三15:00-16:00、週
+ 六日10:00-11:00\n費用：免費\n報名：免報名，自由入場\n來
+ 源：蕃新聞（苗栗縣政府資訊） https://n.yam.com/Article/20261
+ 221698776\n全台親子活動地圖 https://i220n284.github.io/taiwan-fami
+ ly-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://n.yam.com/Article/20261221698776
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

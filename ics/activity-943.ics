@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-943@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:2027TIFA 莎士比亞的妹妹們的劇團《委託創作》
+LOCATION:國家戲劇院，臺北市中正區中山南路21之1號，愛國
+ 東路側
+GEO:25.035357131907;121.51817396100923
+DESCRIPTION:時間：14:30起\n來源：文化部全國藝文活動資訊
+ 系統（OPENTIX兩廳院文化生活） https://www.opentix.life/program/
+ 2102718089729351681\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.opentix.life/program/2102718089729351681
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

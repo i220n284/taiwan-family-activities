@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1041@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:臺南市兒童館116年1月常態課程
+LOCATION:臺南市兒童福利服務中心-兒童館
+DESCRIPTION:主辦：臺南市兒童福利服務中心\n適合：幼兒（
+ 每位幼兒須由1名成人全程陪同）\n時間：各課程時間見
+ 育兒資源網報名頁\n費用：常態活動免費參加\n報名：12/2
+ 3中午12點起於臺南市育兒資源網報名，名額有限\n來源：
+ 臺南市兒童福利服務中心-兒童館 https://www.facebook.com/10006
+ 4792263650/posts/pfbid02ymht1XacgPrwf4E8HUfcq6GeAmgZRDURw7gBoq5YTiySVaeKgD
+ o3viZDqj4b2jVkl/\n全台親子活動地圖 https://i220n284.github.io/taiw
+ an-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://www.facebook.com/100064792263650/posts/pfbid02ymht1XacgPrwf4E8H
+ Ufcq6GeAmgZRDURw7gBoq5YTiySVaeKgDo3viZDqj4b2jVkl/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

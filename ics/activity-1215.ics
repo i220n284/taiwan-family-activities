@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1215@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:愛木村觀光工廠・入園與木作DIY體驗
+LOCATION:愛木村休閒觀光工廠，嘉義市文化路909-3號
+DESCRIPTION:主辦：愛木村觀光工廠\n適合：3歲以上購票；未
+ 滿12歲DIY需成人陪同\n時間：09:00-17:30，最晚17:00入場；週
+ 二休館（寒暑假例外）\n費用：3歲以上入園150元含50元折
+ 抵券；DIY方案另計\n報名：線上購票選日期，DIY提前10分
+ 鐘報到\n來源：雄獅旅遊票券頁 https://activity.liontravel.com/
+ detail/G26000L7-%e5%98%89%e7%be%a9-%e6%84%9b%e6%9c%a8%e6%9d%91%e8%a7%80%e5
+ %85%89%e5%b7%a5%e5%bb%a0-%e5%85%a5%e5%9c%92%e9%96%80%e7%a5%a8-%e6%9c%a8%e4
+ %bd%9cDIY%e9%ab%94%e9%a9%97?Foreign=0\n全台親子活動地圖 https://i2
+ 20n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://activity.liontravel.com/detail/G26000L7-%e5%98%89%e7%be%a9-%e6%
+ 84%9b%e6%9c%a8%e6%9d%91%e8%a7%80%e5%85%89%e5%b7%a5%e5%bb%a0-%e5%85%a5%e5%9
+ c%92%e9%96%80%e7%a5%a8-%e6%9c%a8%e4%bd%9cDIY%e9%ab%94%e9%a9%97?Foreign=0
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

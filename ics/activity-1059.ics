@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1059@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:moo 我是一隻快樂牛
+LOCATION:微亮親子空間，臺北市中山區吉林路144巷20號
+DESCRIPTION:主辦：滴滴兒森\n適合：1.5–3歲小齡、3–5歲大
+ 齡\n時間：50分鐘課程＋20分鐘課後遊戲區，場次依報名
+ 頁\n費用：依報名頁公告\n報名：線上報名，依報名頁公
+ 告\n來源：滴滴兒森 ｜ Hello I’m maomao（@thedrippyforest） ht
+ tps://www.instagram.com/p/DhRuKazGFfp/\n全台親子活動地圖 https://i
+ 220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://www.instagram.com/p/DhRuKazGFfp/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

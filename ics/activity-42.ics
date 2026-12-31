@@ -5,21 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-42@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
 SUMMARY:文山劇場2027年《親子玩藝》活動系列
-LOCATION:文山劇場，臺北市文山區景文街32號
-GEO:24.992;121.54122
-DESCRIPTION:主辦：臺北市藝文推廣處\n時間：指定週六10:00
- 起\n費用：需購票，詳見售票連結\n報名：OPENTIX購票\n來
- 源：WeKenGo https://www.wekengo.tw/event/U6gpLW/wen-shan-ju-chang-2027-n
- ian-qin-zi-wan-yi-huo-dong-xi-lie\n全台親子活動地圖 https://i220n2
- 84.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
- 的時間、地點與報名狀態。
-URL:https://www.wekengo.tw/event/U6gpLW/wen-shan-ju-chang-2027-nian-qin-zi-
- wan-yi-huo-dong-xi-lie
+LOCATION:文山劇場，臺北市文山區景文街32號，捷運景美站1
+ 號出口
+GEO:24.9920754;121.5411678
+DESCRIPTION:時間：10:00起\n來源：文化部全國藝文活動資訊
+ 系統（OPENTIX兩廳院文化生活） https://www.opentix.life/program/
+ 2120402465031839745\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.opentix.life/program/2120402465031839745
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

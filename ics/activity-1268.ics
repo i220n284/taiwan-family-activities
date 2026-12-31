@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1268@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027金門元旦升旗典禮暨健走活動（五鄉鎮）
+LOCATION:金城鎮、金湖鎮、金沙鎮、金寧鄉、烈嶼鄉五處，
+ 金門縣金城鎮、金湖鎮、金沙鎮、金寧鄉、烈嶼鄉五處
+DESCRIPTION:主辦：金門縣政府觀光處\n時間：2027-01-01 06:00起
+ \n來源：金門觀光逗陣行 Facebook https://www.facebook.com/kmtdgo/
+ posts/pfbid0xLGVqjfTe49rhHASVxXAJeeTv7qTRjZGMDvtRx7JsKDrkyUWVNS7Nwk6UtycVB
+ rAl\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-act
+ ivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://www.facebook.com/kmtdgo/posts/pfbid0xLGVqjfTe49rhHASVxXAJeeTv7q
+ TRjZGMDvtRx7JsKDrkyUWVNS7Nwk6UtycVBrAl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

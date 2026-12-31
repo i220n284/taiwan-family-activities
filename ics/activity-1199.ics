@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1199@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:屏東黑豬牧場探祕日
+LOCATION:屏東黑豬牧場（鹽埔鄉，詳細地點報名後通知）
+DESCRIPTION:主辦：凱西親子團\n時間：10:00-14:00（2/4、2/9、2/
+ 27三場次）\n費用：國中以上700元、國小兒童350元、學齡
+ 前幼兒100元；包水餃DIY加購200元/份\n報名：貼文留言「
+ 黑豬牧場+日期+幾大幾小」，主辦私訊詳情\n來源：Faceboo
+ k社團貼文（Cathy Fu） https://www.facebook.com/groups/68074120295391
+ 6/permalink/1929926724702018/\n全台親子活動地圖 https://i220n284.g
+ ithub.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://www.facebook.com/groups/680741202953916/permalink/1929926724702
+ 018/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

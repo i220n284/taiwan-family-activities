@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1064@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:2026花蓮國際石雕藝術季主題特展《化生 Co-Becoming》
+LOCATION:花蓮縣石雕博物館，花蓮縣花蓮市文復路8號
+DESCRIPTION:主辦：花蓮縣政府\n時間：09:00-17:00，週一休館\n
+ 費用：全票20元、半票10元\n來源：文化部iCulture https://clo
+ ud.culture.tw/frontsite/inquiry/eventInquiryAction.do?method=showEventDeta
+ il&uid=6aeaf13f26b3245efc753786\n全台親子活動地圖 https://i220n284
+ .github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://cloud.culture.tw/frontsite/inquiry/eventInquiryAction.do?method
+ =showEventDetail&uid=6aeaf13f26b3245efc753786
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

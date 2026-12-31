@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-592@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
 SUMMARY:興創村市集「聖誕小鎮」
 LOCATION:中興文化創意園區，宜蘭縣五結鄉中正路二段6之8
  號
+GEO:24.69429;121.76975
 DESCRIPTION:主辦：興創村市集\n時間：依主辦公告\n費用：
  自由逛市集，消費另計\n來源：新宜蘭民宿網彙整 https://
  www.ilanbnb.tw/news/yilan-constitution-day-holiday-events-2026-12-25-to-12

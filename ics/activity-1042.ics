@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1042@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:南瀛親子館116年1月份活動
+LOCATION:臺南市南瀛親子館暨新營區親子悠遊館
+DESCRIPTION:主辦：臺南市政府社會局（委託崑山科技大學辦
+ 理）\n時間：各活動時間見1月份活動公告表\n費用：公告
+ 未載費用\n報名：12/22 10:00起於臺南市育兒資源網線上報
+ 名\n來源：臺南市南瀛親子館暨新營區親子悠遊館 https://
+ www.facebook.com/100067507592058/posts/pfbid0Y9uJzDfsoaqyw6PstZDT3aSXLZbJp
+ 7iqCeK7v2sqqZBLNUEJWeAeLU5Knz7TCr81l/\n全台親子活動地圖 https://i2
+ 20n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.facebook.com/100067507592058/posts/pfbid0Y9uJzDfsoaqyw6PstZ
+ DT3aSXLZbJp7iqCeK7v2sqqZBLNUEJWeAeLU5Knz7TCr81l/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-562@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
@@ -13,6 +13,7 @@ SUMMARY:2027維也納愛樂新年音樂會—全球衛星直播（衛武營
  戶外劇場）
 LOCATION:衛武營國家藝術文化中心戶外劇場，高雄市鳳山區
  三多一路1號
+GEO:22.6230179238508;120.342434118507
 DESCRIPTION:主辦：衛武營國家藝術文化中心\n適合：建議7歲
  以上\n時間：16:00暖場；18:00直播\n費用：免費\n來源：Deto
  ur Edit（彙整衛武營公告） https://www.detouredit.com/en/concert/2

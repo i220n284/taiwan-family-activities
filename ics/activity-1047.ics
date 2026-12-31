@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1047@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20260129
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:奇美博物館特展《埃及之王：法老》
+LOCATION:奇美博物館一樓特展廳，臺南市仁德區文華路二段
+ 66號
+GEO:22.93801;120.22609
+DESCRIPTION:主辦：奇美博物館\n時間：09:30-17:30，最後入場16
+ :30；週三與除夕休館\n費用：全票580元、優惠票480元\n報
+ 名：奇美官網及各售票平台購票，建議預約快速入場\n來
+ 源：非常寶貝 VeryBaby https://www.instagram.com/p/DhWXOAuj8Kl/\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.instagram.com/p/DhWXOAuj8Kl/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

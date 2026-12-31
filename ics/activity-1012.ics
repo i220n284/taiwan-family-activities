@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1012@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:積木光影展
+LOCATION:新竹大遠百
+GEO:24.80198;120.96478
+DESCRIPTION:主辦：新竹大遠百\n費用：免費索票\n報名：免
+ 費索票\n來源：逛展吧goevent https://goevent.tw/guides/winter-brea
+ k-family-2027\n全台親子活動地圖 https://i220n284.github.io/taiwan-
+ family-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://goevent.tw/guides/winter-break-family-2027
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

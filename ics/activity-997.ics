@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-997@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:宜蘭傳藝園區「湯圓選邊站」冬至湯圓活動
+LOCATION:宜蘭傳藝園區廣孝堂，宜蘭縣五結鄉季新村五濱路
+ 二段201號
+DESCRIPTION:主辦：全聯善美的文化藝術基金會\n時間：園區
+ 開放時間\n費用：需購入園門票\n來源：經濟日報 https://m
+ oney.udn.com/money/amp/story/122328/9917733\n全台親子活動地圖 http
+ s://i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://money.udn.com/money/amp/story/122328/9917733
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

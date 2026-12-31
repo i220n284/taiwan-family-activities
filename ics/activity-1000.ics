@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1000@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20270519
+TRANSP:TRANSPARENT
+SUMMARY:蘭陽博物館「正港宜蘭－烏石港正口兩百年」特展
+LOCATION:蘭陽博物館特展廳，宜蘭縣頭城鎮青雲路三段750號
+GEO:24.86956;121.83255
+DESCRIPTION:主辦：蘭陽博物館\n時間：09:00-17:00，週三休館\n
+ 費用：特展80元，宜蘭縣民50元\n來源：Gate25 https://gate25.t
+ w/guide-spot-lanyang-museum.html\n全台親子活動地圖 https://i220n28
+ 4.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://gate25.tw/guide-spot-lanyang-museum.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

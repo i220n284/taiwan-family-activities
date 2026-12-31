@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1175@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:雲林故事館糖都主題展與親子故事活動
+LOCATION:雲林故事館
+GEO:23.70908;120.43283
+DESCRIPTION:主辦：雲林故事館（糖都嘉年華活動06）\n時間
+ ：週三至週日10:00–18:00，逐場依館內公告\n費用：官方
+ 頁未載費用\n報名：沉浸式文化體驗為團體預約制，其餘
+ 依館內公告\n來源：慢遊雲林（雲林縣政府文化觀光處）
+  https://tour.yunlin.gov.tw/main/modules/MySpace/BlogList.php?sn=yunlin&cn
+ =ZC10366913\n全台親子活動地圖 https://i220n284.github.io/taiwan-fa
+ mily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://tour.yunlin.gov.tw/main/modules/MySpace/BlogList.php?sn=yunlin&
+ cn=ZC10366913
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

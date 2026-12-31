@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1039@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:2026漫月美行動《花現，啥代誌？》
+LOCATION:月之美術館（鹽水街區）
+DESCRIPTION:主辦：臺南市政府文化局／月之美術館\n時間：
+ 展期內街區展出，夜間作品點燈時間以官方公告為準\n費
+ 用：官方貼文未載票價\n報名：自由參觀\n來源：月之美
+ 術館 YueJin Art Museum https://www.facebook.com/YueJinArtMuseum/posts/pf
+ bid0JyeJbRSXUmWgJWjWGktPGA54AbM9oDiQL2artc69GSSXxWNhwaXG5P4QzPmcNYdul\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/YueJinArtMuseum/posts/pfbid0JyeJbRSXUmWgJWjWGk
+ tPGA54AbM9oDiQL2artc69GSSXxWNhwaXG5P4QzPmcNYdul
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

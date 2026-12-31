@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1256@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:菊島羊起風帆・跨海迎向2027跨年晚會
+LOCATION:澎湖縣政府廣場，澎湖縣馬公市澎湖縣政府廣場
+DESCRIPTION:主辦：澎湖縣政府\n時間：12/31 19:00-1/1 00:30\n來
+ 源：蕃新聞（澎湖縣政府公告轉載） https://n.yam.com/Article
+ /20261222450911\n全台親子活動地圖 https://i220n284.github.io/taiwa
+ n-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://n.yam.com/Article/20261222450911
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

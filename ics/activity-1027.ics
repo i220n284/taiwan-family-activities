@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1027@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:彰化親子音樂派對「從頭動到腳」
+LOCATION:慈愛教養院
+DESCRIPTION:適合：6歲以下（優先對象）\n時間：09:30-10:30\n
+ 費用：費用未公告，請洽主辦單位\n報名：2026-12-23 12:00 B
+ eClass開放，報名不代表錄取\n來源：VeryBaby Daily整理（查
+ 核日2026-12-23） https://daily.verybaby.tw/articles/14199-2027-january-
+ family-activities-taiwan\n全台親子活動地圖 https://i220n284.github
+ .io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://daily.verybaby.tw/articles/14199-2027-january-family-activities
+ -taiwan
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

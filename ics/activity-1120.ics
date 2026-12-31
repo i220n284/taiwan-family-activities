@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1120@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270128
+TRANSP:TRANSPARENT
+SUMMARY:【新北市立圖書館中和員山分館】116年1月彩虹故事
+ 屋
+LOCATION:新北市立圖書館中和員山分館2樓兒童室，新北市
+ 中和區民享街37號2樓
+DESCRIPTION:主辦：新北市政府文化局\n時間：1/2至1/27多場次
+ ，時間依活動頁\n費用：免費\n報名：無需報名\n來源：
+ 新北市政府 https://www.ntpc.gov.tw/ch/home.jsp?id=31&dataserno=2be407
+ 9b2940e19d71304278b264ff94\n全台親子活動地圖 https://i220n284.gith
+ ub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://www.ntpc.gov.tw/ch/home.jsp?id=31&dataserno=2be4079b2940e19d713
+ 04278b264ff94
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

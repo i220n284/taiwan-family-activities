@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1275@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:「下一站天后！跟著媽祖遊馬祖」島嶼共響旅行集
+ 章任務
+LOCATION:馬祖四鄉五島合作店家（福澳碼頭旅運大樓服務台
+ 兌換），連江縣馬祖四鄉五島合作店家（福澳碼頭旅運
+ 大樓服務台兌換）
+DESCRIPTION:主辦：連江縣交通旅遊局\n時間：活動期間內依
+ 各合作店家營業時間\n費用：集章卡免費領取；任務需消
+ 費或搭乘紀錄\n報名：至指定服務據點免費領取集章卡，
+ 兌換至福澳碼頭旅運大樓服務台或線上表單\n來源：商傳
+ 媒（轉載交旅局活動訊息） http://sunmedia.tw/news/collaborative
+ /37PnoorVSa5f1LfRamI1dz8T5RdLr89LmvJUoCXGBJxMqz44iYTF0WMOUc40pjbKjjFeCYZbd
+ uXfTkXxMfy7\n全台親子活動地圖 https://i220n284.github.io/taiwan-fa
+ mily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:http://sunmedia.tw/news/collaborative/37PnoorVSa5f1LfRamI1dz8T5RdLr89Lm
+ vJUoCXGBJxMqz44iYTF0WMOUc40pjbKjjFeCYZbduXfTkXxMfy7
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

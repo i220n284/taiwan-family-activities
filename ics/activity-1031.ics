@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1031@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+SUMMARY:2027寒假國小國中醫學科學營（彰化場）
+LOCATION:彰化市三民路237巷27號，彰化縣彰化市三民路237巷2
+ 7號
+DESCRIPTION:主辦：臺灣探究與實作教育學會\n適合：國小中
+ 高年級至國中學生\n時間：每梯次2天，時間依簡章\n費用
+ ：每梯次3900元（含午餐、實驗儀器、材料及講義）\n報
+ 名：網路報名至2027-01-20 24:00\n來源：活動簡章轉知頁 http
+ s://www.jips.kh.edu.tw/view/index.php?WebID=150&MainType=0&SubType=101&Mai
+ nMenuId=38685&SubMenuId=38686&DataId=350347&page=1&Work=View&TypeChange=&S
+ earchStr=\n全台親子活動地圖 https://i220n284.github.io/taiwan-fami
+ ly-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.jips.kh.edu.tw/view/index.php?WebID=150&MainType=0&SubType=
+ 101&MainMenuId=38685&SubMenuId=38686&DataId=350347&page=1&Work=View&TypeCh
+ ange=&SearchStr=
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

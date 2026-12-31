@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1143@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:成功親子館・海風吹來的手作時光
+LOCATION:臺東縣成功親子館，臺東縣成功鎮成功親子館
+DESCRIPTION:主辦：臺東縣成功親子館\n報名：報名參加\n來
+ 源：臺東縣成功親子館 https://www.facebook.com/permalink.php?stor
+ y_fbid=pfbid032d3ZnnDHzaKmF9AaTvqxcGmD4ZvcvwSXbCAEEbQYyXdYVHseGH9KHVXbTSxN
+ ntTjl&id=61560821256598\n全台親子活動地圖 https://i220n284.github.
+ io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid032d3ZnnDHzaKmF9
+ AaTvqxcGmD4ZvcvwSXbCAEEbQYyXdYVHseGH9KHVXbTSxNntTjl&id=61560821256598
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

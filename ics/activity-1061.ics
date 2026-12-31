@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1061@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270126
+TRANSP:TRANSPARENT
+SUMMARY:淡水金色水岸「河光時序」光雕展
+LOCATION:淡水金色水岸（淡水三期客船碼頭至金色水岸廣場
+ ）
+DESCRIPTION:主辦：新北市政府高灘地工程管理處\n時間：展
+ 期2026-12-20至2027-01-25；跨河煙火2026-12-31 20:27\n費用：未載
+ 明\n來源：新北市政府 https://www.ntpc.gov.tw/ch/home.jsp?id=e8ca9
+ 70cde5c00e1&dataserno=d669e826766076ef0906736d7d0a2e2a\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.ntpc.gov.tw/ch/home.jsp?id=e8ca970cde5c00e1&dataserno=d669e
+ 826766076ef0906736d7d0a2e2a
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

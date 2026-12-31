@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1163@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:虎尾親子館2027年1月活動「勇往植前過新年」
+LOCATION:虎尾親子館（綜合社會福利館1樓），雲林縣虎尾
+ 鎮光明路70號
+DESCRIPTION:主辦：虎尾親子館\n適合：0歲至學齡前，課程約
+ 8個月至6歲分齡；陪同大人須滿18歲至多2名\n時間：2027年
+ 1月課程，逐場時間依館方公告\n費用：入館與活動免費\n
+ 報名：BeClass兩梯報名：1/1–1/15課程2026-12-26 13:00開放、1/
+ 16–1/31課程2027-01-05 13:00開放\n來源：VeryBaby Daily親子活動
+ 整理（2026-12-23查核） https://daily.verybaby.tw/articles/14199-2027
+ -january-family-activities-taiwan\n全台親子活動地圖 https://i220n2
+ 84.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://daily.verybaby.tw/articles/14199-2027-january-family-activities
+ -taiwan
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

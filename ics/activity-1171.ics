@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1171@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:玩出新素養家長講座與扳手陀螺實作（虎尾山線場
+ ）
+LOCATION:虎尾國民中學（虎尾自造教育及科技中心）
+DESCRIPTION:主辦：雲林縣政府\n適合：本縣國民中小學學生
+ 家長，每場以50人為限\n時間：2027-01-22 08:30–12:40\n費用
+ ：公告未載費用\n報名：即日起至2027-01-15 12:00填Google表
+ 單報名\n來源：雲林縣學校轉知縣府公告 https://tnajh.ylc.ed
+ u.tw/News_Content.aspx?n=124283&s=407478\n全台親子活動地圖 https:/
+ /i220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://tnajh.ylc.edu.tw/News_Content.aspx?n=124283&s=407478
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

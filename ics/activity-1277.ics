@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1277@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:116年元旦升旗暨健行活動（南竿）
+LOCATION:福澳運動場，連江縣南竿鄉福澳運動場
+DESCRIPTION:主辦：連江縣政府\n時間：08:00開始\n報名：現場
+ 參加（來源未載報名方式）\n來源：馬祖日報 https://www.ma
+ tsu-news.gov.tw/news/article/247183\n全台親子活動地圖 https://i220
+ n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.matsu-news.gov.tw/news/article/247183
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

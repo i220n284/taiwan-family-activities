@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-889@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:《微光成星河》高雄中學校友管樂團第四屆室內樂
+ 音樂會
+LOCATION:高雄市音樂館，高雄市鹽埕區河西路99號
+GEO:22.6276246;120.2868631
+DESCRIPTION:時間：14:30起\n來源：文化部全國藝文活動資訊
+ 系統（OPENTIX兩廳院文化生活） https://www.opentix.life/program/
+ 2135909488239722497\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.opentix.life/program/2135909488239722497
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

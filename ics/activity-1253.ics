@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1253@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:長榮文苑酒店「扭轉幸福．耶誕傳愛」公益扭蛋
+LOCATION:長榮文苑酒店（嘉義）1樓大廳，嘉義縣太保市故
+ 宮大道777號
+DESCRIPTION:主辦：長榮文苑酒店（嘉義）攜手嘉義家扶中心
+ \n時間：酒店1樓大廳開放時間\n費用：每組300元\n報名：
+ 現場參加，限量500組\n來源：蕃新聞 https://n.yam.com/Article/
+ 20261218895766\n全台親子活動地圖 https://i220n284.github.io/taiwan
+ -family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://n.yam.com/Article/20261218895766
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

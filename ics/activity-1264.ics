@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1264@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:歲月縫隙裡的指尖繁花——金門素人手工藝聯展
+LOCATION:金門航空站藝文展區，金門縣金湖鎮金門航空站藝
+ 文展區
+DESCRIPTION:主辦：金門縣立博物館\n來源：金門日報 https://w
+ ww.kmdn.gov.tw/1117/1271/1272/592453/?cprint=pt\n全台親子活動地圖 
+ https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://www.kmdn.gov.tw/1117/1271/1272/592453/?cprint=pt
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

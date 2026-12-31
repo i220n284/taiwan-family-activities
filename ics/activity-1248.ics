@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1248@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:故宮郵記－院藏經典文物郵票展
+LOCATION:國立故宮博物院南部院區一樓大廳，嘉義縣太保市
+ 故宮大道888號
+DESCRIPTION:主辦：國立故宮博物院南部院區\n時間：開館時
+ 間內\n費用：免費參觀\n報名：免報名\n來源：中央社 http
+ s://www.cna.com.tw/news/acul/202612270062.aspx\n全台親子活動地圖 h
+ ttps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://www.cna.com.tw/news/acul/202612270062.aspx
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

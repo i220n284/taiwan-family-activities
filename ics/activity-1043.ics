@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1043@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:寶可夢耶誕樂園
+LOCATION:新光三越台南新天地
+DESCRIPTION:主辦：新光三越台南新天地\n時間：依百貨營業
+ 時間\n費用：市府公告未載票價\n報名：自由參觀\n來源
+ ：臺南市政府全球資訊網 https://www.tainan.gov.tw/News_Content.a
+ spx?n=13370&s=8852595\n全台親子活動地圖 https://i220n284.github.io
+ /taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8852595
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

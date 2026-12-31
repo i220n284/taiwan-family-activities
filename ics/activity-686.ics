@@ -5,19 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-686@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
 SUMMARY:2027暨大櫻花季
 LOCATION:國立暨南國際大學，南投縣埔里鎮大學路一號
 DESCRIPTION:主辦：國立暨南國際大學、交通部觀光署日月潭
- 國家風景區管理處\n時間：2027年1月21日至3月1日\n費用：
- 洽主辦單位\n報名：洽主辦單位\n來源：交通部觀光署 htt
- ps://www.tad.gov.tw/m1.aspx?sNo=0001019&lid=082066\n全台親子活動地
- 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
- 確認主辦公告的時間、地點與報名狀態。
-URL:https://www.tad.gov.tw/m1.aspx?sNo=0001019&lid=082066
+ 國家風景區管理處\n費用：未公布\n來源：交通部觀光署 
+ https://www.tad.gov.tw/m1.aspx?lid=082066&sNo=0001019\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.tad.gov.tw/m1.aspx?lid=082066&sNo=0001019
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

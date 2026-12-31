@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1033@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:2026南投花卉嘉年華－循花似錦・花漾南投
+LOCATION:九九峰主題展區及各鄉鎮分場（草屯、信義、仁愛
+ 、魚池、鹿谷）
+DESCRIPTION:主辦：南投縣政府\n時間：各分場日期與時段依
+ 主辦公告\n費用：各分場依公告\n來源：新住民全球新聞
+ 網（南投縣政府提供） https://news.immigration.gov.tw/NewsSection
+ /Detail/BF4BEC2A-C1CE-4D90-B439-A736E8657BF2?lang=tw))))))))))))))))))))))
+ )))))))))&topic=onetouch\n全台親子活動地圖 https://i220n284.github
+ .io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://news.immigration.gov.tw/NewsSection/Detail/BF4BEC2A-C1CE-4D90-B
+ 439-A736E8657BF2?lang=tw)))))))))))))))))))))))))))))))&topic=onetouch
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

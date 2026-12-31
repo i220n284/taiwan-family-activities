@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1078@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:新明聲掌中劇團《孫臏與白猿，情義》
+LOCATION:南投縣政府文化局
+GEO:23.908225;120.681559
+DESCRIPTION:主辦：南投縣政府文化局\n時間：時間與場地細
+ 節以文化局公告為準\n費用：未公布\n來源：南投縣政府 
+ https://www.nantou.gov.tw/big5/news_content.php?cid1=253&dptid=376480000&i
+ d=169942\n全台親子活動地圖 https://i220n284.github.io/taiwan-famil
+ y-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.nantou.gov.tw/big5/news_content.php?cid1=253&dptid=37648000
+ 0&id=169942
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

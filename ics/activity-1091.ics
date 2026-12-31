@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1091@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:講座X演出：擊樂GO：講座 × 豆莢寶寶巡迴列車
+LOCATION:新竹縣立總圖書館–B2城市劇場，新竹縣竹北市自
+ 強三路155號
+GEO:24.81633;121.01735
+DESCRIPTION:主辦：新竹縣政府文化局\n適合：適合5歲以上（
+ 12歲以下須家長陪同）\n時間：10:00-12:00\n費用：免費\n報
+ 名：線上報名，200人，兒童及陪同家長皆須個別報名\n來
+ 源：新竹縣政府文化局-藝文活動資訊網 https://event.hchcc.g
+ ov.tw/index.php?inter=apply&did=454\n全台親子活動地圖 https://i220
+ n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://event.hchcc.gov.tw/index.php?inter=apply&did=454
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

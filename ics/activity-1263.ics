@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1263@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270223
+TRANSP:TRANSPARENT
+SUMMARY:2027澎湖元宵乞龜專車
+LOCATION:湖西＋南環線、北環線（走訪各地廟宇），澎湖縣
+ 湖西＋南環線、北環線（走訪各地廟宇）
+DESCRIPTION:主辦：交通部觀光署澎湖國家風景區管理處\n時
+ 間：2/19-2/22共8梯次（各梯次時間依報名公告）\n報名：
+ 名額有限，報名資訊請留意澎管處官方Facebook粉絲專頁\n
+ 來源：自由時報電子報 https://news.ltn.com.tw/news/life/breakingn
+ ews/5681521\n全台親子活動地圖 https://i220n284.github.io/taiwan-fa
+ mily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://news.ltn.com.tw/news/life/breakingnews/5681521
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

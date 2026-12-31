@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-25@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -13,14 +13,17 @@ SUMMARY:I Spy Love，發現愛
 LOCATION:臺北市立美術館兒童藝術教育中心，臺北市中山區
  中山北路三段181號
 GEO:25.07243;121.52464
-DESCRIPTION:主辦：臺北市立美術館\n適合：親子家庭\n時間
- ：週二至週日09:30–17:30、週六延長至20:30\n來源：臺北市
- 立美術館兒藝中心 https://www.tfam.museum/kid/Exhibition/Exhibition
- _page.aspx?id=816&ddlLang=zh-tw\n全台親子活動地圖 https://i220n284
- .github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
- 時間、地點與報名狀態。
-URL:https://www.tfam.museum/kid/Exhibition/Exhibition_page.aspx?id=816&ddlL
- ang=zh-tw
+DESCRIPTION:主辦：臺北市立美術館\n時間：09:30–17:30，週六
+ 至20:30；週一休館\n費用：票價30元起，優惠票價依館方
+ 公告\n報名：依館方公告\n來源：臺北市立美術館 https://w
+ ww.tfam.museum/File/files/01news/261002_ISpyLove_press/20261002_%E5%8C%97%
+ E7%BE%8E%E9%A4%A8%E5%85%92%E8%97%9D%E4%B8%AD%E5%BF%83%E6%96%B0%E8%81%9E%E7
+ %A8%BF_I%20Spy%20Love%EF%BC%8C%E7%99%BC%E7%8F%BE%E6%84%9B.pdf\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.tfam.museum/File/files/01news/261002_ISpyLove_press/2026100
+ 2_%E5%8C%97%E7%BE%8E%E9%A4%A8%E5%85%92%E8%97%9D%E4%B8%AD%E5%BF%83%E6%96%B0
+ %E8%81%9E%E7%A8%BF_I%20Spy%20Love%EF%BC%8C%E7%99%BC%E7%8F%BE%E6%84%9B.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

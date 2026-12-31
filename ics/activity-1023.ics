@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1023@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:2027芬饗農食典（千人拔蘿蔔）
+LOCATION:芬園鄉寶藏寺前廣場及周邊農地，彰化縣芬園鄉彰
+ 南路三段135巷100號
+DESCRIPTION:主辦：芬園鄉農會\n時間：07:30-15:20（拔蘿蔔報
+ 到07:30-08:00）\n費用：拔蘿蔔免費（須報名）；市集消費
+ 自付\n報名：網路報名限額2000人，未報名/未報到不得入
+ 田；DIY報名至1/6\n來源：TVBS健康（資料來源：芬園鄉農
+ 會） https://health.tvbs.com.tw/life/368240\n全台親子活動地圖 ht
+ tps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://health.tvbs.com.tw/life/368240
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

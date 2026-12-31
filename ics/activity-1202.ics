@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1202@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:《千秋同慶》七角頭系列特展第五檔（東港安海街
+ ）
+LOCATION:屏東縣王船文化館二樓特展室，屏東縣東港鎮船頭
+ 路9號
+DESCRIPTION:主辦：屏東縣政府文化處／屏東縣王船文化館\n
+ 時間：週二至週日09:00-18:00，17:00停止售票，週一休館\n
+ 費用：全票120元，優惠票60元（屏東縣民/學生/65歲以上
+ 等），6歲以下等符合資格者免票\n報名：現場購票\n來源
+ ：北海小英雄 Facebook（特展開幕分享） https://www.facebook.c
+ om/bei.hai.xiao.ying.xiong/posts/pfbid0JxseFwqo4p8ZjhVz5vaS1zQzkEcWYzoi2TP
+ aDW18akfTGMF445Lmj2TXkx2p3mdyl\n全台親子活動地圖 https://i220n284.
+ github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://www.facebook.com/bei.hai.xiao.ying.xiong/posts/pfbid0JxseFwqo4p
+ 8ZjhVz5vaS1zQzkEcWYzoi2TPaDW18akfTGMF445Lmj2TXkx2p3mdyl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

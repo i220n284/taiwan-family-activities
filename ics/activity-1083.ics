@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1083@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:2027南投燈會
+LOCATION:南投縣會展中心及貓羅溪畔，南投縣南投市祖祠東
+ 路26號
+DESCRIPTION:主辦：南投縣政府\n時間：每日開放時間以縣府
+ 公告為準，2/5休展\n費用：未公布\n來源：南投縣政府 htt
+ ps://www.nantou.gov.tw/big5/news_content.php?dptid=376480000&cid=75&id=169
+ 993\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-act
+ ivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://www.nantou.gov.tw/big5/news_content.php?dptid=376480000&cid=75&
+ id=169993
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

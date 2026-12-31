@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1077@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027清境銀河跨年祭
+LOCATION:清境農場遊客休閒中心（清境統一商場）
+DESCRIPTION:主辦：南投縣政府觀光處\n時間：2026-12-31 18:00起
+ ，跨年倒數至2027年\n費用：未公布\n來源：南投旅遊網 ht
+ tps://travel.nantou.gov.tw/news-press/%e2%9c%a8%f0%9f%8e%86-2027-%e6%b8%85
+ %e5%a2%83%e9%8a%80%e6%b2%b3%e8%b7%a8%e5%b9%b4%e7%a5%ad%ef%bd%9c%e4%b8%80%e
+ 8%b5%b7%e5%9c%a8%e6%98%9f%e7%a9%ba%e4%b8%8b%e8%bf%8e%e6%8e%a52027%ef%bc%81
+ -%f0%9f%8e%86/\n全台親子活動地圖 https://i220n284.github.io/taiwan
+ -family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://travel.nantou.gov.tw/news-press/%e2%9c%a8%f0%9f%8e%86-2027-%e6%
+ b8%85%e5%a2%83%e9%8a%80%e6%b2%b3%e8%b7%a8%e5%b9%b4%e7%a5%ad%ef%bd%9c%e4%b8
+ %80%e8%b5%b7%e5%9c%a8%e6%98%9f%e7%a9%ba%e4%b8%8b%e8%bf%8e%e6%8e%a52027%ef%
+ bc%81-%f0%9f%8e%86/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

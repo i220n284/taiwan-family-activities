@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1141@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:關山親子館・來！採草莓趣
+LOCATION:關山親子館集合，臺東縣關山鎮關山親子館
+DESCRIPTION:主辦：臺東縣關山親子館\n時間：10:00-11:00\n報名
+ ：報名參加\n來源：臺東縣關山親子館 https://www.facebook.co
+ m/920taitungbaby/posts/pfbid022jAWjzrYHyfKiyz5ZxhceEcnTrVCD4ZoJU7pGguXLUUK
+ XgFkqQj4bAATzZecF1rCl\n全台親子活動地圖 https://i220n284.github.io
+ /taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://www.facebook.com/920taitungbaby/posts/pfbid022jAWjzrYHyfKiyz5Zx
+ hceEcnTrVCD4ZoJU7pGguXLUUKXgFkqQj4bAATzZecF1rCl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

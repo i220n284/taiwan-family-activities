@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1234@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:假面騎士 X 卡邦無限THE LIVE IN TAIWAN 2027（桃園場）
+LOCATION:中壢藝術館音樂廳
+GEO:24.9582226;121.2275687
+DESCRIPTION:主辦：童歡藝術有限公司\n時間：14:30、19:00\n費
+ 用：600、800、1000、1200、1500、1800元\n報名：年代售票\n來
+ 源：桃園市政府文化局 https://culture.tycg.gov.tw/News_Content.as
+ px?n=11099&s=2032480\n全台親子活動地圖 https://i220n284.github.io/
+ taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2032480
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

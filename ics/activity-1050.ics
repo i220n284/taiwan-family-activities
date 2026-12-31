@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1050@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:Elento親子花藝：新年盆花工作坊
+LOCATION:Elento藝術教室（東區崇明）
+DESCRIPTION:主辦：Elento\n適合：3歲至國小六年級（大班以下
+ 需家長陪同，小一以上可獨立上課）\n時間：14:30-16:00\n
+ 費用：貼文未載費用，私訊或參考限動精選\n報名：私訊
+ Elento報名\n來源：Elento https://www.instagram.com/p/DhNoUpHkzdz/\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.instagram.com/p/DhNoUpHkzdz/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

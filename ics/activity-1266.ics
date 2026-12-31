@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1266@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270501
+TRANSP:TRANSPARENT
+SUMMARY:沙美商圈「光之路線」主題燈區
+LOCATION:沙美商圈（金沙鎮公所周邊、三民路、博愛街、復
+ 興街及環島東路一段），金門縣金沙鎮沙美商圈（金沙
+ 鎮公所周邊、三民路、博愛街、復興街及環島東路一段
+ ）
+DESCRIPTION:主辦：金沙鎮公所\n時間：每日17:30-22:00亮燈\n來
+ 源：金門日報 https://www.kmdn.gov.tw/1117/1271/1272/592622/\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.kmdn.gov.tw/1117/1271/1272/592622/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-903@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+TRANSP:TRANSPARENT
+SUMMARY:高雄市青少年交響樂團國中團/高雄市立新興高中音
+ 樂班2027年度音樂會
+LOCATION:衛武營國家藝術文化中心音樂廳，高雄市鳳山區三
+ 多一路1號
+GEO:22.6230179238508;120.342434118507
+DESCRIPTION:時間：19:00起\n來源：文化部全國藝文活動資訊
+ 系統（OPENTIX兩廳院文化生活） https://www.opentix.life/program/
+ 2131338862893805569\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.opentix.life/program/2131338862893805569
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

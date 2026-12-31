@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1227@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270211
+TRANSP:TRANSPARENT
+SUMMARY:2027鼓動新春──兒童舞獅 × 鼓藝體驗工作坊
+LOCATION:臺中國家歌劇院排練室2，臺中市西屯區惠來路二
+ 段101號
+GEO:24.1626492;120.6403028
+DESCRIPTION:主辦：臺中國家歌劇院\n適合：建議4-12歲\n時間
+ ：2/9、2/10 13:00-15:00\n費用：原價990元，會員預購950元\n報
+ 名：需報名購票\n來源：WeKenGo https://www.wekengo.tw/event/sWHt8
+ j/2027-gu-dong-xin-chun-er-tong-wu-shi-gu-yi-ti-yan-gong-zuo-f\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.wekengo.tw/event/sWHt8j/2027-gu-dong-xin-chun-er-tong-wu-sh
+ i-gu-yi-ti-yan-gong-zuo-f
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

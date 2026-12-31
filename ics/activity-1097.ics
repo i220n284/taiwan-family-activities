@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1097@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:媽媽登出大會：親子野餐
+LOCATION:竹北水圳公園（暫定）
+DESCRIPTION:主辦：關關（Threads社群發起）\n時間：14:00-16:45\
+ n費用：活動免費，餐點每份預估250-300元\n報名：線上報
+ 名表\n來源：Threads @a610262007 https://www.threads.com/@a610262007/p
+ ost/DhTxykyk5Si\n全台親子活動地圖 https://i220n284.github.io/taiwa
+ n-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://www.threads.com/@a610262007/post/DhTxykyk5Si
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1271@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:2027金門春節活動行事曆
+LOCATION:金門縣各鄉鎮（詳見行事曆），金門縣金門縣各鄉
+ 鎮（詳見行事曆）
+DESCRIPTION:主辦：金門縣政府\n來源：金門觀光旅遊網（kinm
+ en.travel）2027年表 https://www.kinmen.travel/zh-tw/event-calendar/down
+ load?id=2027\n全台親子活動地圖 https://i220n284.github.io/taiwan-f
+ amily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://www.kinmen.travel/zh-tw/event-calendar/download?id=2027
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

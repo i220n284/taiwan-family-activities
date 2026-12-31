@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1106@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:Fun心聽故事（河堤分館116年1月份）
+LOCATION:高雄市立圖書館河堤分館故事區，高雄市三民區裕
+ 誠路1號
+DESCRIPTION:主辦：高雄市立圖書館總館（河堤分館承辦）\n
+ 時間：10:00-11:00\n費用：不售票\n報名：自由參加（依館
+ 方公告）\n來源：全國藝文活動資訊系統網 https://event.moc
+ .gov.tw/search-2896248.html\n全台親子活動地圖 https://i220n284.git
+ hub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://event.moc.gov.tw/search-2896248.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

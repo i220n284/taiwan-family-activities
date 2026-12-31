@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1044@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:茶浣熊耶誕市集
+LOCATION:南紡購物中心，臺南市東區中華東路一段358號
+DESCRIPTION:主辦：南紡購物中心\n時間：11:00-22:00\n費用：市
+ 集自由入場，消費另計\n報名：自由參觀\n來源：臺南市
+ 政府全球資訊網 https://www.tainan.gov.tw/News_Content.aspx?n=13370&
+ s=8852595\n全台親子活動地圖 https://i220n284.github.io/taiwan-fami
+ ly-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8852595
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

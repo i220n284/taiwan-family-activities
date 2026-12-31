@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-747@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20270130
 TRANSP:TRANSPARENT
 SUMMARY:「知識的翅膀」兒童主題書展
 LOCATION:彰化縣立圖書館2樓兒童閱讀區，彰化縣彰化市中
  山路二段500號
+GEO:24.07868;120.5453
 DESCRIPTION:主辦：彰化縣立圖書館\n時間：圖書館開放時間\
  n費用：官方未列票價\n報名：自由參觀\n來源：彰化縣立
  圖書館 https://lib.bocach.gov.tw/News_Content.aspx?n=886&sms=10436&s=55

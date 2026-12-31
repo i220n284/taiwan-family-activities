@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1149@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20280101
+TRANSP:TRANSPARENT
+SUMMARY:臺灣客家文化館兒童館「客庄遊樂去」
+LOCATION:臺灣客家文化館第三特展室（兒童館），苗栗縣銅
+ 鑼鄉銅科南路6號
+DESCRIPTION:主辦：客家委員會客家文化發展中心\n時間：09:0
+ 0-17:00，週二休園\n費用：不售票\n報名：免報名\n來源：
+ 全國藝文活動資訊系統網 https://event.moc.gov.tw/search-2894428.
+ html\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://event.moc.gov.tw/search-2894428.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

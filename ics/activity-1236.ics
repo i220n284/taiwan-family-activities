@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1236@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:2027武樂冬季運動營
+LOCATION:武樂運動空間，桃園市中壢區青埔六街47號5樓
+DESCRIPTION:主辦：武樂運動空間\n適合：6-12歲\n時間：每日0
+ 7:00-17:00，單日可報、自由選日\n報名：線上選日報名\n來
+ 源：武樂冬季運動營 https://winter.46.224.11.206.sslip.io/index.ht
+ ml\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-acti
+ vities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://winter.46.224.11.206.sslip.io/index.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1035@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:2026台南聖誕燈節：光耀臺南 幸福聖誕
+LOCATION:運河河樂展區（另有新營文化中心暨綠川廊帶展區
+ ）
+DESCRIPTION:主辦：臺南市政府觀光旅遊局\n時間：每日17:30-2
+ 2:30點燈\n費用：免費參觀（市府公告未載票價）\n報名：
+ 自由參觀\n來源：臺南市政府全球資訊網 https://www.tainan.g
+ ov.tw/News_Content.aspx?n=13370&s=8852595\n全台親子活動地圖 https:
+ //i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8852595
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

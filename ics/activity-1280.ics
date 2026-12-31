@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1280@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:小人國「2026聖誕閃閃閃」元旦連假最後3天
+LOCATION:小人國主題樂園，桃園市龍潭區高原路891號
+DESCRIPTION:主辦：小人國主題樂園\n適合：親子家庭\n時間
+ ：假日09:30-17:00（以官網行事曆為準）\n費用：捐3張2026
+ 年11-12月合格紙本發票333元入園（條件以官網為準）\n報
+ 名：現場購票\n來源：小人國主題樂園 Facebook https://www.fa
+ cebook.com/wow.themepark/posts/pfbid0c4WoBE2Rr7FzwPDUULiDSQK7QEyxeyFPGv67W
+ dUSXzMsvVHK6RK3QPF1sBbNPYYVl\n全台親子活動地圖 https://i220n284.gi
+ thub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://www.facebook.com/wow.themepark/posts/pfbid0c4WoBE2Rr7FzwPDUULiD
+ SQK7QEyxeyFPGv67WdUSXzMsvVHK6RK3QPF1sBbNPYYVl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1223@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:臺中市大里親子館116年1月活動行事曆
+LOCATION:臺中市大里親子館
+DESCRIPTION:主辦：臺中市大里親子館\n來源：Facebook 臺中市
+ 大里親子館 https://www.facebook.com/datuenbaby/posts/pfbid02CbKN8FC1h
+ arfoePtMbnVkMAKmjuMTsQJXdDtgp6eTKss4ViJxncbAdkHrtQzYnHVl\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/datuenbaby/posts/pfbid02CbKN8FC1harfoePtMbnVkM
+ AKmjuMTsQJXdDtgp6eTKss4ViJxncbAdkHrtQzYnHVl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

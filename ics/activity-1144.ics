@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1144@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:2027苗栗歡聚城－苗栗來尞CHILL新年
+LOCATION:苗北藝文中心、竹南運動公園
+GEO:24.69074;120.88595
+DESCRIPTION:主辦：苗栗縣政府文化觀光局\n時間：每日17:00-2
+ 3:00亮燈\n費用：免費參與\n報名：免報名\n來源：苗栗縣
+ 政府文化觀光局 https://www.ilccb.gov.tw/News_Content.aspx?n=10203&s
+ =414013\n全台親子活動地圖 https://i220n284.github.io/taiwan-family
+ -activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.ilccb.gov.tw/News_Content.aspx?n=10203&s=414013
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -5,19 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-622@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
 SUMMARY:《寶可夢》30週年主題快閃店（板橋大遠百）
 LOCATION:Mega City板橋大遠百9F威尼斯廣場，新北市板橋區新
  站路28號
-DESCRIPTION:主辦：曼迪傳播／Mega City板橋大遠百\n時間：依
- 百貨營業時間\n費用：消費另計\n來源：上報 https://www.upm
- edia.mg/tw/lifestyle/culture/275596\n全台親子活動地圖 https://i220
- n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
- 告的時間、地點與報名狀態。
-URL:https://www.upmedia.mg/tw/lifestyle/culture/275596
+DESCRIPTION:主辦：曼迪傳播\n時間：2026-12-01至2027-01-03\n費用
+ ：快閃店消費另計\n來源：Facebook｜遠東百貨MegaCity板橋
+ 大遠百 https://www.facebook.com/FEMegaCity/posts/pfbid02Echmr7nK9fcmd3j
+ nby5DmGhLsb6uWFJY3RTUFQhFsUFdEyixmAznrQPn9ZBdxAqgl\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/FEMegaCity/posts/pfbid02Echmr7nK9fcmd3jnby5DmG
+ hLsb6uWFJY3RTUFQhFsUFdEyixmAznrQPn9ZBdxAqgl
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

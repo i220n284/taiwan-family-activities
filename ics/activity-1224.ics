@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1224@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:臺中市坪林親子館1月活動行事曆
+LOCATION:臺中市坪林親子館
+DESCRIPTION:主辦：臺中市坪林親子館\n適合：0-6歲\n來源：Fa
+ cebook 臺中市坪林親子館 https://www.facebook.com/pinglinparenthood
+ /posts/pfbid0HbVJqV9A8YV8HcMW7Gtw38zUjwTRhYoz5Lsp3Q7Aow3MESjxjKuxsE9VEVJ3m
+ Bs3l\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://www.facebook.com/pinglinparenthood/posts/pfbid0HbVJqV9A8YV8HcMW
+ 7Gtw38zUjwTRhYoz5Lsp3Q7Aow3MESjxjKuxsE9VEVJ3mBs3l
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

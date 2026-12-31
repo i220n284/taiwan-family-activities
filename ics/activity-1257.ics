@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1257@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:澎湖各界慶祝中華民國116年元旦升旗典禮暨慢跑活
+ 動
+LOCATION:澎湖縣政府廣場，澎湖縣馬公市澎湖縣政府廣場
+DESCRIPTION:主辦：澎湖縣政府\n時間：07:40前抵達，08:00典禮
+ \n報名：歡迎鄉親、機關、學校及社團報名參加\n來源：
+ 蕃新聞（澎湖縣政府公告轉載） https://n.yam.com/Article/20261
+ 222378650\n全台親子活動地圖 https://i220n284.github.io/taiwan-fami
+ ly-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://n.yam.com/Article/20261222378650
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

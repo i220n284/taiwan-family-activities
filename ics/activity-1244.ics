@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1244@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:跟著桌遊去捷克！〈機密代號：裡應外合〉親子腦
+ 力激盪探索營
+LOCATION:桃園市立圖書館龜山分館1樓親子閱覽區，桃園市
+ 龜山區自強南路97號
+DESCRIPTION:主辦：桃園市立圖書館龜山分館\n適合：國小3年
+ 級以上及家長\n時間：10:00-12:00\n報名：網路報名\n來源：
+ 桃園市立圖書館 https://www.typl.gov.tw/zh-tw/Activity/Content/10418
+ \n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activi
+ ties/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.typl.gov.tw/zh-tw/Activity/Content/10418
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

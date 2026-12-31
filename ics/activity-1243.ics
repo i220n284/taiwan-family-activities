@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1243@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:2026永續光環境創意展
+LOCATION:中原文創園區10倉、戶外展區，桃園市中壢區忠仁
+ 路33號
+GEO:24.954;121.21879
+DESCRIPTION:主辦：桃園市政府文化局、桃園市文化基金會\n
+ 時間：週一休園，連假期間正常營運\n來源：桃園市政府
+ 文化局 https://culture.tycg.gov.tw/News_Content.aspx?n=8812&sms=12719&s
+ =1999389\n全台親子活動地圖 https://i220n284.github.io/taiwan-famil
+ y-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://culture.tycg.gov.tw/News_Content.aspx?n=8812&sms=12719&s=199938
+ 9
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

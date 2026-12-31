@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1021@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:半線台語說故事列車－鬥陣講台語
+LOCATION:彰化縣立圖書館及26鄉鎮市立圖書館巡迴（首場和
+ 美鎮立圖書館）
+DESCRIPTION:主辦：彰化縣文化局\n時間：首場2027-01-03 10:00-12
+ :00；各場時間依圖書館公告\n費用：免費；DIY每場限25名\
+ n報名：BeClass線上報名（DIY限額，聽故事依場地容納）\n
+ 來源：VeryBaby Daily整理（查核日2026-12-23） https://daily.veryb
+ aby.tw/articles/14199-2027-january-family-activities-taiwan\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://daily.verybaby.tw/articles/14199-2027-january-family-activities
+ -taiwan
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

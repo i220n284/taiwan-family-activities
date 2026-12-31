@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1151@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:苗栗縣社區教保資源中心「親子生態瓶活動」
+LOCATION:苗栗縣社區教保資源中心（福星國小3樓），苗栗
+ 縣苗栗市中華東街62號
+DESCRIPTION:主辦：苗栗縣社區教保資源中心\n適合：3至6歲
+ 學齡前幼兒及家長\n時間：09:30-12:00\n費用：費用未公告\n
+ 報名：12/28-1/4 16:00線上報名，超額抽籤，1/5公告錄取\n來
+ 源：蕃新聞 https://n.yam.com/Article/20261226720830\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://n.yam.com/Article/20261226720830
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

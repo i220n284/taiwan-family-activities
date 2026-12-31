@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-571@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
 SUMMARY:海生館聖誕蝦趴
 LOCATION:國立海洋生物博物館，屏東縣車城鄉後灣（國立海
  洋生物博物館）
+GEO:22.04588;120.69904
 DESCRIPTION:主辦：國立海洋生物博物館\n時間：依館方公告\
  n費用：依館方公告（入館門票另計）\n來源：DishTsai（彙
  整海生館資訊） https://dishtsai.com/nmmba-aquarium/\n全台親子

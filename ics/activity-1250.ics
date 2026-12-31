@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1250@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20270407
+TRANSP:TRANSPARENT
+SUMMARY:穿越喜瑪拉雅：從恆河到雪域的藝術行旅
+LOCATION:國立故宮博物院南部院區1樓S101，嘉義縣太保市故
+ 宮大道888號
+DESCRIPTION:主辦：國立故宮博物院南部院區\n時間：開館時
+ 間內（週一休館，免費日除外）\n費用：依故宮南院門票
+ 規定\n來源：民報 https://www.peoplenews.tw/articles/lifestyle/73994
+ \n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activi
+ ties/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://www.peoplenews.tw/articles/lifestyle/73994
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

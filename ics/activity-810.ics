@@ -5,18 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-810@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
-SUMMARY:馬祖跨年Chill!! 2026-2027馬祖跨年晚會
+SUMMARY:馬祖跨年Chill!!2026-2027馬祖跨年晚會
 LOCATION:白馬王公園（介壽澳口公園），連江縣南竿鄉白馬
  王公園（介壽澳口公園）
-DESCRIPTION:主辦：連江縣交通旅遊局\n時間：19:00入場、20:00
- -23:59\n費用：不售票\n來源：全國藝文活動資訊系統網 htt
- ps://event.moc.gov.tw/search-2896984.html\n全台親子活動地圖 https:
- //i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
- 辦公告的時間、地點與報名狀態。
+GEO:26.15436;119.95177
+DESCRIPTION:主辦：連江縣交通旅遊局\n時間：19:00開放入場
+ ，20:00正式開始至23:59\n費用：不售票\n報名：自由入場；
+ 北竿接駁船須登記（12/30 17:00截止）\n來源：全國藝文活
+ 動資訊系統網（文化部） https://event.moc.gov.tw/search-2896984.
+ html\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
 URL:https://event.moc.gov.tw/search-2896984.html
 STATUS:CONFIRMED
 END:VEVENT

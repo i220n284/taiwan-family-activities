@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1074@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+TRANSP:TRANSPARENT
+SUMMARY:救國團「指尖上的童話屋」兒童美甲體驗營
+LOCATION:花蓮學苑，花蓮縣花蓮市花蓮學苑
+DESCRIPTION:主辦：救國團花蓮縣團委會\n適合：國小三至六
+ 年級\n時間：09:00-12:00\n報名：線上報名\n來源：更生新聞
+ 網 https://www.hsnews.com.tw/lifestyle-and-community/han-jia-chuang-yi-zh
+ i-jian-zhan-fang-jiu-guo-tuan-tui-er-tong-mei-jia-ti-yan-ying.html\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.hsnews.com.tw/lifestyle-and-community/han-jia-chuang-yi-zhi
+ -jian-zhan-fang-jiu-guo-tuan-tui-er-tong-mei-jia-ti-yan-ying.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

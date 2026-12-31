@@ -5,12 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-594@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20270303
 TRANSP:TRANSPARENT
 SUMMARY:「食物，還有下一站」惜食零廢棄行動教育展
 LOCATION:蘭陽博物館，宜蘭縣頭城鎮青雲路三段750號
+GEO:24.86956;121.83255
 DESCRIPTION:主辦：蘭陽博物館\n時間：09:00-17:00，週三休館\n
  費用：常設展100元、特展80元，縣民常設展免費\n來源：
  新宜蘭民宿網彙整 https://www.ilanbnb.tw/news/lanyang-museum-decemb

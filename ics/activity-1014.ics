@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1014@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:名偵探柯南《逃脫！疾風的高速追逐》新竹場
+LOCATION:風livehouse，新竹市東區東大路一段1號
+DESCRIPTION:主辦：主辦單位（見售票頁）\n適合：家庭版適
+ 合6至12歲小學生\n時間：依場次，提早10分鐘報到\n費用
+ ：一般票720-900元、團體票3\,900-5\,100元、愛心票450元\n報
+ 名：需購票報名\n來源：WeKenGo（引售票資訊） https://www.w
+ ekengo.tw/event/YKURET/ming-zhen-tan-ke-nan-tao-tuo-ji-feng-de-gao-su-zhui
+ -zhu-xin\n全台親子活動地圖 https://i220n284.github.io/taiwan-famil
+ y-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.wekengo.tw/event/YKURET/ming-zhen-tan-ke-nan-tao-tuo-ji-fen
+ g-de-gao-su-zhui-zhu-xin
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

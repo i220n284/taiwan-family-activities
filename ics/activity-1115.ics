@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1115@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:阮ê海海人生-臺韓海洋文化交流特展
+LOCATION:新北市立十三行博物館第一特展廳，新北市八里區
+ 博物館路200號
+GEO:25.157;121.40501
+DESCRIPTION:主辦：新北市立十三行博物館\n時間：展期至2027
+ -01-03（觀光旅遊網頁面）\n費用：未載明\n來源：新北市
+ 觀光旅遊網 https://newtaipei.travel/zh-tw/calendar/detail/3760\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://newtaipei.travel/zh-tw/calendar/detail/3760
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

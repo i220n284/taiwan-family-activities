@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-632@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20300101
 TRANSP:TRANSPARENT
 SUMMARY:國家科技寶藏－科學家的秘密基地2.0特展
 LOCATION:國立海洋科技博物館主題館1樓第一特展廳，基隆
  市中正區北寧路367號
+GEO:25.14025;121.79774
 DESCRIPTION:主辦：國立海洋科技博物館、國家實驗研究院、
  國家太空中心\n適合：費用洽主辦\n來源：KidsGoFun https://k
  idsgofun.com/guide/kids-events-2027-01\n全台親子活動地圖 https://i

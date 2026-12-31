@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1089@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Minecraft Education《藝文竹縣》
+LOCATION:新竹縣立總圖書館–2F Gaming & AI Hub，新竹縣竹北市
+ 自強三路155號
+GEO:24.81633;121.01735
+DESCRIPTION:主辦：新竹縣政府文化局\n適合：限9-12歲讀者\n
+ 時間：2027-01-03 14:00-15:00、15:30-16:30、17:00-18:00\n費用：免
+ 費\n報名：線上報名，每場10人，限報名1場\n來源：新竹
+ 縣政府文化局-藝文活動資訊網 https://event.hchcc.gov.tw/index.
+ php?inter=apply&did=443\n全台親子活動地圖 https://i220n284.github.
+ io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://event.hchcc.gov.tw/index.php?inter=apply&did=443
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

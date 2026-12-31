@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1096@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:2027正月十五油笐火
+LOCATION:北埔慈天宮廟坪廣場，新竹縣北埔鄉北埔街1號
+DESCRIPTION:主辦：北埔鄉公所\n時間：2027-02-13（時間依公所
+ 公告）\n費用：每位200元（含油笐火材料、保險、紀念頭
+ 巾）\n報名：2027-01-12 12:00全線上報名繳費，限800位\n來源
+ ：北埔鄉公所 Facebook https://www.facebook.com/funsbeipu/posts/pfbid
+ 0Cof3ExY6zzHSGAc1eNBDuK7bb8fgVED22nMTUHbA3Zoi3YpTjbjU1F5YpMNnAf8Sl\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/funsbeipu/posts/pfbid0Cof3ExY6zzHSGAc1eNBDuK7b
+ b8fgVED22nMTUHbA3Zoi3YpTjbjU1F5YpMNnAf8Sl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

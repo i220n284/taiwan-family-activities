@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1232@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:OPEN轉來做客－桃園市客家文化館開館系列活動
+LOCATION:桃園市客家文化館，桃園市龍潭區中正路三林段500
+ 號
+GEO:24.84599;121.23407
+DESCRIPTION:主辦：桃園市政府客家事務局\n時間：週六主題
+ 市集12/26、1/2、1/9、1/16、1/23、1/30\n來源：桃園市民卡活
+ 動 https://typass.tycg.gov.tw/activity/view?list=true&uuid=a6ed44b4-896f-
+ 4f18-8790-9f248559536c\n全台親子活動地圖 https://i220n284.github.i
+ o/taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://typass.tycg.gov.tw/activity/view?list=true&uuid=a6ed44b4-896f-4
+ f18-8790-9f248559536c
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1203@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:2027屏東餃子王決賽
+LOCATION:勝利星村星星廣場
+DESCRIPTION:主辦：屏東縣政府文化處\n時間：時間依主辦公
+ 告\n費用：費用未公布\n報名：國民老饕名額已額滿，民
+ 眾可到場觀賽逛市集\n來源：屏東縣政府文化處 Facebook ht
+ tps://www.facebook.com/ptcultural/posts/pfbid0Np7Byfg3c6cUrM2PqGUTXLbMGYKV
+ GLYFp67igTKBVxgyGkrdAEEpe5kjbNkX5W54l\n全台親子活動地圖 https://i2
+ 20n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.facebook.com/ptcultural/posts/pfbid0Np7Byfg3c6cUrM2PqGUTXLb
+ MGYKVGLYFp67igTKBVxgyGkrdAEEpe5kjbNkX5W54l
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

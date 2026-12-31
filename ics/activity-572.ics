@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-572@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270205
 TRANSP:TRANSPARENT
 SUMMARY:2027歡樂冬令「與魚共舞．夜宿海生館」
-LOCATION:國立海洋生物博物館，屏東縣車城鄉後灣（國立海
- 洋生物博物館）
-DESCRIPTION:主辦：救國團\n適合：國小三至六年級\n時間：3
- 天2夜（兩梯次）\n費用：每人8\,600元\n報名：救國團休閒
- 活動網報名\n來源：中央社訊息平台（主辦供稿） https://
- www.cna.com.tw/postwrite/chi/451647\n全台親子活動地圖 https://i220
- n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
- 告的時間、地點與報名狀態。
+LOCATION:國立海洋生物博物館
+GEO:22.04588;120.69904
+DESCRIPTION:主辦：救國團\n適合：國小三至六年級\n時間：
+ 第一梯2027-01-27至01-29；第二梯2027-02-01至02-04（3天2夜）\n
+ 費用：每人8\,600元（含交通、膳食、住宿及活動）\n報名
+ ：救國團休閒活動網報名\n來源：中央社訊息平台（救國
+ 團招生訊息） https://www.cna.com.tw/postwrite/chi/451647\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
 URL:https://www.cna.com.tw/postwrite/chi/451647
 STATUS:CONFIRMED
 END:VEVENT

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-655@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -13,6 +13,7 @@ SUMMARY:2026泛太平洋國際駐村交流展《Moana：從海而來，向
  島而歸》
 LOCATION:國立臺灣史前文化博物館康樂本館第三特展室，臺
  東縣臺東市博物館路1號
+GEO:22.75879;121.09181
 DESCRIPTION:主辦：臺東縣政府、國立臺灣史前文化博物館\n
  時間：週二至週日09:00-17:00，週一休館\n費用：康樂本館
  全票100元、優待票60元\n來源：LINE GO彙整 https://www.linego.m

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1269@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:蘭湖館外展車「章魚先生買褲子」親子活動
+LOCATION:金湖鎮圖書館，金門縣金湖鎮金湖鎮圖書館
+DESCRIPTION:主辦：金門縣政府社會處（金門縣托育資源中心
+ 蘭湖館）\n時間：15:00-16:00\n報名：洽蘭湖館（貼文載電
+ 話082-337733）\n來源：金門縣托育資源中心蘭湖館 Facebook h
+ ttps://www.facebook.com/permalink.php?story_fbid=pfbid0nJHa1FQGgCnLQkS6z2L
+ vJopYgLrEjW6mX7ZnLsmQFCWWgZqwD1WquNvXEezkgYTpl&id=61581150400481\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid0nJHa1FQGgCnLQkS
+ 6z2LvJopYgLrEjW6mX7ZnLsmQFCWWgZqwD1WquNvXEezkgYTpl&id=61581150400481
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

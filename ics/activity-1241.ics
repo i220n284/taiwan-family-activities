@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1241@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:龍潭親子館116年1月親子活動
+LOCATION:龍潭親子館（龍潭社福館2樓）
+DESCRIPTION:主辦：龍潭親子館\n適合：0-6歲幼兒家庭\n時間
+ ：親子活動上午場10:00-10:30、下午場15:00-15:30\n報名：桃
+ 園育兒資源網網路報名（活動前14天開放）或當日現場報
+ 名\n來源：龍潭親子館Facebook https://www.facebook.com/ltchildcent
+ er/posts/pfbid0t4uF8dscy67Aiid4EtQiaUqF51rN4qJ87Jy4aXVJwENoDakxsDsBQVKbFhR
+ vQ68jl\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-
+ activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.facebook.com/ltchildcenter/posts/pfbid0t4uF8dscy67Aiid4EtQi
+ aUqF51rN4qJ87Jy4aXVJwENoDakxsDsBQVKbFhRvQ68jl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

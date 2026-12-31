@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-861@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:新竹SOGO喜劇節-大型兒童魔術劇《怪盜神偷》
+LOCATION:遠東SOGO百貨新竹店演藝廳B廳，新竹市東區中央路2
+ 39號
+DESCRIPTION:主辦：遠東SOGO百貨新竹店\n時間：13:30開演\n費
+ 用：NT$1\,000\n報名：售票入場\n來源：timeoff taiwan（引主
+ 辦公開資訊） https://timeofftaiwan.com/en/events/cb954q\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://timeofftaiwan.com/en/events/cb954q
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1007@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:和與度—安德烈．魯辛創作展
+LOCATION:下竹町（南大路警察宿舍），新竹市東區南大路145
+ 號
+GEO:24.80033;120.974315
+DESCRIPTION:主辦：新竹市政府\n時間：週二至週日10:00-18:00
+ （週二預約參觀）\n費用：未列\n來源：中央社訊息平台
+ （市府新聞稿） https://www.cna.com.tw/postwrite/chi/451821\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.cna.com.tw/postwrite/chi/451821
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

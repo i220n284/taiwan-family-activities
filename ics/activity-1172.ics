@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1172@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:玩出新素養家長講座與扳手陀螺實作（臺西海線場
+ ）
+LOCATION:臺西國中臺西自造教育及科技中心，雲林縣臺西鄉
+ 海口村中山路408號
+DESCRIPTION:主辦：雲林縣政府／臺西自造教育及科技中心\n
+ 適合：雲林縣國中小學生家長與孩子，親子2人一組，最
+ 多25組\n時間：2027-01-23 08:30–12:40\n費用：報名表未註明
+ 費用，以臺西科技中心公告為準\n報名：2027-01-15 12:00前
+ 填臺西場表單，送出不等於錄取；預計1/18 16:00前粉專公
+ 布錄取\n來源：雲林20（來源：雲林縣斗南國民小學轉知
+ 雲林縣政府公告） https://yunlin-events.puffermeme.com.tw/?type=eve
+ nts&id=1340\n全台親子活動地圖 https://i220n284.github.io/taiwan-fa
+ mily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://yunlin-events.puffermeme.com.tw/?type=events&id=1340
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

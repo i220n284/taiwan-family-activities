@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1274@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20270227
+TRANSP:TRANSPARENT
+SUMMARY:尋找風獅爺APP年度活動
+LOCATION:金門全縣風獅爺據點（金沙鎮最多），金門縣金沙
+ 鎮金門全縣風獅爺據點（金沙鎮最多）
+DESCRIPTION:主辦：主辦未確認\n報名：下載APP參加\n來源：
+ 金門觀光旅遊網（kinmen.travel）2027年表 https://www.kinmen.trav
+ el/zh-tw/event-calendar/download?id=2027\n全台親子活動地圖 https:/
+ /i220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://www.kinmen.travel/zh-tw/event-calendar/download?id=2027
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

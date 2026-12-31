@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1191@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:《七龍珠 英雄崛起》特展－屏東
+LOCATION:屏菸1936文化基地10號倉庫，屏東縣屏東市菸廠路1
+ 號
+GEO:22.66222;120.49161
+DESCRIPTION:主辦：屏東縣政府文化處\n時間：依屏菸1936文化
+ 基地開放時間\n費用：預售單人NT$350、雙人NT$650、三人NT$
+ 900（縣府公布預售價）\n報名：Klook/KKday/iBon購票\n來源：
+ 屏東縣政府官網 https://www.pthg.gov.tw/en/News_Content.aspx?n=5A0FC
+ 8552638ABF0&s=ACE2FF1E2634ECDE\n全台親子活動地圖 https://i220n284.
+ github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://www.pthg.gov.tw/en/News_Content.aspx?n=5A0FC8552638ABF0&s=ACE2F
+ F1E2634ECDE
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

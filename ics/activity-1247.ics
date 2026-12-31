@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1247@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:故宮南院元旦免費參觀＋新春揮毫
+LOCATION:國立故宮博物院南部院區，嘉義縣太保市故宮大道
+ 888號
+GEO:23.473488;120.292452
+DESCRIPTION:主辦：國立故宮博物院南部院區\n時間：10:50大
+ 師新春開筆\n費用：免費參觀\n報名：免報名\n來源：琅
+ 琅悅讀 https://reading.udn.com/read/story/122858/9937577\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://reading.udn.com/read/story/122858/9937577
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1002@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+TRANSP:TRANSPARENT
+SUMMARY:礁溪親子館・小小發現樂
+LOCATION:宜蘭縣礁溪親子館，宜蘭縣礁溪鄉
+DESCRIPTION:主辦：宜蘭縣礁溪親子館\n報名：電話報名0972-39
+ 9-612\n來源：宜蘭縣礁溪親子館 https://www.facebook.com/miJiaoxi
+ /posts/pfbid02FtKreiDqRDF37fe2ZjUKVnTnXMme3CPMdvtG523BY4A2w2JKF8MiuaMFgsvL
+ sSHol\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-a
+ ctivities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.facebook.com/miJiaoxi/posts/pfbid02FtKreiDqRDF37fe2ZjUKVnTn
+ XMme3CPMdvtG523BY4A2w2JKF8MiuaMFgsvLsSHol
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1238@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:親子FUN心玩｜外展活動-石頭里
+LOCATION:公民會館，桃園市中壢區中平路115號1樓
+DESCRIPTION:主辦：中壢親子館\n適合：0歲-學齡前幼兒及其
+ 照顧者\n時間：10:00-11:30\n報名：12/27起網路報名10組，活
+ 動當天現場報名5組\n來源：中壢親子館Facebook https://www.fa
+ cebook.com/toyzhongli/posts/pfbid0QF11a8zh7UrxBdYBWzb4H4gwhMgYfBcwGzPZL8dM
+ EWSCVieL1j7jeuS2P3Hwfu7Dl\n全台親子活動地圖 https://i220n284.githu
+ b.io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.facebook.com/toyzhongli/posts/pfbid0QF11a8zh7UrxBdYBWzb4H4g
+ whMgYfBcwGzPZL8dMEWSCVieL1j7jeuS2P3Hwfu7Dl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

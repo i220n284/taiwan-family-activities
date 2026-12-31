@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1211@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:秀泰生活嘉義店・達克比聖誕嘉年華
+LOCATION:秀泰生活嘉義店
+DESCRIPTION:主辦：秀泰生活\n費用：免費參觀裝置；消費滿
+ 額禮依活動辦法\n來源：上報 https://www.upmedia.mg/tw/lifestyle
+ /culture/275717\n全台親子活動地圖 https://i220n284.github.io/taiwa
+ n-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://www.upmedia.mg/tw/lifestyle/culture/275717
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

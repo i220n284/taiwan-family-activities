@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1045@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:芥末熊冬日之旅
+LOCATION:MITSUI OUTLET PARK台南
+DESCRIPTION:主辦：MITSUI OUTLET PARK台南\n時間：依商場營業時
+ 間\n費用：市府公告未載票價\n報名：自由參觀\n來源：
+ 臺南市政府全球資訊網 https://www.tainan.gov.tw/News_Content.aspx
+ ?n=13370&s=8852595\n全台親子活動地圖 https://i220n284.github.io/ta
+ iwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8852595
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

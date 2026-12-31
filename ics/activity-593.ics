@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-593@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270130
 TRANSP:TRANSPARENT
 SUMMARY:寒假林場小學堂「魚類偵探社」
-LOCATION:羅東林業文化園區、雙連埤，宜蘭縣羅東鎮中正北
- 路118號周邊
+LOCATION:羅東林業文化園區、雙連埤，宜蘭縣羅東鎮羅東林
+ 業文化園區
 DESCRIPTION:主辦：羅東自然教育中心\n適合：國小三至六年
- 級\n時間：三天營隊，週五外出日08:30出發\n費用：3\,800
- 元/人\n報名：12/14起開放報名\n來源：台灣山林悠遊網 htt
- ps://recreation.forest.gov.tw/Education/Course?Id=LD-B1601\n全台親子
- 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
- 前請再確認主辦公告的時間、地點與報名狀態。
+ 級\n時間：08:30起\n費用：3\,800元/人\n報名：線上報名\n來
+ 源：台灣山林悠遊網 https://recreation.forest.gov.tw/Education/Cou
+ rse?Id=LD-B1601\n全台親子活動地圖 https://i220n284.github.io/taiwa
+ n-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
 URL:https://recreation.forest.gov.tw/Education/Course?Id=LD-B1601
 STATUS:CONFIRMED
 END:VEVENT

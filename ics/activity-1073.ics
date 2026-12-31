@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1073@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:2026花蓮幸福聖誕城
+LOCATION:13鄉鎮市指定燈區，花蓮縣花蓮市等13鄉鎮市指定
+ 燈區
+DESCRIPTION:主辦：花蓮縣政府\n時間：夜間\n來源：linego.me h
+ ttps://www.linego.me/news/6800\n全台親子活動地圖 https://i220n284.
+ github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://www.linego.me/news/6800
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1028@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:繪色流光－2026彰化縣立美術館典藏展
+LOCATION:彰化縣立美術館
+DESCRIPTION:主辦：彰化縣文化局\n時間：依美術館開放時間\
+ n來源：Gliserland彰化週末活動整理 https://www.gliserland.com/12
+ -12%e3%80%8112-13-%e5%bd%b0%e5%8c%96-%e9%80%b1%e6%9c%ab%e6%b4%bb%e5%8b%95%
+ ef%bd%9c%e7%b1%b3%e9%a3%9b%e5%85%94%e6%9c%88%e5%bd%b1%e7%87%88%e5%ad%a3%e3
+ %80%81%e8%81%96%e8%aa%95%e6%a8%b9%e9%bb%9e/\n全台親子活動地圖 http
+ s://i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://www.gliserland.com/12-12%e3%80%8112-13-%e5%bd%b0%e5%8c%96-%e9%8
+ 0%b1%e6%9c%ab%e6%b4%bb%e5%8b%95%ef%bd%9c%e7%b1%b3%e9%a3%9b%e5%85%94%e6%9c%
+ 88%e5%bd%b1%e7%87%88%e5%ad%a3%e3%80%81%e8%81%96%e8%aa%95%e6%a8%b9%e9%bb%9e
+ /
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

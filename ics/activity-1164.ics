@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1164@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270128
+TRANSP:TRANSPARENT
+SUMMARY:斗南親子館2027年1月活動
+LOCATION:斗南親子館，雲林縣斗南鎮莒光街31號
+DESCRIPTION:主辦：斗南親子館\n適合：0歲到學齡前（未上國
+ 小），每位幼兒最多兩位滿18歲成人陪同，各場年齡不同
+ \n時間：2027-01-06至01-27共九天，多在上午，各場時間見說
+ 明\n費用：免費（需線上報名）\n報名：線上報名；開放
+ 時間館方貼文寫2026-12-28 20:00、報名頁下方寫12-31 20:00，
+ 以報名頁實際開放為準；活動前10分鐘報到\n來源：雲林2
+ 0（來源：斗南親子館116年1月份活動課程BeClass報名頁，20
+ 26-12-26確認） https://yunlin-events.puffermeme.com.tw/?type=events&id=
+ 1359\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://yunlin-events.puffermeme.com.tw/?type=events&id=1359
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

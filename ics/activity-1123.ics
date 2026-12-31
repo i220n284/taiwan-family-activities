@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1123@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270614
+TRANSP:TRANSPARENT
+SUMMARY:日常魔法-電影院與我們的故事
+LOCATION:府中15 3F–5F展覽室，新北市板橋區府中路15號
+GEO:25.00949;121.45954
+DESCRIPTION:主辦：新北市政府、新北市政府文化局、府中15\
+ n時間：09:30–17:00\n費用：未載明\n來源：新北市觀光旅
+ 遊網 https://newtaipei.travel/zh-cn/calendar/detail/4135\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://newtaipei.travel/zh-cn/calendar/detail/4135
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

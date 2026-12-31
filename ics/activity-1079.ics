@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1079@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:2027南投國姓咖啡節
+LOCATION:橋聳雲天綠雕園區，南投縣國姓鄉福龜村橋聳雲天
+ 綠雕園區
+DESCRIPTION:主辦：農業部農村發展及水土保持署南投分署、
+ 南投縣國姓鄉公所等\n時間：09:00-16:00\n費用：未公布\n來
+ 源：交通部觀光署 https://www.tad.gov.tw/m1.aspx?sNo=0001019&lid=08
+ 2067\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://www.tad.gov.tw/m1.aspx?sNo=0001019&lid=082067
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

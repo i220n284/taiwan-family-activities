@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1125@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:以愛與和平之名——花開的聲音特展
+LOCATION:世界宗教博物館7F NATURE IN ME，新北市永和區中山路
+ 一段236號7樓
+DESCRIPTION:主辦：世界宗教博物館\n時間：10:00–17:30，週一
+ 休館（連假照常開放）\n費用：展覽免費參觀，博物館門
+ 票另購\n來源：世界宗教博物館 https://www.mwr.org.tw/mwr_en/xc
+ specexhi/cont?xsmsid=0I057386434170111747&sid=0Q209569392958469411\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.mwr.org.tw/mwr_en/xcspecexhi/cont?xsmsid=0I0573864341701117
+ 47&sid=0Q209569392958469411
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

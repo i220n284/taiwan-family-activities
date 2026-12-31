@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1262@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+TRANSP:TRANSPARENT
+SUMMARY:FOCASA馬戲團《馬戲派對》澎湖新春演出
+LOCATION:澎湖縣演藝廳，澎湖縣馬公市中華路230號
+DESCRIPTION:主辦：澎湖縣政府文化局（邀請FOCASA馬戲團演出
+ ）\n時間：2/6 15:00、19:30；2/7 15:00\n費用：每張100元（會
+ 員另有折扣）\n報名：OPENTIX兩廳院文化生活售票\n來源：
+ 澎湖縣政府文化局（Facebook） https://www.facebook.com/phhcc.gov/
+ posts/pfbid0LkBt8cNzfGpdkWsPmTAJQZ9cHjzHyJY1EZqTzRNehQZFc4qpmAGa34D9hbhcsJ
+ 9Cl\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-act
+ ivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://www.facebook.com/phhcc.gov/posts/pfbid0LkBt8cNzfGpdkWsPmTAJQZ9c
+ HjzHyJY1EZqTzRNehQZFc4qpmAGa34D9hbhcsJ9Cl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

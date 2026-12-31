@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1101@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:MUNDO PIXAR 皮克斯世界巡迴展
+LOCATION:高雄輕軌高雄展覽館站（C8）旁展場，高雄市海邊
+ 路及成功二路交匯處
+DESCRIPTION:主辦：皮克斯世界巡迴展主辦單位\n時間：購票
+ 須選參觀日期及入場時段；週二休館（見備註）\n費用：
+ 平日全票Klook NT$890/現場NT$950；假日Klook NT$930/現場NT$990；
+ 未滿24個月免票\n報名：Klook購票選日期時段\n來源：琅琅
+ 悅讀 https://reading.udn.com/read/story/122858/9943941\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://reading.udn.com/read/story/122858/9943941
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

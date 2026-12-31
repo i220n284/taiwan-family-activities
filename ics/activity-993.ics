@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-993@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:2026蘭陽歡樂迎耶誕燈區
+LOCATION:宜蘭縣議會紅磚道，宜蘭縣宜蘭市縣政北路1號周
+ 邊
+DESCRIPTION:主辦：宜蘭縣政府\n時間：每日17:00-22:00\n來源：
+ PeoPo公民新聞 https://www.peopo.org/news/866153\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://www.peopo.org/news/866153
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

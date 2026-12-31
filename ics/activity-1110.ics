@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1110@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:閱讀起步走「豆豆水果派對」（新興分館）
+LOCATION:高雄市立圖書館新興分館視障資料室，高雄市新興
+ 區中正三路34號3樓
+DESCRIPTION:主辦：高雄市立圖書館新興分館\n適合：親子15
+ 組（4-6歲優先）\n時間：10:00-11:00\n費用：免費\n報名：需
+ 事先線上報名\n來源：高雄市立圖書館 https://www.ksml.edu.tw
+ /ReaderRegist/Details.aspx?Parser=99%2C8%2C1337%2C%2C%2C%2C%2C6782\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.ksml.edu.tw/ReaderRegist/Details.aspx?Parser=99%2C8%2C1337%
+ 2C%2C%2C%2C%2C6782
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

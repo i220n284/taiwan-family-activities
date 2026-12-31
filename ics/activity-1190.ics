@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1190@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:FOCASA《屏東野馬戲》魔幻森林
+LOCATION:屏東縣民公園大草地區，屏東縣屏東市台糖街
+GEO:22.66222;120.49161
+DESCRIPTION:主辦：屏東縣政府（FOCASA馬戲團策劃演出）\n時
+ 間：馬戲篷主秀約50分鐘，場次依售票頁；篷外體驗區依
+ 現場公告\n費用：戶外體驗多項免費；主秀售票（票價依
+ 售票頁）\n報名：主秀需購票\n來源：屏東縣政府文化處 
+ Facebook https://www.facebook.com/ptcultural/posts/pfbid0Bq5vwyar6ufjRPuSy
+ 1KNfThfNvpbzMMZBeNRXiz9DRuQHRD9w5SAzBwco6o5owssl\n全台親子活動地圖
+  https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/ptcultural/posts/pfbid0Bq5vwyar6ufjRPuSy1KNfTh
+ fNvpbzMMZBeNRXiz9DRuQHRD9w5SAzBwco6o5owssl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

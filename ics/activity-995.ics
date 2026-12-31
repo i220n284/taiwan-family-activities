@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-995@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:《動念如一》吳炫三、吳奇娜父女雙個展
+LOCATION:宜蘭美術館，宜蘭縣宜蘭市宜蘭美術館
+DESCRIPTION:主辦：宜蘭縣政府文化局\n時間：週二至週日09:0
+ 0-17:00，週一休館\n費用：售票參觀，宜蘭縣民免費\n來源
+ ：中央社訊息平台 https://www.cna.com.tw/postwrite/chi/452736\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.cna.com.tw/postwrite/chi/452736
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

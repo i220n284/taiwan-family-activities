@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1239@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:大樹下聽故事－好運苞你來
+LOCATION:桃園市立大���木藝生態博物館親子空間『貓樹
+ 屋』
+DESCRIPTION:主辦：桃園市立大溪木藝生態博物館\n適合：建
+ 議3-10歲\n時間：10:00-12:00\n費用：推廣價300元/組親子\n報
+ 名：線上報名、預先繳費\n來源：桃園市立大溪木藝生態
+ 博物館Facebook https://www.facebook.com/DaxiWoodartEcomuseum/posts/pfbi
+ d032hCDU1cXbTgub2X1Qi8fYLabNQzKQcHS4WKnQAi88Aq8FiGCMyXUqezaemN7WYnkl\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/DaxiWoodartEcomuseum/posts/pfbid032hCDU1cXbTgu
+ b2X1Qi8fYLabNQzKQcHS4WKnQAi88Aq8FiGCMyXUqezaemN7WYnkl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

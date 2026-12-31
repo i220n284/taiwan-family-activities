@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1220@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:【太平坪林分館】老師的台語故事時間
+LOCATION:臺中市立圖書館太平坪林分館1樓兒童室
+DESCRIPTION:主辦：臺中市立圖書館太平坪林分館\n時間：1/9
+ 、1/16 14:30-15:30\n來源：臺中市立圖書館 https://www.library.ta
+ ichung.gov.tw/active/details?Parser=99\,3\,39\,27\,\,\,26805\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.library.taichung.gov.tw/active/details?Parser=99,3,39,27,,,
+ 26805
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1032@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:Kamen Rider X Gavan Infinity THE LIVE IN TAIWAN 2027（員林場）
+LOCATION:員林演藝廳表演廳，彰化縣員林市員林大道二段99
+ 號
+GEO:23.94898;120.57927
+DESCRIPTION:時間：19:30-20:55\n來源：Taiwan Events Map彙整 https://
+ taiwaneventmap.baobutler.com/en/events/changhua/\n全台親子活動地圖
+  https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://taiwaneventmap.baobutler.com/en/events/changhua/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

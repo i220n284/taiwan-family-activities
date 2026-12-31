@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1206@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:傳奇葉王—國寶交趾陶大師200紀念展
+LOCATION:嘉義市立博物館，嘉義市東區忠孝路275-1號
+GEO:23.48768;120.45253
+DESCRIPTION:主辦：嘉義市立博物館\n時間：週二至週日09:00-1
+ 7:00，週一休館\n費用：全票50元、優待票25元、嘉義市民
+ 免費\n來源：Look Three Small https://lookthreesmall.tw/history/yeh-wa
+ ng?lang=zh\n全台親子活動地圖 https://i220n284.github.io/taiwan-fam
+ ily-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://lookthreesmall.tw/history/yeh-wang?lang=zh
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

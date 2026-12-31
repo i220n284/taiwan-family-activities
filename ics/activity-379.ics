@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-379@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 TRANSP:TRANSPARENT
 SUMMARY:「飛行魔法學院」無人機足球親子體驗營
-LOCATION:塘岐國小
+LOCATION:塘岐國小，連江縣北竿鄉塘岐國小
 GEO:26.22549;119.99696
 DESCRIPTION:主辦：連江縣自造教育及科技中心\n適合：國小
- 一至四年級，每場 20 名，家長全程陪同\n時間：上午 09:0
- 0–12:00、下午 13:30–16:30\n來源：馬祖日報 https://www.matsu-
- news.gov.tw/news/article/246783\n全台親子活動地圖 https://i220n284
- .github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
- 時間、地點與報名狀態。
+ 一至四年級學生，須家長全程陪同\n時間：上午09:00-12:00
+ 、下午13:30-16:30兩場次\n報名：每場限額20名（來源未載
+ 報名連結）\n來源：馬祖日報 https://www.matsu-news.gov.tw/news/
+ article/246783\n全台親子活動地圖 https://i220n284.github.io/taiwan
+ -family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
 URL:https://www.matsu-news.gov.tw/news/article/246783
 STATUS:CONFIRMED
 END:VEVENT

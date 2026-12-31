@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-219@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -14,11 +14,11 @@ LOCATION:臺灣客家文化館兒童館，苗栗縣銅鑼鄉銅科南路6
  號
 GEO:24.4574;120.75819
 DESCRIPTION:主辦：客家委員會客家文化發展中心\n時間：每
- 日10:30、15:30（週二休館）\n費用：不售票，免費參加\n報
- 名：免報名\n來源：文化部全國藝文活動資訊系統 https://
- event.moc.gov.tw/search-2894426.html\n全台親子活動地圖 https://i22
- 0n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
- 告的時間、地點與報名狀態。
+ 日10:30、15:30各一場，週二休園\n費用：不售票\n報名：以
+ 館方公告為準\n來源：全國藝文活動資訊系統網 https://eve
+ nt.moc.gov.tw/search-2894426.html\n全台親子活動地圖 https://i220n2
+ 84.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
 URL:https://event.moc.gov.tw/search-2894426.html
 STATUS:CONFIRMED
 END:VEVENT

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1194@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:紙風車《阿猴落地掃2－好康報你知》屏東市唐榮國
+ 小場
+LOCATION:唐榮國小門口廣場
+DESCRIPTION:主辦：屏東縣政府文化處／紙風車劇團\n時間：1
+ 6:00\n費用：免費（免票入場）\n報名：免報名\n來源：崁
+ 頂鄉公所（屏東縣政府巡演場次公告） https://www.pthg.gov.t
+ w/TownKto/News_Content.aspx?n=767827EE814FD9AA&sms=A516B89ED346473A&s=03AC
+ 8775583B37FB\n全台親子活動地圖 https://i220n284.github.io/taiwan-f
+ amily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://www.pthg.gov.tw/TownKto/News_Content.aspx?n=767827EE814FD9AA&sm
+ s=A516B89ED346473A&s=03AC8775583B37FB
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

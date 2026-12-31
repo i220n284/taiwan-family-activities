@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1229@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:麗寶Outlet Mall飛爾市集跨年場
+LOCATION:麗寶Outlet Mall二期，臺中市后里區福容路201號
+DESCRIPTION:主辦：飛爾市集\n時間：12/31 18:00-00:30；1/1 13:30-1
+ 9:30\n費用：免門票入場\n來源：Vocus https://vocus.cc/article/6b
+ 2a9e0df973178ffce372eb\n全台親子活動地圖 https://i220n284.github.i
+ o/taiwan-family-activities/\n出發前請再確認主辦公告的時間、
+ 地點與報名狀態。
+URL:https://vocus.cc/article/6b2a9e0df973178ffce372eb
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

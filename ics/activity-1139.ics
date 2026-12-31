@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1139@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:守護家園小英雄・親子防災疏散實作營
+LOCATION:新生幼兒園，臺東縣臺東市開封街490號
+DESCRIPTION:主辦：臺東縣政府教育處\n適合：2-6歲\n時間：09
+ :00-12:00\n報名：線上報名\n來源：台東縣政府教育處 https:
+ //www.facebook.com/TTeducation.gov/posts/pfbid0HmCybpPoEemCzyYNPd9DtuZZLWS
+ v9dAHNiA2wpDzqGcbuVqnSyoFW6teHTGATPFsl\n全台親子活動地圖 https://i
+ 220n284.github.io/taiwan-family-activities/\n出發前請再確認主辦
+ 公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/TTeducation.gov/posts/pfbid0HmCybpPoEemCzyYNPd
+ 9DtuZZLWSv9dAHNiA2wpDzqGcbuVqnSyoFW6teHTGATPFsl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

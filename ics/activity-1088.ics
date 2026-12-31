@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1088@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:家庭母語傳承與《燈猴傳說》親子共學
+LOCATION:新竹縣立總圖書館–3F綻光講堂，新竹縣竹北市自
+ 強三路155號
+GEO:24.81633;121.01735
+DESCRIPTION:主辦：新竹縣政府文化局\n適合：2-8歲親子組（1
+ 大1小為1組）\n時間：16:00-18:00\n費用：免費\n報名：線上
+ 報名，15組親子；可現場候補\n來源：新竹縣政府文化局-
+ 藝文活動資訊網 https://event.hchcc.gov.tw/index.php?inter=apply&did
+ =489\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://event.hchcc.gov.tw/index.php?inter=apply&did=489
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

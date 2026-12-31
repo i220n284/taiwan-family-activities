@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1107@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:116年01月萬潤英語故事營（路竹分館）
+LOCATION:高雄市立圖書館路竹分館1樓兒童木板區
+DESCRIPTION:主辦：萬潤科技股份有限公司、公益信託萬潤慈
+ 善基金\n適合：小朋友需滿3歲~國小中年級（10歲以下）\n
+ 時間：10:00-11:00\n費用：免費\n報名：線上報名，2027-01-02 
+ 10:00至01-17 23:59開放\n來源：高雄市立圖書館 https://www.ksml
+ .edu.tw/ReaderRegist/Details.aspx?Parser=99\,8\,1337\,\,\,\,\,6763\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.ksml.edu.tw/ReaderRegist/Details.aspx?Parser=99,8,1337,,,,,
+ 6763
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

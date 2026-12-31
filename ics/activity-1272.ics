@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1272@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:2027恐龍考古探險隊營（金門場）
+LOCATION:金門縣中正國小，金門縣金城鎮珠浦北路38號
+DESCRIPTION:主辦：臺灣未來科技教育推廣協會\n適合：國小
+ 學生\n時間：09:00-16:00，三日全天\n報名：線上報名（費
+ 用見簡章附件）\n來源：彰化縣華南國小轉知公告（主辦
+ 活動訊息） https://hnes.chc.edu.tw/index.php/posts/400\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://hnes.chc.edu.tw/index.php/posts/400
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

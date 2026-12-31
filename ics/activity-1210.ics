@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1210@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:美好森活節｜逛檜村・抽煙波住宿券
+LOCATION:檜意森活村，嘉義市東區共和路356巷3號
+GEO:23.48658;120.45397
+DESCRIPTION:主辦：檜意森活村\n費用：入園與消費依園區公
+ 告\n來源：檜意森活村官網 https://hinokivillage.lakeshore.com.tw
+ /news\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-a
+ ctivities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://hinokivillage.lakeshore.com.tw/news
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

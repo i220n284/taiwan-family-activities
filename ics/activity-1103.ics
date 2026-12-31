@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1103@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:Miffy 夢想返航快閃店
+LOCATION:駁二藝術特區大勇區P3倉庫，高雄市鹽埕區大勇路1
+ 號
+GEO:22.62011;120.28129
+DESCRIPTION:主辦：我適文創股份有限公司\n時間：週一至週
+ 五10:00-19:00；週六至週日10:00-20:00\n費用：依主辦公告（
+ 快閃店）\n報名：自由入場參觀購物（依主辦公告）\n來
+ 源：高雄活動大集合 https://khh.tainanoutlook.com/events/e7e0b0f84
+ d60\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-act
+ ivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://khh.tainanoutlook.com/events/e7e0b0f84d60
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

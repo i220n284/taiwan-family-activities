@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1121@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:【新北市立圖書館樹林三多圖書閱覽室】116年1月彩
+ 虹故事屋
+LOCATION:新北市立圖書館樹林三多圖書閱覽室，新北市樹林
+ 區福興街17號2樓
+DESCRIPTION:主辦：新北市立圖書館\n時間：2027-01-16 10:30–11:
+ 30\n費用：免費\n報名：無需報名\n來源：新北市政府 https
+ ://www.ntpc.gov.tw/ch/home.jsp?id=31&dataserno=d669e826766076ef1e221ba7e40
+ 4e4af\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-a
+ ctivities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.ntpc.gov.tw/ch/home.jsp?id=31&dataserno=d669e826766076ef1e2
+ 21ba7e404e4af
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

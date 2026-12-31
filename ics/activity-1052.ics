@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1052@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20271115
+TRANSP:TRANSPARENT
+SUMMARY:想．玩：好奇球之旅特展
+LOCATION:國立臺灣科學教育館7樓東側特展區，臺北市士林
+ 區士商路189號
+GEO:25.09626;121.51647
+DESCRIPTION:主辦：國立臺灣科學教育館\n時間：平日09:00–17
+ :00；假日及寒暑假09:00–18:00；非寒暑假週一與除夕休館\
+ n費用：全票350元、學生260元、6歲以下及65歲以上175元\n
+ 報名：現場購票，依館方公告\n來源：國立臺灣科學教育
+ 館 https://www.ntsec.gov.tw/article/detail.aspx?a=6182\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.ntsec.gov.tw/article/detail.aspx?a=6182
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

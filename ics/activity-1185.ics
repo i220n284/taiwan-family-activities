@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1185@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:育兒同行好食光・閱讀傳溫情~十二生肖鬧新春・暖
+ 暖團圓幸福年 親子共讀
+LOCATION:碇祥里民活動中心，基隆市暖暖區碇內街100號
+DESCRIPTION:主辦：基隆市公共圖書館暖暖分館\n時間：10:00-1
+ 3:00\n報名：臨櫃報名：活動開始前一個月起，任一分館
+ 開館時間\n來源：基隆市文化觀光局 https://klctb.klcg.gov.tw/
+ News_Content.aspx?n=7488&s=19327\n全台親子活動地圖 https://i220n28
+ 4.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://klctb.klcg.gov.tw/News_Content.aspx?n=7488&s=19327
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

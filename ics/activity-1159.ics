@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1159@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:苗栗縣行動托育資源車2027年1月活動行事曆
+LOCATION:苗栗縣行動托育資源車（各鄉鎮巡迴點）
+DESCRIPTION:主辦：苗栗縣行動托育資源車\n時間：依粉專行
+ 事曆\n費用：以粉專公告為準\n報名：依粉專公告\n來源
+ ：Facebook 苗栗縣行動托育資源車 https://www.facebook.com/permal
+ ink.php?story_fbid=pfbid0zevXQPcUUc6aAae2Cd3tbWwHmofJYB7ZQczESbQuYJQSD8Jja
+ gFwzHAWLER9vg1il&id=61572525345222\n全台親子活動地圖 https://i220n
+ 284.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid0zevXQPcUUc6aAae
+ 2Cd3tbWwHmofJYB7ZQczESbQuYJQSD8JjagFwzHAWLER9vg1il&id=61572525345222
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

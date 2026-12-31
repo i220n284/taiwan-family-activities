@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1099@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:樂澄竹北親子課程：小羊迎春・玻璃彩繪
+LOCATION:樂澄兒童成長書桌椅竹北門市，新竹縣竹北市自強
+ 北路190號
+DESCRIPTION:主辦：樂澄書桌竹北店\n時間：10:00-11:30\n費用：
+ 399元/人\n報名：線上報名，名額有限\n來源：Instagram @happ
+ inesschild.zb https://www.instagram.com/p/DhNjZdhB7Hj/\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.instagram.com/p/DhNjZdhB7Hj/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

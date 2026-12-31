@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1226@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:臺中市烏日親子館2027年1月活動行事曆
+LOCATION:臺中市烏日親子館
+DESCRIPTION:主辦：臺中市烏日親子館\n來源：Facebook 臺中市
+ 烏日親子館 https://www.facebook.com/wuripc/posts/pfbid0KwnNaR3tjddiYW
+ iuugUT1dFdWtmQLEjDTzcnEEtWtVQbPEexPnn5pTpmyXmP56jGl\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/wuripc/posts/pfbid0KwnNaR3tjddiYWiuugUT1dFdWtm
+ QLEjDTzcnEEtWtVQbPEexPnn5pTpmyXmP56jGl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

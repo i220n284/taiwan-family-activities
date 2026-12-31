@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1278@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:116年塘岐國小雲豹戰鬥營（全民國防教育）
+LOCATION:塘岐國小，連江縣北竿鄉塘岐國小
+GEO:26.22549;119.99696
+DESCRIPTION:主辦：國立雲林科技大學軍事模擬研究社（塘岐
+ 國小協辦）\n適合：學童（來源未載年級）\n時間：一連
+ 兩天（來源未載每日時間）\n報名：報名至2026-12-21截止
+ （查證日2026-12-28已截止）\n來源：馬祖日報 https://www.mats
+ u-news.gov.tw/news/article/246784\n全台親子活動地圖 https://i220n2
+ 84.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://www.matsu-news.gov.tw/news/article/246784
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

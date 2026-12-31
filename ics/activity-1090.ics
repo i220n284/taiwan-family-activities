@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1090@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:我要環遊世界
+LOCATION:新竹縣立總圖書館–1F兒童室不外借區，新竹縣竹
+ 北市自強三路155號
+GEO:24.81633;121.01735
+DESCRIPTION:主辦：新竹縣政府文化局\n適合：5-8歲親子\n時
+ 間：14:00-15:00\n費用：免費\n報名：線上報名，40組親子；
+ 開始前30分鐘可現場候補\n來源：新竹縣政府文化局-藝文
+ 活動資訊網 https://event.hchcc.gov.tw/index.php?inter=apply&did=481\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://event.hchcc.gov.tw/index.php?inter=apply&did=481
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

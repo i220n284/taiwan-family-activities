@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1113@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:茂林雙年賞蝶季親子體驗活動（最後一梯次）
+LOCATION:茂林遊客中心、紫蝶生態公園，高雄市茂林區茂林
+ 巷7-7號
+DESCRIPTION:主辦：茂林國家風景區管理處\n適合：孩童出生
+ 須為民國107年9月以前，以國小4-5年級為基礎\n時間：09:00
+ -16:00\n費用：免費，保證金NT$1\,000當日退還\n報名：ACCUPAS
+ S線上登記，資格審核\n來源：品傳媒 https://pinnews.com.tw/ar
+ chives/160835\n全台親子活動地圖 https://i220n284.github.io/taiwan-
+ family-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://pinnews.com.tw/archives/160835
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

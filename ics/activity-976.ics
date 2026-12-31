@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-976@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+TRANSP:TRANSPARENT
+SUMMARY:【TCO】風華初綻—2027臺北市傳統藝術季閉幕音樂會
+ Ⅱ
+LOCATION:臺北市中山堂中正廳，臺北市中正區延平南路98號
+GEO:25.0425041;121.5103541
+DESCRIPTION:時間：19:30起\n來源：文化部全國藝文活動資訊
+ 系統（OPENTIX兩廳院文化生活） https://www.opentix.life/program/
+ 2117814566684037121\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.opentix.life/program/2117814566684037121
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

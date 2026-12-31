@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1086@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:揪趣尖石藝起跨年：尖石跨年晚會
+LOCATION:尖石鄉公所前廣場，新竹縣尖石鄉嘉樂村70號
+DESCRIPTION:主辦：尖石鄉公所\n時間：2026-12-31 17:00–2027-01-0
+ 1 00:20\n費用：未載明\n報名：自由參加\n來源：新竹尖石
+ 鄉旅遊粉絲頁 https://www.facebook.com/Travel.Jianshih/posts/pfbid0Yp
+ 7q8vKBcybpx1JgMVhsXZzLM7DA2H4PDq1VpPr8QudLK8nE3pdteB1Pkwddh44Sl\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/Travel.Jianshih/posts/pfbid0Yp7q8vKBcybpx1JgMV
+ hsXZzLM7DA2H4PDq1VpPr8QudLK8nE3pdteB1Pkwddh44Sl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-258@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
 SUMMARY:Holy High音浪全開跨年夜
-LOCATION:斗六膨鼠森林公園，雲林縣斗六市公明路
+LOCATION:斗六膨鼠森林公園
 GEO:23.6956;120.52865
-DESCRIPTION:主辦：雲林縣政府\n時間：2026-12-31 19:00至2027-01-0
- 1 00:40\n費用：免費入場\n報名：免報名\n來源：雲林縣政
- 府 https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=617180\n全台親
- 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
- 發前請再確認主辦公告的時間、地點與報名狀態。
+DESCRIPTION:主辦：雲林縣政府\n時間：2026-12-31 19:00起\n費用
+ ：官方新聞稿未載票價\n報名：官方新聞稿未載報名方式
+ \n來源：雲林縣政府 https://www.yunlin.gov.tw/News_Content.aspx?n=1
+ 244&s=617180\n全台親子活動地圖 https://i220n284.github.io/taiwan-f
+ amily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
 URL:https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=617180
 STATUS:CONFIRMED
 END:VEVENT

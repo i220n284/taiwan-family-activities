@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1242@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:平鎮自造教育及科技中心寒假親子營隊
+LOCATION:桃園市立平鎮國中自強樓三樓，桃園市平鎮區振興
+ 路2號
+DESCRIPTION:主辦：平鎮自造教育及科技中心\n適合：國小五
+ 、六年級學童與家長\n時間：上午9:00-12:00、下午13:00-16:00
+ \n報名：第一階段12/22-12/28平鎮/中壢區優先，第二階段12/
+ 29-12/31跨區（有餘額時）\n來源：桃園市立平鎮國民中學 
+ https://schoolweb.tyc.edu.tw/~pjjh_www/modules/school/index.php?department
+ _id=10&zone_id=0&page_id=102&content_id=237&type=news&from_op=school_page_
+ show\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-ac
+ tivities/\n出發前請再確認主辦公告的時間、地點與報名狀
+ 態。
+URL:https://schoolweb.tyc.edu.tw/~pjjh_www/modules/school/index.php?departm
+ ent_id=10&zone_id=0&page_id=102&content_id=237&type=news&from_op=school_pa
+ ge_show
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1157@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:苗栗縣通苑區托育資源中心2027年1月活動（繽紛色
+ 彩樂園）
+LOCATION:苗栗縣通苑區托育資源中心（通苑親子館）
+DESCRIPTION:主辦：苗栗縣通苑區托育資源中心\n時間：依粉
+ 專行事曆\n費用：以粉專公告為準\n報名：依粉專公告\n
+ 來源：Facebook 苗栗縣通苑區托育資源中心 https://www.faceboo
+ k.com/permalink.php?story_fbid=pfbid0266sBFJDsDRJs391VgX6E5HP18thH6RpWZSzR
+ Jy2GbHWmvh4sbZagAxEmb5oP3L7gl&id=61583676354711\n全台親子活動地圖 
+ https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid0266sBFJDsDRJs39
+ 1VgX6E5HP18thH6RpWZSzRJy2GbHWmvh4sbZagAxEmb5oP3L7gl&id=61583676354711
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

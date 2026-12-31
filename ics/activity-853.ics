@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-853@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:台灣獨奏家交響樂團－2027新年音樂會
+LOCATION:衛武營國家藝術文化中心音樂廳，高雄市鳳山區三
+ 多一路1號
+GEO:22.6230179238508;120.342434118507
+DESCRIPTION:時間：14:30起\n來源：文化部全國藝文活動資訊
+ 系統（OPENTIX兩廳院文化生活） https://www.opentix.life/program/
+ 2101892767593082880\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.opentix.life/program/2101892767593082880
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

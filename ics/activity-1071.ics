@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1071@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+TRANSP:TRANSPARENT
+SUMMARY:洄瀾親子館・春節圍爐料理派對
+LOCATION:花蓮縣洄瀾親子館，花蓮縣花蓮市洄瀾親子館
+DESCRIPTION:主辦：花蓮縣洄瀾親子館\n適合：2-4歲\n報名：
+ 線上報名\n來源：花蓮縣洄瀾親子館-慈濟大學兒家系承
+ 辦 https://www.facebook.com/parentchild.hualien/posts/pfbid02DyoTmjK7ByVd
+ vEmpyjR4KjUwxCra8eTmqXV29qKTQwJ9jjn9MfAYaTnndDe7jQkBl\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/parentchild.hualien/posts/pfbid02DyoTmjK7ByVdv
+ EmpyjR4KjUwxCra8eTmqXV29qKTQwJ9jjn9MfAYaTnndDe7jQkBl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

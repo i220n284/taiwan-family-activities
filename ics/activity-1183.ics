@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1183@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:千書萬換，好書相伴（冬季好書交換）
+LOCATION:基隆市公共圖書館信義分館，基隆市信義區信二路
+ 179號4樓
+DESCRIPTION:主辦：基隆市公共圖書館\n時間：依分館開館時
+ 間\n報名：依圖書館公告\n來源：基隆市文化觀光局 https:
+ //klctb.klcg.gov.tw/News_Content.aspx?n=7488&s=19327\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://klctb.klcg.gov.tw/News_Content.aspx?n=7488&s=19327
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

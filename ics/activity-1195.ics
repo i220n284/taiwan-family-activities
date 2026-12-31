@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1195@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:屏花漾市集（新春主題）
+LOCATION:萬倉街旁臺鐵橋下廊道，屏東縣屏東市萬倉街旁臺
+ 鐵橋下廊道
+DESCRIPTION:主辦：屏東縣政府\n時間：每日16:00-21:00\n費用：
+ 免費入場（攤位消費另計）\n報名：免報名\n來源：南風
+ 拾日 Facebook（屏花漾市集分享） https://www.facebook.com/permal
+ ink.php?story_fbid=pfbid02GYz8jDkxDrq7kguJ6g54i5iaf2kna7VjiwPA2xrRteykJUbq
+ yGA3v1MJiwqudCYyl&id=100064113938458\n全台親子活動地圖 https://i22
+ 0n284.github.io/taiwan-family-activities/\n出發前請再確認主辦公
+ 告的時間、地點與報名狀態。
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid02GYz8jDkxDrq7kg
+ uJ6g54i5iaf2kna7VjiwPA2xrRteykJUbqyGA3v1MJiwqudCYyl&id=100064113938458
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

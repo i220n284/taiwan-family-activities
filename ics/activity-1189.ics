@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1189@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:2026屏東聖誕節（樂園聖誕派對）
+LOCATION:屏東公園，屏東縣屏東市公園路
+GEO:22.66222;120.49161
+DESCRIPTION:主辦：屏東縣政府\n時間：每日17:30-22:00；週六
+ 、日及國定假日18:00-22:00整點泡泡秀與遊行\n費用：免費
+ 入場（園內販賣屋消費另計）\n報名：免報名\n來源：內
+ 政部移民署新聞（屏東縣政府活動訊息） https://news.immigr
+ ation.gov.tw/NewsSection/Detail/13c93c2d-a5b5-47b2-b1a0-cceba6524d52?categ
+ ory=6\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-a
+ ctivities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://news.immigration.gov.tw/NewsSection/Detail/13c93c2d-a5b5-47b2-b
+ 1a0-cceba6524d52?category=6
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

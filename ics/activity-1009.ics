@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1009@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:新竹水道取水口展示館「水源小尋旅」親子學習背
+ 包
+LOCATION:新竹水道取水口展示館，新竹市東區東勢街4號
+DESCRIPTION:主辦：新竹市文化局\n適合：適合8-12歲孩童\n時
+ 間：10:00-14:00\n費用：免費參加\n報名：免報名\n來源：biw
+ eeklygo（引新竹市文化局公告） https://biweeklygo.com/Event/Fami
+ ly?venue=indoor\n全台親子活動地圖 https://i220n284.github.io/taiwa
+ n-family-activities/\n出發前請再確認主辦公告的時間、地點
+ 與報名狀態。
+URL:https://biweeklygo.com/Event/Family?venue=indoor
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

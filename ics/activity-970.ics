@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-970@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20290101
+TRANSP:TRANSPARENT
+SUMMARY:科博館《古代人說故事》南屯山仔腳遺址出土的鐵
+ 刀首亮相!
+LOCATION:人類文化廳二樓，臺中市40453 臺中市北區館前路一
+ 號
+GEO:24.157234;120.66606
+DESCRIPTION:主辦：國立自然科學博物館\n時間：09:00起\n費用
+ ：全票100元，半票70元。\n來源：文化部全國藝文活動資
+ 訊系統（營運科） http://www.nmns.edu.tw/ch/visit/price.htm\n全台
+ 親子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n
+ 出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:http://www.nmns.edu.tw/ch/visit/price.htm
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

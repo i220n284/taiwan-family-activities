@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1048@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270210
+TRANSP:TRANSPARENT
+SUMMARY:奇美博物館《埃及之王：法老》親子主題導覽「法
+ 老探險隊」
+LOCATION:奇美博物館，臺南市仁德區文華路二段66號
+GEO:22.93801;120.22609
+DESCRIPTION:主辦：奇美博物館\n時間：寒假期間場次以奇美
+ 博物館公告為準\n費用：導覽150元/人（不含特展門票）\n
+ 報名：依奇美博物館公告報名\n來源：𝑶𝒍𝒚 𝑻𝒓
+ 𝒂𝒗𝒆𝒍 × 吃喝玩樂小夥伴 https://www.threads.com/@oly.lov
+ e.travel/post/DhM7ytuEpbV\n全台親子活動地圖 https://i220n284.githu
+ b.io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.threads.com/@oly.love.travel/post/DhM7ytuEpbV
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

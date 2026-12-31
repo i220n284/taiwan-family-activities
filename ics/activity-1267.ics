@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1267@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027金門新歲・百福齊至跨年晚會
+LOCATION:莒光共融公園，金門縣金城鎮莒光共融公園
+DESCRIPTION:主辦：金門縣政府\n時間：2026-12-31 18:30開場（18:
+ 00開放進場）至2027-01-01凌晨\n來源：金門觀光旅遊網（kin
+ men.travel）2027年表 https://www.kinmen.travel/zh-tw/event-calendar/dow
+ nload?id=2027\n全台親子活動地圖 https://i220n284.github.io/taiwan-
+ family-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://www.kinmen.travel/zh-tw/event-calendar/download?id=2027
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1127@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:親子DIY大冒險｜挖掘恐龍蛋×彩繪恐龍車車
+LOCATION:新北市三重區大仁街27號（南聖宮旁），新北市三
+ 重區大仁街27號
+DESCRIPTION:主辦：愛Fun學\n適合：3～9歲\n時間：2027-01-01至01
+ -03 09:30–16:30\n費用：NT$150/人\n報名：填表單預約時段\n
+ 來源：Facebook｜愛Fun學 https://www.facebook.com/AiFunSchool99/posts
+ /pfbid0De3BZgSfd9Ytyoca78nmbceotSwctJSqtmRgRZYaQYqygdh9bjCW1Xcye4kvugZWl\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.facebook.com/AiFunSchool99/posts/pfbid0De3BZgSfd9Ytyoca78nm
+ bceotSwctJSqtmRgRZYaQYqygdh9bjCW1Xcye4kvugZWl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

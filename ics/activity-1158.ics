@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1158@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:竹南親子館（苗栗縣北區托育資源中心）2027年1月
+ 活動
+LOCATION:竹南親子館
+DESCRIPTION:主辦：苗栗縣北區托育資源中心\n時間：依粉專
+ 行事曆\n費用：以粉專公告為準\n報名：依粉專公告\n來
+ 源：Facebook 竹南親子館 https://www.facebook.com/permalink.php?stor
+ y_fbid=pfbid02q5oo91Pt9HRuXLCZVWkwYNMRZjoJV9nsRxmXZzsgBVCBbrPnFG3627rYwUfg
+ MRdXl&id=100067325931851\n全台親子活動地圖 https://i220n284.github
+ .io/taiwan-family-activities/\n出發前請再確認主辦公告的時間
+ 、地點與報名狀態。
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid02q5oo91Pt9HRuXL
+ CZVWkwYNMRZjoJV9nsRxmXZzsgBVCBbrPnFG3627rYwUfgMRdXl&id=100067325931851
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

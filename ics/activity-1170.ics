@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1170@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:2027寒假「玩到會說英文的魔法冬令營」
+LOCATION:雲林縣政府文化觀光處一樓兒童室，雲林縣斗六市
+ 大學路三段310號
+DESCRIPTION:主辦：雲林縣政府文化觀光處（雲林縣公共圖書
+ 館）\n適合：英文繪本場幼兒園到國小低年級；外師說故
+ 事場國小、國中生；大朋友也歡迎\n時間：週六、日共六
+ 天，13:30起（各場時間見說明）\n費用：免費（每場次借
+ 閱10本圖書即可參加）\n報名：不需報名，每場借閱10本
+ 圖書即可參加\n來源：雲林20（來源：雲林縣政府文化觀
+ 光處粉專海報2026-12-25） https://yunlin-events.puffermeme.com.tw/?t
+ ype=events&id=1354\n全台親子活動地圖 https://i220n284.github.io/ta
+ iwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://yunlin-events.puffermeme.com.tw/?type=events&id=1354
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1129@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+TRANSP:TRANSPARENT
+SUMMARY:海洋奇遇記・夜宿海洋公園冬令營
+LOCATION:遠雄海洋公園、花蓮學苑，花蓮縣壽豐鄉遠雄海洋
+ 公園
+DESCRIPTION:主辦：救國團\n適合：國小3-6年級、國中\n費用
+ ：8\,000元\n報名：線上報名\n來源：救國團活動處 https://n
+ ewyouth.cyc.org.tw/course-detail/PdZVa6wXDM\n全台親子活動地圖 http
+ s://i220n284.github.io/taiwan-family-activities/\n出發前請再確認主
+ 辦公告的時間、地點與報名狀態。
+URL:https://newyouth.cyc.org.tw/course-detail/PdZVa6wXDM
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

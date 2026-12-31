@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-971@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20310101
+TRANSP:TRANSPARENT
+SUMMARY:2026【唱 我們的歌 流行音樂故事展】
+LOCATION:臺北流行音樂中心文化館，臺北市南港區忠孝東路
+ 七段99號
+GEO:25.0512648183006;121.597644125407
+DESCRIPTION:時間：10:00起\n來源：文化部全國藝文活動資訊
+ 系統（OPENTIX兩廳院文化生活） https://www.opentix.life/program/
+ 1997861121855938561\n全台親子活動地圖 https://i220n284.github.io/t
+ aiwan-family-activities/\n出發前請再確認主辦公告的時間、地
+ 點與報名狀態。
+URL:https://www.opentix.life/program/1997861121855938561
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

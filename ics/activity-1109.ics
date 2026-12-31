@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1109@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:用繪本認捌台語：台語意識培力（楠仔坑分館）
+LOCATION:高雄市立圖書館楠仔坑分館2樓書香教室
+DESCRIPTION:主辦：高雄市立圖書館楠仔坑分館\n適合：小班
+ 至小六親子\n時間：14:00-15:30\n費用：依報名頁公告\n報名
+ ：線上報名，不開放現場備取\n來源：高雄市立圖書館 ht
+ tps://www.ksml.edu.tw/ReaderRegist/Details.aspx?Parser=99\,8\,1337\,\,\,\,
+ \,6778\n全台親子活動地圖 https://i220n284.github.io/taiwan-family-
+ activities/\n出發前請再確認主辦公告的時間、地點與報名
+ 狀態。
+URL:https://www.ksml.edu.tw/ReaderRegist/Details.aspx?Parser=99,8,1337,,,,,
+ 6778
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

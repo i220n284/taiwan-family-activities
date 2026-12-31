@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1037@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:2026耶誕在南科
+LOCATION:南科管理局南側廣場及璞馨公園
+DESCRIPTION:主辦：南科管理局\n時間：點燈時間以南科管理
+ 局公告為準\n費用：市府公告未載票價\n報名：自由參觀\
+ n來源：臺南市政府全球資訊網 https://www.tainan.gov.tw/News_Co
+ ntent.aspx?n=13370&s=8852595\n全台親子活動地圖 https://i220n284.gi
+ thub.io/taiwan-family-activities/\n出發前請再確認主辦公告的時
+ 間、地點與報名狀態。
+URL:https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8852595
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

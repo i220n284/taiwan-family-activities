@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-715@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
 SUMMARY:貓來起大厝・檜意森活村市集
 LOCATION:檜意森活村，嘉義市東區共和路356巷3號
-DESCRIPTION:主辦：主辦未確認\n時間：時段未載明\n費用：
- 未載明\n來源：集時通2027年1月市集懶人包 https://jstmarket.
- tw/news/monthly-markets-202701\n全台親子活動地圖 https://i220n284.
- github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
- 時間、地點與報名狀態。
+GEO:23.48658;120.45397
+DESCRIPTION:主辦：貓來起大厝\n費用：入場費未載明\n來源
+ ：集時通2027年1月市集懶人包 https://jstmarket.tw/news/monthly-m
+ arkets-202701\n全台親子活動地圖 https://i220n284.github.io/taiwan-
+ family-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
 URL:https://jstmarket.tw/news/monthly-markets-202701
 STATUS:CONFIRMED
 END:VEVENT

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1261@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:澎澄飯店休閒中心第一季每日手作活動
+LOCATION:澎澄飯店休閒中心，澎湖縣馬公市澎澄飯店休閒中
+ 心
+DESCRIPTION:主辦：澎澄飯店 DISCOVERY HOTEL\n時間：2027/01/01-03/3
+ 1每日活動（各項時段依飯店公告）\n報名：預約電話06-92
+ 35666分機2116（房客直撥2116）\n來源：澎澄飯店 DISCOVERY HOT
+ EL（Instagram） https://www.instagram.com/p/Dg475h1Cbmt/\n全台親子
+ 活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發
+ 前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.instagram.com/p/Dg475h1Cbmt/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

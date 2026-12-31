@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1207@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:科技與藝術的交會點——沉浸式投影展
+LOCATION:嘉義文創園區 S棟，嘉義市西區中山路616號
+GEO:23.47563;120.43889
+DESCRIPTION:主辦：國立嘉義大學視覺藝術學系\n費用：官方
+ 未列票價\n來源：國立嘉義大學 https://www.ncyu.edu.tw/art/Subj
+ ect/Detail/249125?nodeId=63548\n全台親子活動地圖 https://i220n284.
+ github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://www.ncyu.edu.tw/art/Subject/Detail/249125?nodeId=63548
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

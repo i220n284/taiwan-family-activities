@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1193@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:雕像來了！法國凱布朗利博物館珍藏傑作
+LOCATION:屏東縣立美術館（屏菸1936文化基地），屏東縣屏
+ 東市菸廠路1號
+DESCRIPTION:主辦：屏東縣立美術館／屏東縣政府文化處\n時
+ 間：依屏東縣立美術館開放時間，分流入場建議預約時
+ 段\n費用：早鳥票250元（至2027-01-21，僅線上）；展期全
+ 票349元、優惠票279元\n報名：線上購票/預約時段\n來源：
+ KKday屏菸1936售票頁 https://www.kkday.com/en/product/132556-pingtung-
+ 1936-tobacco-cultural-base-permanent-exhibition-tickets-taiwan\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.kkday.com/en/product/132556-pingtung-1936-tobacco-cultural-
+ base-permanent-exhibition-tickets-taiwan
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

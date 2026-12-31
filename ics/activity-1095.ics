@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1095@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:新竹縣親子夢想館入館預約（1月）
+LOCATION:新竹縣親子夢想館，新竹縣竹北市光明二街91號2樓
+GEO:24.832243;121.00646
+DESCRIPTION:主辦：新竹縣政府（委託明新科技大學辦理）\n
+ 適合：0歲至未滿6歲幼兒及照顧者\n時間：依預約時段；1
+ /1元旦休館\n費用：免費\n報名：線上預約（BeClass）或現
+ 場名額\n來源：新竹縣親子夢想館、兒童及青少年中心 ht
+ tps://sites.google.com/view/hcparentchild/%E9%A6%96%E9%A0%81/%E8%A6%AA%E5%
+ AD%90%E9%A4%A8%E5%85%A5%E9%A4%A8%E9%A0%90%E7%B4%84\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://sites.google.com/view/hcparentchild/%E9%A6%96%E9%A0%81/%E8%A6%A
+ A%E5%AD%90%E9%A4%A8%E5%85%A5%E9%A4%A8%E9%A0%90%E7%B4%84
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

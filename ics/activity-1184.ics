@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1184@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:跟孩子同一國「SDGS-永續城市與社區」親子共讀
+LOCATION:基隆市公共圖書館總館兒童室，基隆市中正區信一
+ 路181號2樓
+GEO:25.13128;121.74419
+DESCRIPTION:主辦：基隆市公共圖書館\n適合：適合年齡：4-8
+ 歲\n時間：14:00-15:00\n報名：臨櫃報名：活動開始前一個
+ 月起，任一分館開館時間\n來源：基隆市文化觀光局 https
+ ://klctb.klcg.gov.tw/News_Content.aspx?n=7488&s=19327\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:https://klctb.klcg.gov.tw/News_Content.aspx?n=7488&s=19327
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

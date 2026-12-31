@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1254@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:2027冬季森林職人營
+LOCATION:觸口自然教育中心
+DESCRIPTION:主辦：林業保育署嘉義分署觸口自然教育中心\n
+ 適合：4年級-7年級在學生\n時間：1/30 13:30至2/3 15:00\n費用
+ ：費用來源未列明\n報名：線上報名表，15人成行、至多2
+ 5人\n來源：觸口自然教育中心報名表 https://docs.google.com/f
+ orms/d/e/1FAIpQLSdpIHAPZPXFPsGdNp_7ygWvfEaARBo7y7Qu3cLjit5njDZPow/viewform
+ \n全台親子活動地圖 https://i220n284.github.io/taiwan-family-activi
+ ties/\n出發前請再確認主辦公告的時間、地點與報名狀態
+ 。
+URL:https://docs.google.com/forms/d/e/1FAIpQLSdpIHAPZPXFPsGdNp_7ygWvfEaARBo
+ 7y7Qu3cLjit5njDZPow/viewform
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1066@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:2027長良里蘿蔔節
+LOCATION:長良里蘿蔔田，花蓮縣玉里鎮長良里（長良國小往
+ 北）
+DESCRIPTION:主辦：玉溪地區農會、長良社區\n時間：09:00開
+ 始\n費用：拔蘿蔔免費，餐券100元/組\n報名：線上報名\n
+ 來源：努力小農 MiHuMiSang https://mihumisang.org/en/articles/202612
+ 15-153500/\n全台親子活動地圖 https://i220n284.github.io/taiwan-fam
+ ily-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://mihumisang.org/en/articles/20261215-153500/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1134@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027台東跨年晚會－東漂去旅行
+LOCATION:台東市國際地標（海濱公園），臺東縣臺東市國際
+ 地標
+DESCRIPTION:主辦：臺東縣政府\n時間：17:30-翌日01:00\n費用：
+ 免費入場\n來源：城市學 https://city.gvm.com.tw/article/135089\n
+ 全台親子活動地圖 https://i220n284.github.io/taiwan-family-activiti
+ es/\n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://city.gvm.com.tw/article/135089
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

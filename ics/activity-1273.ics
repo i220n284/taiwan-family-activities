@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1273@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270209
+TRANSP:TRANSPARENT
+SUMMARY:2027迎新春浯島媽祖平安鹽祭
+LOCATION:天后宮廣場，金門縣金城鎮天后宮廣場
+DESCRIPTION:主辦：金門縣水產試驗所\n時間：每日09:00-16:00\n
+ 報名：民眾自由參加；攤商招募另洽水試所\n來源：金門
+ 日報 http://www.kmdn.gov.tw/1117/1271/1272/592835?cprint=pt\n全台親
+ 子活動地圖 https://i220n284.github.io/taiwan-family-activities/\n出
+ 發前請再確認主辦公告的時間、地點與報名狀態。
+URL:http://www.kmdn.gov.tw/1117/1271/1272/592835?cprint=pt
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

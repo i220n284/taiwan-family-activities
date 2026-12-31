@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1160@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:2026台中耶誕嘉年華「夢幻童話」
+LOCATION:舊台中火車站前廣場、綠川、柳川
+DESCRIPTION:主辦：臺中市政府新聞局\n時間：每日17:30-22:00
+ 亮燈\n費用：免費欣賞\n來源：臺中市政府 https://www.taichu
+ ng.gov.tw/8868/8872/12026/3424067\n全台親子活動地圖 https://i220n2
+ 84.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://www.taichung.gov.tw/8868/8872/12026/3424067
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

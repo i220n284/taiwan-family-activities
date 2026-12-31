@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1213@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:嘉大有機農產品市集
+LOCATION:嘉義大學新民校區運動場旁
+DESCRIPTION:主辦：國立嘉義大學\n時間：週六（1/2、1/9）\n
+ 費用：入場費未載明\n來源：集時通2027年1月市集懶人包 
+ https://jstmarket.tw/news/monthly-markets-202701\n全台親子活動地圖
+  https://i220n284.github.io/taiwan-family-activities/\n出發前請再確
+ 認主辦公告的時間、地點與報名狀態。
+URL:https://jstmarket.tw/news/monthly-markets-202701
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1196@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:屏本市：潮海書田（海豐場）
+LOCATION:海豐國小，屏東縣屏東市三山里海豐街3號
+DESCRIPTION:主辦：潮州小沐屋書店、龍泉心傳租書社、海豐
+ 咖必冊店\n時間：11:00-17:30\n費用：免費入場；需報名場
+ 次免費線上報名\n報名：部分場次線上報名，說故事免報
+ 名直接到場\n來源：屏本市活動網站 https://pppbookmarket.web.
+ app/#events\n全台親子活動地圖 https://i220n284.github.io/taiwan-fa
+ mily-activities/\n出發前請再確認主辦公告的時間、地點與
+ 報名狀態。
+URL:https://pppbookmarket.web.app/#events
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

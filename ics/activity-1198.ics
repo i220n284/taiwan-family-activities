@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1198@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:小樹市集 in 屏東（2026秋冬親子限定場）
+LOCATION:屏東潮好玩幸福村，屏東縣潮州鎮光春里光春路292
+ 號
+DESCRIPTION:主辦：小樹市集\n時間：11:30-17:30\n費用：入場費
+ 用未公布\n報名：攤位報名依主辦公告\n來源：小樹市集 
+ littletreemarket Instagram https://www.instagram.com/p/DhM8ghgh0na/\n全
+ 台親子活動地圖 https://i220n284.github.io/taiwan-family-activities/
+ \n出發前請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.instagram.com/p/DhM8ghgh0na/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

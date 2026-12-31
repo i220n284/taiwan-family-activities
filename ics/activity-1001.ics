@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1001@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:蘭陽博物館「從街角看見海」海洋街角館年度成果
+ 展
+LOCATION:蘭陽博物館，宜蘭縣頭城鎮青雲路三段750號
+GEO:24.86956;121.83255
+DESCRIPTION:主辦：蘭陽博物館\n時間：09:00-17:00，週三休館\n
+ 費用：依館方票價\n來源：新宜蘭民宿網 https://www.ilanbnb.
+ tw/news/lanyang-museum-december-exhibitions-2026-12\n全台親子活動地
+ 圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請再
+ 確認主辦公告的時間、地點與報名狀態。
+URL:https://www.ilanbnb.tw/news/lanyang-museum-december-exhibitions-2026-12
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

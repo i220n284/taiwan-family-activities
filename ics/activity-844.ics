@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-844@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027寶寶互動劇場：《聲音長出來了》
+LOCATION:屏東演藝廳音樂廳，屏東縣屏東市民生路4-17號
+GEO:22.6633696;120.5061328
+DESCRIPTION:主辦：屏東縣政府\n適合：1至4歲\n時間：14:00、1
+ 6:00，每場約40分鐘（開放進場13:00、15:00）\n費用：400元
+ （OPENTIX售票）\n報名：OPENTIX購票\n來源：演出資訊/OPENTIX
+ 售票資訊彙整 http://anncr.co/Event/EWAMBC81539\n全台親子活動
+ 地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前請
+ 再確認主辦公告的時間、地點與報名狀態。
+URL:http://anncr.co/Event/EWAMBC81539
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

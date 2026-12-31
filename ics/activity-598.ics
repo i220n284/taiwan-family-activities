@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-598@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
 SUMMARY:2026-2027花蓮太平洋觀光節跨年演唱會
-LOCATION:東大門廣場，花蓮縣花蓮市中山路與重慶路周邊
-DESCRIPTION:主辦：花蓮縣政府\n時間：12/31 20:00-01/01 00:30\n費
- 用：免費入場\n來源：東區觀光圈 https://east.taiwan.net.tw/zh
- -tw/event/6992\n全台親子活動地圖 https://i220n284.github.io/taiwan
- -family-activities/\n出發前請再確認主辦公告的時間、地點
- 與報名狀態。
-URL:https://east.taiwan.net.tw/zh-tw/event/6992
+LOCATION:東大門廣場，花蓮縣花蓮市東大門廣場
+GEO:23.98217;121.60685
+DESCRIPTION:主辦：花蓮縣政府\n時間：19:00起\n費用：免費入
+ 場\n來源：linego.me https://www.linego.me/news/6800\n全台親子活
+ 動地圖 https://i220n284.github.io/taiwan-family-activities/\n出發前
+ 請再確認主辦公告的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6800
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

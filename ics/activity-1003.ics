@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1003@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:2027璀璨蘭城・幸福宜市 宜蘭市跨年晚會
+LOCATION:宜蘭運動公園，宜蘭縣宜蘭市宜蘭運動公園
+DESCRIPTION:主辦：宜蘭市公所\n時間：19:00起\n來源：linego.me
+  https://www.linego.me/news/6799\n全台親子活動地圖 https://i220n28
+ 4.github.io/taiwan-family-activities/\n出發前請再確認主辦公告
+ 的時間、地點與報名狀態。
+URL:https://www.linego.me/news/6799
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

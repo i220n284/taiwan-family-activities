@@ -5,12 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-718@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270210
 TRANSP:TRANSPARENT
 SUMMARY:山杉市集尋福記（檜意森活村）
 LOCATION:檜意森活村，嘉義市東區共和路356巷3號
+GEO:23.48658;120.45397
 DESCRIPTION:主辦：山杉市集\n時間：時段未載明\n費用：未
  載明\n來源：台灣最新文創市集twmarket市集查詢 https://www.
  twmarket.tw/vendor/market-category-query/\n全台親子活動地圖 https:

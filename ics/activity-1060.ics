@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1060@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+TRANSP:TRANSPARENT
+SUMMARY:親子讀書會試辦（屯屯咖啡）
+LOCATION:屯屯咖啡，臺北市中山區林森北路107巷10號
+DESCRIPTION:主辦：甜甜（@sweetkids.wugu）\n時間：13:00–14:00\n
+ 費用：每組親子報名費100元，另店家低消飲料150–180元
+ 需自付\n報名：Threads貼文留言+1，主辦聯絡確認\n來源：
+ 甜甜（@sweetkids.wugu） https://www.threads.com/@sweetkids.wugu/post/D
+ hWxx9omAac\n全台親子活動地圖 https://i220n284.github.io/taiwan-fam
+ ily-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://www.threads.com/@sweetkids.wugu/post/DhWxx9omAac
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

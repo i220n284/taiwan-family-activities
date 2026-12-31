@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1240@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:JC PARK春日館小老闆市集
+LOCATION:JC PARK春日館1F戶外廣場，桃園市桃園區春日路618號
+DESCRIPTION:主辦：JC Park食尚廣場\n適合：4-12歲兒童（家長
+ 全程陪同）\n時間：13:00-16:00\n費用：每攤200元\n報名：Acc
+ upass報名，額滿為止\n來源：JC Park食尚廣場Facebook https://w
+ ww.facebook.com/JCPARKmall/posts/pfbid02eDmhhArMW9P4iqZQwKYgSx34zfiYJW7YCu
+ B8vba7BgDb2ZcYbHvjAxLRLKb53kgEl\n全台親子活動地圖 https://i220n284
+ .github.io/taiwan-family-activities/\n出發前請再確認主辦公告的
+ 時間、地點與報名狀態。
+URL:https://www.facebook.com/JCPARKmall/posts/pfbid02eDmhhArMW9P4iqZQwKYgSx
+ 34zfiYJW7YCuB8vba7BgDb2ZcYbHvjAxLRLKb53kgEl
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

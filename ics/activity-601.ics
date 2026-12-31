@@ -5,12 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:activity-601@i220n284.github.io
-DTSTAMP:20261224T150828Z
+DTSTAMP:20261231T134843Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
 SUMMARY:小公視口袋影展－花創聖誕親子嘉年華
 LOCATION:花蓮文化創意產業園區，花蓮縣花蓮市中華路144號
+GEO:23.97573;121.60429
 DESCRIPTION:主辦：小公視、花蓮文化創意產業園區\n時間：
  依園區公告\n費用：依園區公告\n來源：花蓮文化創意產
  業園區 https://hualien1913.nat.gov.tw/\n全台親子活動地圖 https:

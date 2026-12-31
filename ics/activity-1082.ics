@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1082@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+TRANSP:TRANSPARENT
+SUMMARY:2027仰望南投縣STEM教育科學冬令營
+LOCATION:國立中興高級中學，南投縣南投市中學路2號
+DESCRIPTION:主辦：國立彰化師範大學（依其函文辦理）\n適
+ 合：南投縣國小四到六年級學生\n時間：09:00-16:30\n費用
+ ：免報名費並提供午餐\n報名：線上報名至2026-12-28 23:59
+ （個別/推薦報名）\n來源：南投縣教育處學校公告 https:/
+ /cyes.ntct.edu.tw/p/406-1067-516866\,r235.php\n全台親子活動地圖 ht
+ tps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://cyes.ntct.edu.tw/p/406-1067-516866,r235.php
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

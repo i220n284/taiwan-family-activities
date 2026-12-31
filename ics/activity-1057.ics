@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1057@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:2027年春季巧虎大型舞台劇《尋找蒙娜麗莎的微笑》
+LOCATION:臺北表演藝術中心大劇院，臺北市士林區劍潭路1
+ 號
+GEO:25.0847069488325;121.524399267913
+DESCRIPTION:主辦：一元布偶劇團\n適合：0歲以上一人一票\n
+ 時間：每日10:30、14:30\n費用：500–2\,000元\n報名：售票入
+ 場，依臺北表演藝術中心節目頁公告\n來源：臺北表演藝
+ 術中心 https://tpac.org.taipei/program/2109\n全台親子活動地圖 h
+ ttps://i220n284.github.io/taiwan-family-activities/\n出發前請再確認
+ 主辦公告的時間、地點與報名狀態。
+URL:https://tpac.org.taipei/program/2109
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

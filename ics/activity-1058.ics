@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//taiwan-family-activities//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:activity-1058@i220n284.github.io
+DTSTAMP:20261231T134843Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:AM創意2027《Musical TARU!恐龍復活了！》音樂劇
+LOCATION:臺北表演藝術中心大劇院，臺北市士林區劍潭路1
+ 號
+GEO:25.0847069488325;121.524399267913
+DESCRIPTION:主辦：安徒生和莫札特的創意劇場 AMcreative\n適
+ 合：建議5歲以上\n時間：1/16 10:30、15:00；1/17 15:00\n費用
+ ：600–3\,000元\n報名：售票入場，依臺北表演藝術中心節
+ 目頁公告\n來源：臺北表演藝術中心 https://tpac.org.taipei/pr
+ ogram/2107\n全台親子活動地圖 https://i220n284.github.io/taiwan-fam
+ ily-activities/\n出發前請再確認主辦公告的時間、地點與報
+ 名狀態。
+URL:https://tpac.org.taipei/program/2107
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
